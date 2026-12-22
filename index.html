@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A storage-led Japandi proposal for an 820 sq ft apartment. Inspect the kitchen, browse storage by room and download the drawings.">
+<meta name="robots" content="noindex,nofollow"><title>Oak &amp; Linen · Japandi apartment</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg" type="image/svg+xml"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="cube" viewBox="0 0 24 24"><path d="M2.8 6.9 12 1.7l9.2 5.2v10.3L12 22.4l-9.2-5.2zM3 7l9 5 9-5M12 12v10M7.5 4.3l9.1 5.2"/></symbol><symbol id="download" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></symbol><symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol><symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.2 7M3 4v6h6"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol></svg>
+<header><div class="bar">
+<a href="#interiors" class="brand"><img src="mark.svg" alt="" width="42" height="42">Oak &amp; Linen</a>
+<nav aria-label="Project views"><a href="#interiors">Interiors</a><a href="#viewer">3D viewer</a><a href="#plan">Storage plan</a><a href="#files">Files</a></nav>
+<a class="pdf" href="Oak-Linen-Design.pdf" download><svg><use href="#download"/></svg>Design PDF</a></div></header>
+<main>
+<section id="interiors" class="split section">
+<div><div class="frame hero" id="imagebox">
+<img src="Kitchen.png" class="mirrored" alt="Warm oak kitchen with the fridge on the left, integrated upper cabinets, a clear worktop and a window beside the sink." id="hero">
+<button class="expand icon" aria-label="Enlarge render" data-expand="imagebox"><svg><use href="#full"/></svg></button>
+<div class="legend">Concept render</div>
+</div></div>
+<div class="copy">
+<div class="kicker">Japandi apartment <i></i> 820 sq ft</div>
+<h1 id="headline">The kitchen</h1>
+<p id="description">A 600 mm deep run of oak drawers and ivory cupboards keeps the aisle open. The pantry puts dry goods beside the fridge.</p>
+<div class="spec" id="spec"></div>
+<button class="solid" id="explore"><svg><use href="#cube"/></svg> Explore in 3D</button>
+<div id="views" class="views"><button data-photo="0" aria-pressed="true"><img src="Kitchen.png" class="mirrored" alt="">Kitchen</button><button data-photo="1" aria-pressed="false"><img src="Living.png" alt="">Living &amp; dining</button></div>
+</div></section>
+<section id="viewer" class="split section" hidden>
+<div class="frame viewport" id="modelbox">
+<canvas id="model" tabindex="0" aria-label="3D model. Drag or use arrow keys to orbit. Pinch or use plus and minus to zoom."></canvas>
+<button class="expand icon" aria-label="Full-screen viewer" data-expand="modelbox"><svg><use href="#full"/></svg></button>
+<div class="tools"><button class="icon" id="minusBtn" aria-label="Zoom out"><svg><use href="#minus"/></svg></button><button class="icon" id="plusBtn" aria-label="Zoom in"><svg><use href="#plus"/></svg></button><button class="icon" id="resetBtn" aria-label="Reset camera"><svg><use href="#reset"/></svg></button></div>
+<div class="switch"><button data-model="kitchen" aria-pressed="true">Kitchen</button><button data-model="home" aria-pressed="false">Apartment</button></div>
+</div>
+<div class="copy"><div class="kicker">Interactive model</div><h1 id="modeltitle">The kitchen</h1><p id="modeldesc"></p>
+<div class="options"><button class="solid" id="cut" aria-pressed="false">Look inside</button><button class="subtle" id="ortho">Front view</button></div>
+<p class="quiet">Drag to orbit. Scroll or pinch to zoom. Use two fingers or right-drag to pan.</p>
+<a id="glb" class="lineLink" download href="Oak-Linen-Kitchen.glb"><svg><use href="#download"/></svg> Download 3D model · GLB</a></div>
+</section>
+<section id="plan" class="split section" hidden>
+<div class="frame plan" id="planbox">
+<div id="map"><img src="Plan-clean.svg" alt="Apartment plan with eight selectable storage locations. Entrance at the bottom right, bedrooms to the left."></div>
+<button class="expand icon" aria-label="Enlarge plan" data-expand="planbox"><svg><use href="#full"/></svg></button>
+<div id="maplabel" aria-live="polite"></div></div>
+<div class="copy"><div class="kicker">Room by room</div><h1>Storage plan</h1><p class="intro">Select a room or a numbered point on the plan.</p>
+<div class="zones"></div>
+<div aria-live="polite" id="zonedetail"></div>
+<a class="lineLink" href="Oak-Linen-Plan.svg" download><svg><use href="#download"/></svg> Download layered plan · SVG</a></div>
+</section>
+<section id="files" class="section" hidden>
+<div class="kicker">Design handover</div><h1>Project files</h1>
+<p class="brief">Start with the PDF for a layout discussion. The CAD plan, elevation and 3D models are editable starting points. Confirm every site dimension and appliance clearance before fabrication.</p>
+<div id="filelist"></div></section>
+<section id="joinery" class="lower">
+<div class="section-heading"><h2>Inside the cabinetry</h2><p>Front elevation &nbsp;·&nbsp; 3,780 mm</p></div>
+<div class="drawing">
+<div><div id="elevation"></div><p class="caption">Select a cabinet to see inside. Allow 50 mm at each end. The cabinets stop 500 mm below the 2,800 mm ceiling.</p></div>
+<article><div class="kicker">Kitchen storage</div><div id="cabdetail" aria-live="polite"></div>
+<div class="cablist"></div></article>
+</div></section>
+<section class="lower" id="livingnotes" hidden>
+<div class="section-heading"><h2>Room to move</h2><p>Living &amp; dining &nbsp;·&nbsp; 2,730 mm wide</p></div>
+<div class="livingrow"><div><h3>Lift-up seating</h3><p>Two separate lids keep spare linen and serving pieces close to the table. Leave the table movable to reach the bench.</p></div><div><h3>Shallow media storage</h3><p>A floating oak console keeps floor space visible. Give cables an accessible route and check device depth before ordering.</p></div><div><h3>Soft evening light</h3><p>Use a shaded pendant over the table and concealed light below the console. Keep their switches independent from the main lights.</p></div></div></section>
+<section class="lower" id="notes" hidden><h2>Before fitting</h2><p class="brief">The drawing uses the supplied 8,500 mm side-wall span and 9,900 mm depth from the AC ledge to the kitchen wall line. The ceiling is 2,800 mm high. Room widths and depths are estimates from the image with 170 mm walls. Confirm the AC area, internal wall thickness, door swings and finished levels on site. Bedroom 3 is shown as a reversible study.</p></section>
+<footer><span>Oak &amp; Linen &nbsp; / &nbsp; 820 sq ft</span><span>Concept design. Verify all dimensions on site.</span></footer>
+</main>
+<script src="app.js" defer></script></body></html>

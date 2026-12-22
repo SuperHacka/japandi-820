@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204mm" height="246mm" viewBox="-600 -1750 10200 12300" stroke-linejoin="round" stroke-linecap="round">
+  <title>Oak &amp; Linen | Proposed apartment layout in millimetres</title>
+  <g id="tone" inkscape:groupmode="layer" inkscape:label="Floor tints">
+    <g id="symbol-bath-1-floor" transform="translate(0 0)" inkscape:label="Bath 1 floor">
+      <path d="M85 4685 L1465 4685 L1465 7165 L440 7165 L440 6265 L85 6265 L85 4685 Z" fill="#e4eae5" stroke="none" stroke-width="0" />
+    </g>
+    <g id="symbol-bath-2-floor" transform="translate(0 0)" inkscape:label="Bath 2 floor">
+      <path d="M4185 4685 L5515 4685 L5515 7165 L4185 7165 L4185 4685 Z" fill="#e4eae5" stroke="none" stroke-width="0" />
+    </g>
+    <g id="symbol-balcony-floor" transform="translate(0 0)" inkscape:label="Balcony floor">
+      <path d="M5685 75 L8415 75 L8415 815 L5685 815 L5685 75 Z" fill="#e8e9df" stroke="none" stroke-width="0" />
+    </g>
+    <g id="symbol-yard-floor" transform="translate(0 0)" inkscape:label="Yard floor">
+      <path d="M3075 7335 L5515 7335 L5515 8065 L3075 8065 L3075 7335 Z" fill="#e8e9df" stroke="none" stroke-width="0" />
+    </g>
+  </g>
+  <g id="wall" inkscape:groupmode="layer" inkscape:label="Wall outlines">
+    <g id="symbol-west-perimeter" transform="translate(0 0)" inkscape:label="West perimeter">
+      <path d="M-85 -385 L1235 -385 L1235 165 L1335 165 L1335 335 L1065 335 L1065 -215 L85 -215 L85 4515 L700 4515 L700 4685 L85 4685 L85 6265 L440 6265 L440 7165 L740 7165 L740 7335 L-85 7335 L-85 -385 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+      <path d="M85 6435 L270 6435 L270 7165 L85 7165 L85 6435 Z" fill="#ffffff" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-bedroom-divider" transform="translate(0 0)" inkscape:label="Bedroom divider">
+      <path d="M2815 -385 L2985 -385 L2985 165 L3035 165 L3035 335 L2985 335 L2985 3365 L3050 3365 L3050 3535 L2750 3535 L2750 3365 L2815 3365 L2815 335 L2765 335 L2765 165 L2815 165 L2815 -385 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-bedroom-2-and-lounge" transform="translate(0 0)" inkscape:label="Bedroom 2 and lounge">
+      <path d="M4165 -385 L5515 -385 L5515 -685 L5685 -685 L5685 815 L5740 815 L5740 985 L5685 985 L5685 3535 L3900 3535 L3900 3365 L5515 3365 L5515 -215 L4335 -215 L4335 335 L4115 335 L4115 165 L4165 165 L4165 -385 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-east-perimeter" transform="translate(0 0)" inkscape:label="East perimeter">
+      <path d="M8415 -85 L8585 -85 L8585 9985 L8415 9985 L8415 9085 L8350 9085 L8350 8915 L8415 8915 L8415 985 L7815 985 L7815 815 L8415 815 L8415 -85 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-bath-1-and-passage" transform="translate(0 0)" inkscape:label="Bath 1 and passage">
+      <path d="M1615 3365 L1900 3365 L1900 3535 L1785 3535 L1785 4515 L3100 4515 L3100 4685 L1635 4685 L1635 7335 L1320 7335 L1320 7165 L1465 7165 L1465 4685 L1400 4685 L1400 4515 L1615 4515 L1615 3365 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-bath-2-and-bedroom-3" transform="translate(0 0)" inkscape:label="Bath 2 and bedroom 3">
+      <path d="M3950 4515 L4750 4515 L4750 4685 L4185 4685 L4185 7165 L4280 7165 L4280 7335 L2815 7335 L2815 7165 L4015 7165 L4015 4685 L3950 4685 L3950 4515 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-bath-2-and-yard" transform="translate(0 0)" inkscape:label="Bath 2 and yard">
+      <path d="M5450 4515 L5685 4515 L5685 8235 L4450 8235 L4450 8065 L5515 8065 L5515 7335 L4860 7335 L4860 7165 L5515 7165 L5515 4685 L5450 4685 L5450 4515 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-yard-return" transform="translate(0 0)" inkscape:label="Yard return">
+      <path d="M2915 8065 L3700 8065 L3700 8235 L2915 8235 L2915 8065 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+    <g id="symbol-kitchen-and-entrance" transform="translate(0 0)" inkscape:label="Kitchen and entrance">
+      <path d="M2915 8960 L3085 8960 L3085 9815 L6865 9815 L6865 8065 L7035 8065 L7035 8915 L7400 8915 L7400 9085 L7035 9085 L7035 9985 L2915 9985 L2915 8960 Z" fill="#3d4039" stroke="#3d4039" stroke-width="14.5" />
+    </g>
+  </g>
+  <g id="glass" inkscape:groupmode="layer" inkscape:label="Windows">
+    <g id="symbol-bedroom-1-window" transform="translate(1335 250)" inkscape:label="Bedroom 1 window">
+      <path d="M0 -75 L1430 -75 L1430 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M0 -19 L1430 -19 L1430 19 L0 19 L0 -19 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M0 -72 L32 -72 L32 72 L0 72 L0 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M699 -72 L731 -72 L731 72 L699 72 L699 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M1398 -72 L1430 -72 L1430 72 L1398 72 L1398 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-bedroom-2-window" transform="translate(3035 250)" inkscape:label="Bedroom 2 window">
+      <path d="M0 -75 L1080 -75 L1080 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M0 -19 L1080 -19 L1080 19 L0 19 L0 -19 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M0 -72 L32 -72 L32 72 L0 72 L0 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M524 -72 L556 -72 L556 72 L524 72 L524 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M1048 -72 L1080 -72 L1080 72 L1048 72 L1048 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-bath-1-window" transform="translate(740 7250)" inkscape:label="Bath 1 window">
+      <path d="M0 -75 L580 -75 L580 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M0 -19 L580 -19 L580 19 L0 19 L0 -19 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M0 -72 L32 -72 L32 72 L0 72 L0 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M548 -72 L580 -72 L580 72 L548 72 L548 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-bedroom-3-window" transform="translate(1635 7250)" inkscape:label="Bedroom 3 window">
+      <path d="M0 -75 L1180 -75 L1180 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M0 -19 L1180 -19 L1180 19 L0 19 L0 -19 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M0 -72 L32 -72 L32 72 L0 72 L0 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M574 -72 L606 -72 L606 72 L574 72 L574 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M1148 -72 L1180 -72 L1180 72 L1148 72 L1148 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-bath-2-window" transform="translate(4280 7250)" inkscape:label="Bath 2 window">
+      <path d="M0 -75 L580 -75 L580 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M0 -19 L580 -19 L580 19 L0 19 L0 -19 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M0 -72 L32 -72 L32 72 L0 72 L0 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M548 -72 L580 -72 L580 72 L548 72 L548 -72 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-kitchen-window" transform="translate(3000 8235)" inkscape:label="Kitchen window">
+      <path d="M-75 0 L75 0 L75 725 L-75 725 L-75 0 Z" fill="#ffffff" stroke="#396d73" stroke-width="7" />
+      <path d="M-19 0 L19 0 L19 725 L-19 725 L-19 0 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9" />
+      <path d="M-72 0 L72 0 L72 32 L-72 32 L-72 0 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M-72 693 L72 693 L72 725 L-72 725 L-72 693 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+    </g>
+  </g>
+  <g id="rail" inkscape:groupmode="layer" inkscape:label="Balcony and yard edges">
+    <g id="symbol-balcony-edge" transform="translate(5685 0)" inkscape:label="Balcony edge">
+      <path d="M0 -75 L2730 -75 L2730 75 L0 75 L0 -75 Z" fill="#ffffff" stroke="#54746f" stroke-width="7.5" />
+      <path d="M0 -28 L2730 -28" fill="none" stroke="#54746f" stroke-width="9.5" />
+      <path d="M0 28 L2730 28" fill="none" stroke="#54746f" stroke-width="9.5" />
+      <path d="M0 -35 L40 -35 L40 35 L0 35 L0 -35 Z" fill="#a6c3c4" stroke="#54746f" stroke-width="9.25" />
+      <path d="M1800 -35 L1840 -35 L1840 35 L1800 35 L1800 -35 Z" fill="#a6c3c4" stroke="#54746f" stroke-width="9.25" />
+      <path d="M2690 -35 L2730 -35 L2730 35 L2690 35 L2690 -35 Z" fill="#a6c3c4" stroke="#54746f" stroke-width="9.25" />
+    </g>
+    <g id="symbol-yard-edge" transform="translate(3000 7335)" inkscape:label="Yard edge">
+      <path d="M-75 0 L75 0 L75 730 L-75 730 L-75 0 Z" fill="none" stroke="#54746f" stroke-width="7.5" />
+      <path d="M-26 0 L-26 730" fill="none" stroke="#54746f" stroke-width="7.5" />
+      <path d="M26 0 L26 730" fill="none" stroke="#54746f" stroke-width="7.5" />
+    </g>
+  </g>
+  <g id="detail" inkscape:groupmode="layer" inkscape:label="Facade details">
+    <g id="symbol-facade-detail-1235" transform="translate(1235 -340)" inkscape:label="Facade detail 1235">
+      <path d="M35 -33 L90 -33 L90 33 L35 33 L35 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M135 -33 L190 -33 L190 33 L135 33 L135 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M235 -33 L290 -33 L290 33 L235 33 L235 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M335 -33 L390 -33 L390 33 L335 33 L335 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M435 -33 L490 -33 L490 33 L435 33 L435 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M535 -33 L590 -33 L590 33 L535 33 L535 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M635 -33 L690 -33 L690 33 L635 33 L635 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M735 -33 L790 -33 L790 33 L735 33 L735 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+    </g>
+    <g id="symbol-facade-detail-2985" transform="translate(2985 -340)" inkscape:label="Facade detail 2985">
+      <path d="M35 -33 L90 -33 L90 33 L35 33 L35 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M135 -33 L190 -33 L190 33 L135 33 L135 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M235 -33 L290 -33 L290 33 L235 33 L235 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M335 -33 L390 -33 L390 33 L335 33 L335 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M435 -33 L490 -33 L490 33 L435 33 L435 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M535 -33 L590 -33 L590 33 L535 33 L535 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M635 -33 L690 -33 L690 33 L635 33 L635 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+      <path d="M735 -33 L790 -33 L790 33 L735 33 L735 -33 Z" fill="none" stroke="#54746f" stroke-width="7" />
+    </g>
+  </g>
+  <g id="slider" inkscape:groupmode="layer" inkscape:label="Sliding panels">
+    <g id="symbol-living-room-sliding-panels" transform="translate(5740 900)" inkscape:label="Living room sliding panels">
+      <path d="M0 -80 L2075 -80 L2075 80 L0 80 L0 -80 Z" fill="none" stroke="#396d73" stroke-width="7" />
+      <path d="M16 -46 L1061 -46 L1061 -8 L16 -8 L16 -46 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9.5" />
+      <path d="M1015 8 L2059 8 L2059 46 L1015 46 L1015 8 Z" fill="#edf9fa" stroke="#396d73" stroke-width="9.5" />
+      <path d="M0 -50 L40 -50 L40 -3 L0 -3 L0 -50 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+      <path d="M1023 -50 L1063 -50 L1063 -3 L1023 -3 L1023 -50 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+      <path d="M1015 3 L1055 3 L1055 50 L1015 50 L1015 3 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+      <path d="M2035 3 L2075 3 L2075 50 L2035 50 L2035 3 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+      <path d="M0 -80 L30 -80 L30 80 L0 80 L0 -80 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+      <path d="M2045 -80 L2075 -80 L2075 80 L2045 80 L2045 -80 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="9.5" />
+    </g>
+  </g>
+  <g id="door" inkscape:groupmode="layer" inkscape:label="Doors and swings">
+    <g id="symbol-bedroom-1-door" transform="translate(2730 3365)" inkscape:label="Bedroom 1 door">
+      <path d="M-830 0 L-810 0 L-810 170 L-830 170 L-830 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 0 L20 0 L20 170 L0 170 L0 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M-36 -810 L0 -810 L0 0 L-36 0 L-36 -810 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M-810 0 A810 810 0 0 1 0 -810" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M-18 -695 L-75 -695" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M-75 -695 L-75 -610" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-bedroom-2-door" transform="translate(3070 3365)" inkscape:label="Bedroom 2 door">
+      <path d="M-20 0 L0 0 L0 170 L-20 170 L-20 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M810 0 L830 0 L830 170 L810 170 L810 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 -810 L36 -810 L36 0 L0 0 L0 -810 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M810 0 A810 810 0 0 0 0 -810" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M18 -695 L75 -695" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M75 -695 L75 -610" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-bedroom-3-door" transform="translate(3930 4685)" inkscape:label="Bedroom 3 door">
+      <path d="M-830 -170 L-810 -170 L-810 0 L-830 0 L-830 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 -170 L20 -170 L20 0 L0 0 L0 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M-36 0 L0 0 L0 810 L-36 810 L-36 0 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M-810 0 A810 810 0 0 0 0 810" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M-18 695 L-75 695" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M-75 695 L-75 610" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-bath-1-door" transform="translate(1380 4685)" inkscape:label="Bath 1 door">
+      <path d="M-680 -170 L-660 -170 L-660 0 L-680 0 L-680 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 -170 L20 -170 L20 0 L0 0 L0 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M-36 0 L0 0 L0 660 L-36 660 L-36 0 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M-660 0 A660 660 0 0 0 0 660" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M-18 545 L-75 545" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M-75 545 L-75 460" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-bath-2-door" transform="translate(5430 4685)" inkscape:label="Bath 2 door">
+      <path d="M-680 -170 L-660 -170 L-660 0 L-680 0 L-680 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 -170 L20 -170 L20 0 L0 0 L0 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M-36 0 L0 0 L0 660 L-36 660 L-36 0 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M-660 0 A660 660 0 0 0 0 660" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M-18 545 L-75 545" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M-75 545 L-75 460" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-yard-door" transform="translate(3720 8235)" inkscape:label="Yard door">
+      <path d="M-20 -170 L0 -170 L0 0 L-20 0 L-20 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M710 -170 L730 -170 L730 0 L710 0 L710 -170 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 0 L36 0 L36 710 L0 710 L0 0 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M710 0 A710 710 0 0 1 0 710" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M18 595 L75 595" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M75 595 L75 510" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+    <g id="symbol-main-door" transform="translate(8330 8915)" inkscape:label="Main door">
+      <path d="M-930 0 L-910 0 L-910 170 L-930 170 L-930 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M0 0 L20 0 L20 170 L0 170 L0 0 Z" fill="#ffffff" stroke="#384d51" stroke-width="9.5" />
+      <path d="M-36 -910 L0 -910 L0 0 L-36 0 L-36 -910 Z" fill="#f4efe6" stroke="#384d51" stroke-width="11.5" />
+      <path d="M-910 0 A910 910 0 0 1 0 -910" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M-18 -795 L-75 -795" fill="none" stroke="#384d51" stroke-width="10" />
+      <path d="M-75 -795 L-75 -710" fill="none" stroke="#384d51" stroke-width="10" />
+    </g>
+  </g>
+  <g id="screen" inkscape:groupmode="layer" inkscape:label="Shower screens">
+    <g id="symbol-bath-1-screen" transform="translate(440 6280)" inkscape:label="Bath 1 screen">
+      <path d="M0 -14 L350 -14 L350 14 L0 14 L0 -14 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M350 0 A675 675 0 0 0 547.7029 477.2971" fill="none" stroke="#708581" stroke-width="7" />
+      <path d="M1035.6066 10.6066 L558.3095 487.9037 L537.0963 466.6905 L1014.3934 -10.6066 L1035.6066 10.6066 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <circle cx="625" cy="400" r="23" fill="#ffffff" stroke="#396d73" stroke-width="8.5" />
+    </g>
+    <g id="symbol-bath-2-screen" transform="translate(4185 6280)" inkscape:label="Bath 2 screen">
+      <path d="M0 -14 L595 -14 L595 14 L0 14 L0 -14 Z" fill="#a6c3c4" stroke="#396d73" stroke-width="8.5" />
+      <path d="M595 0 L1330 0" fill="none" stroke="#708581" stroke-width="6" />
+    </g>
+  </g>
+  <g id="join" inkscape:groupmode="layer" inkscape:label="Cabinetry and wardrobes">
+    <g id="symbol-scribe-3085" transform="translate(3085 9215)" inkscape:label="Scribe 3085">
+      <path d="M0 0 L50 0 L50 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+    </g>
+    <g id="symbol-sink-3135" transform="translate(3135 9215)" inkscape:label="Sink 3135">
+      <path d="M0 0 L800 0 L800 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+      <path d="M0 34 L800 34" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-prep-3935" transform="translate(3935 9215)" inkscape:label="Prep 3935">
+      <path d="M0 0 L750 0 L750 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+      <path d="M0 34 L750 34" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-hob-4685" transform="translate(4685 9215)" inkscape:label="Hob 4685">
+      <path d="M0 0 L600 0 L600 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+      <path d="M0 34 L600 34" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-landing-5285" transform="translate(5285 9215)" inkscape:label="Landing 5285">
+      <path d="M0 0 L450 0 L450 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+      <path d="M0 34 L450 34" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-pantry-5735" transform="translate(5735 9215)" inkscape:label="Pantry 5735">
+      <path d="M0 0 L350 0 L350 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+      <path d="M0 34 L350 34" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 34 L350 600" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M350 34 L0 600" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-scribe-6815" transform="translate(6815 9215)" inkscape:label="Scribe 6815">
+      <path d="M0 0 L50 0 L50 600 L0 600 L0 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11" />
+    </g>
+    <g id="symbol-shoe-cabinet" transform="translate(7035 8165)" inkscape:label="Shoe cabinet">
+      <path d="M8 0 L242 0 A8 8 0 0 1 250 8 L250 692 A8 8 0 0 1 242 700 L8 700 A8 8 0 0 1 0 692 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M211 0 L211 700" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 350 L250 350" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-dining-bench" transform="translate(7990 5490)" inkscape:label="Dining bench">
+      <path d="M8 0 L417 0 A8 8 0 0 1 425 8 L425 1492 A8 8 0 0 1 417 1500 L8 1500 A8 8 0 0 1 0 1492 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M39 0 L39 1500" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 750 L425 750" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M58 20 L367 20 A40 40 0 0 1 407 60 L407 690 A40 40 0 0 1 367 730 L58 730 A40 40 0 0 1 18 690 L18 60 A40 40 0 0 1 58 20 Z" fill="#f6f2e8" stroke="#78593e" stroke-width="8.5" />
+      <path d="M58 770 L367 770 A40 40 0 0 1 407 810 L407 1440 A40 40 0 0 1 367 1480 L58 1480 A40 40 0 0 1 18 1440 L18 810 A40 40 0 0 1 58 770 Z" fill="#f6f2e8" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-media-console" transform="translate(5685 1600)" inkscape:label="Media console">
+      <path d="M8 0 L292 0 A8 8 0 0 1 300 8 L300 1792 A8 8 0 0 1 292 1800 L8 1800 A8 8 0 0 1 0 1792 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M261 0 L261 1800" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 450 L300 450" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 900 L300 900" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 1350 L300 1350" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-wardrobe-1" transform="translate(85 3000)" inkscape:label="Wardrobe 1">
+      <path d="M8 0 L587 0 A8 8 0 0 1 595 8 L595 1442 A8 8 0 0 1 587 1450 L8 1450 A8 8 0 0 1 0 1442 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M556 0 L556 1450" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M0 725 L595 725" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M150 120 L445 141" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 241 L445 262" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 362 L445 383" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 483 L445 504" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 604 L445 625" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 725 L445 746" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 846 L445 867" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 967 L445 988" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 1088 L445 1109" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 1209 L445 1230" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M150 1330 L445 1351" fill="none" stroke="#bca688" stroke-width="6.5" />
+    </g>
+    <g id="symbol-wardrobe-2" transform="translate(4350 -215)" inkscape:label="Wardrobe 2">
+      <path d="M8 0 L1142 0 A8 8 0 0 1 1150 8 L1150 592 A8 8 0 0 1 1142 600 L8 600 A8 8 0 0 1 0 592 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M0 561 L1150 561" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M575 0 L575 600" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M120 150 L141 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M211 150 L232 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M302 150 L323 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M393 150 L414 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M484 150 L505 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M575 150 L596 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M666 150 L687 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M757 150 L778 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M848 150 L869 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M939 150 L960 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+      <path d="M1030 150 L1051 450" fill="none" stroke="#bca688" stroke-width="6.5" />
+    </g>
+    <g id="symbol-study-cabinet" transform="translate(1660 4685)" inkscape:label="Study cabinet">
+      <path d="M8 0 L1192 0 A8 8 0 0 1 1200 8 L1200 392 A8 8 0 0 1 1192 400 L8 400 A8 8 0 0 1 0 392 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M0 361 L1200 361" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M400 0 L400 400" fill="none" stroke="#78593e" stroke-width="8.5" />
+      <path d="M800 0 L800 400" fill="none" stroke="#78593e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-desk" transform="translate(3415 5650)" inkscape:label="Desk">
+      <path d="M8 0 L592 0 A8 8 0 0 1 600 8 L600 1392 A8 8 0 0 1 592 1400 L8 1400 A8 8 0 0 1 0 1392 L0 8 A8 8 0 0 1 8 0 Z" fill="#dec09a" stroke="#78593e" stroke-width="11.5" />
+      <path d="M412 385 L442 385 A7 7 0 0 1 449 392 L449 1008 A7 7 0 0 1 442 1015 L412 1015 A7 7 0 0 1 405 1008 L405 392 A7 7 0 0 1 412 385 Z" fill="#f6f2e8" stroke="#78593e" stroke-width="8.5" />
+      <path d="M167 465 L287 465 A12 12 0 0 1 299 477 L299 923 A12 12 0 0 1 287 935 L167 935 A12 12 0 0 1 155 923 L155 477 A12 12 0 0 1 167 465 Z" fill="#ffffff" stroke="#78593e" stroke-width="8.5" />
+    </g>
+  </g>
+  <g id="appl" inkscape:groupmode="layer" inkscape:label="Equipment">
+    <g id="symbol-yard-equipment" transform="translate(4845 7385)" inkscape:label="Yard equipment">
+      <path d="M18 0 L592 0 A18 18 0 0 1 610 18 L610 592 A18 18 0 0 1 592 610 L18 610 A18 18 0 0 1 0 592 L0 18 A18 18 0 0 1 18 0 Z" fill="#f6f2e8" stroke="#7e827a" stroke-width="8" />
+      <path d="M44 32 L566 32 A12 12 0 0 1 578 44 L578 566 A12 12 0 0 1 566 578 L44 578 A12 12 0 0 1 32 566 L32 44 A12 12 0 0 1 44 32 Z" fill="#ffffff" stroke="#7e827a" stroke-width="8" />
+      <path d="M36 36 L574 574" fill="none" stroke="#7e827a" stroke-width="6.75" />
+      <path d="M574 36 L36 574" fill="none" stroke="#7e827a" stroke-width="6.75" />
+    </g>
+    <g id="symbol-fridge-bay-6085" transform="translate(6085 9165)" inkscape:label="Fridge bay 6085">
+      <path d="M0 0 L730 0 L730 650 L0 650 L0 0 Z" fill="#edf9fa" stroke="#7e827a" stroke-width="11" />
+      <path d="M0 34 L730 34" fill="none" stroke="#7e827a" stroke-width="8" />
+      <path d="M54 32 L676 32 A18 18 0 0 1 694 50 L694 588 A18 18 0 0 1 676 606 L54 606 A18 18 0 0 1 36 588 L36 50 A18 18 0 0 1 54 32 Z" fill="#f6f2e8" stroke="#7e827a" stroke-width="8" />
+    </g>
+    <g id="symbol-induction-hob" transform="translate(4700 9265)" inkscape:label="Induction hob">
+      <path d="M16 0 L554 0 A16 16 0 0 1 570 16 L570 479 A16 16 0 0 1 554 495 L16 495 A16 16 0 0 1 0 479 L0 16 A16 16 0 0 1 16 0 Z" fill="#f6f2e8" stroke="#7e827a" stroke-width="8" />
+      <circle cx="162" cy="200" r="114" fill="none" stroke="#7e827a" stroke-width="8" />
+      <circle cx="411" cy="295" r="106" fill="none" stroke="#7e827a" stroke-width="8" />
+      <circle cx="255" cy="63" r="6" fill="none" stroke="#7e827a" stroke-width="8" />
+      <circle cx="285" cy="63" r="6" fill="none" stroke="#7e827a" stroke-width="8" />
+      <circle cx="315" cy="63" r="6" fill="none" stroke="#7e827a" stroke-width="8" />
+    </g>
+  </g>
+  <g id="plumb" inkscape:groupmode="layer" inkscape:label="Sanitary fittings">
+    <g id="symbol-basin-1" transform="translate(85 4745)" inkscape:label="Basin 1">
+      <path d="M15 0 L480 0 A15 15 0 0 1 495 15 L495 695 A15 15 0 0 1 480 710 L15 710 A15 15 0 0 1 0 695 L0 15 A15 15 0 0 1 15 0 Z" fill="#f6f2e8" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M96 88 L358 88 A63 63 0 0 1 421 151 L421 559 A63 63 0 0 1 358 622 L96 622 A63 63 0 0 1 33 559 L33 151 A63 63 0 0 1 96 88 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M120 116 L334 116 A58 58 0 0 1 392 174 L392 536 A58 58 0 0 1 334 594 L120 594 A58 58 0 0 1 62 536 L62 174 A58 58 0 0 1 120 116 Z" fill="#e4eae5" stroke="#5d848d" stroke-width="6.5" />
+      <circle cx="234" cy="351" r="22" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M25 335 L140 335 A9 9 0 0 1 149 344 L149 358 A9 9 0 0 1 140 367 L25 367 A9 9 0 0 1 16 358 L16 344 A9 9 0 0 1 25 335 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+    </g>
+    <g id="symbol-wc-1" transform="translate(85 5800)" inkscape:label="WC 1">
+      <path d="M24 -200 L147 -200 A24 24 0 0 1 171 -176 L171 176 A24 24 0 0 1 147 200 L24 200 A24 24 0 0 1 0 176 L0 -176 A24 24 0 0 1 24 -200 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="84" cy="0" r="20" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M171 -190 L459 -190 A190 190 0 0 1 459 190 L171 190 L171 -190 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M253 -142 L444 -142 A142 142 0 0 1 444 142 L253 142 L253 -142 Z" fill="#e4eae5" stroke="#5d848d" stroke-width="7" />
+    </g>
+    <g id="symbol-shower-1" transform="translate(440 6760)" inkscape:label="Shower 1">
+      <path d="M7 -200 L43 -200 A7 7 0 0 1 50 -193 L50 193 A7 7 0 0 1 43 200 L7 200 A7 7 0 0 1 0 193 L0 -193 A7 7 0 0 1 7 -200 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M50 -125 L105 -125" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M105 -125 L105 83" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="105" cy="83" r="67" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="105" cy="83" r="43" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="129" cy="83" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="105" cy="107" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="81" cy="83" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="105" cy="59" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+    </g>
+    <g id="symbol-basin-2" transform="translate(4185 4745)" inkscape:label="Basin 2">
+      <path d="M15 0 L480 0 A15 15 0 0 1 495 15 L495 695 A15 15 0 0 1 480 710 L15 710 A15 15 0 0 1 0 695 L0 15 A15 15 0 0 1 15 0 Z" fill="#f6f2e8" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M96 88 L358 88 A63 63 0 0 1 421 151 L421 559 A63 63 0 0 1 358 622 L96 622 A63 63 0 0 1 33 559 L33 151 A63 63 0 0 1 96 88 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M120 116 L334 116 A58 58 0 0 1 392 174 L392 536 A58 58 0 0 1 334 594 L120 594 A58 58 0 0 1 62 536 L62 174 A58 58 0 0 1 120 116 Z" fill="#e4eae5" stroke="#5d848d" stroke-width="6.5" />
+      <circle cx="234" cy="351" r="22" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M25 335 L140 335 A9 9 0 0 1 149 344 L149 358 A9 9 0 0 1 140 367 L25 367 A9 9 0 0 1 16 358 L16 344 A9 9 0 0 1 25 335 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+    </g>
+    <g id="symbol-wc-2" transform="translate(4185 5820)" inkscape:label="WC 2">
+      <path d="M24 -200 L147 -200 A24 24 0 0 1 171 -176 L171 176 A24 24 0 0 1 147 200 L24 200 A24 24 0 0 1 0 176 L0 -176 A24 24 0 0 1 24 -200 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="84" cy="0" r="20" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M171 -190 L459 -190 A190 190 0 0 1 459 190 L171 190 L171 -190 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M253 -142 L444 -142 A142 142 0 0 1 444 142 L253 142 L253 -142 Z" fill="#e4eae5" stroke="#5d848d" stroke-width="7" />
+    </g>
+    <g id="symbol-shower-2" transform="translate(4185 6760)" inkscape:label="Shower 2">
+      <path d="M7 -200 L43 -200 A7 7 0 0 1 50 -193 L50 193 A7 7 0 0 1 43 200 L7 200 A7 7 0 0 1 0 193 L0 -193 A7 7 0 0 1 7 -200 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M50 -125 L105 -125" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M105 -125 L105 83" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="105" cy="83" r="67" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="105" cy="83" r="43" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="129" cy="83" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="105" cy="107" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="81" cy="83" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+      <circle cx="105" cy="59" r="4" fill="none" stroke="#5d848d" stroke-width="5" />
+    </g>
+    <g id="symbol-kitchen-sink" transform="translate(3260 9320)" inkscape:label="Kitchen sink">
+      <path d="M54 0 L496 0 A54 54 0 0 1 550 54 L550 344 A54 54 0 0 1 496 398 L54 398 A54 54 0 0 1 0 344 L0 54 A54 54 0 0 1 54 0 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M58 26 L492 26 A32 32 0 0 1 524 58 L524 340 A32 32 0 0 1 492 372 L58 372 A32 32 0 0 1 26 340 L26 58 A32 32 0 0 1 58 26 Z" fill="#e4eae5" stroke="#5d848d" stroke-width="8.5" />
+      <circle cx="275" cy="235" r="24" fill="none" stroke="#5d848d" stroke-width="8.5" />
+      <path d="M270 290 L280 290 A9 9 0 0 1 289 299 L289 456 A9 9 0 0 1 280 465 L270 465 A9 9 0 0 1 261 456 L261 299 A9 9 0 0 1 270 290 Z" fill="#ffffff" stroke="#5d848d" stroke-width="8.5" />
+    </g>
+  </g>
+  <g id="furn" inkscape:groupmode="layer" inkscape:label="Loose furniture">
+    <g id="symbol-lift-up-queen" transform="translate(85 1160)" inkscape:label="Lift-up queen">
+      <path d="M20 0 L1980 0 A20 20 0 0 1 2000 20 L2000 1480 A20 20 0 0 1 1980 1500 L20 1500 A20 20 0 0 1 0 1480 L0 20 A20 20 0 0 1 20 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M6 0 L56 0 A6 6 0 0 1 62 6 L62 1494 A6 6 0 0 1 56 1500 L6 1500 A6 6 0 0 1 0 1494 L0 6 A6 6 0 0 1 6 0 Z" fill="#dec09a" stroke="#8b8276" stroke-width="9" />
+      <path d="M182 150 L418 150 A42 42 0 0 1 460 192 L460 623 A42 42 0 0 1 418 665 L182 665 A42 42 0 0 1 140 623 L140 192 A42 42 0 0 1 182 150 Z" fill="#ffffff" stroke="#8b8276" stroke-width="9" />
+      <path d="M182 835 L418 835 A42 42 0 0 1 460 877 L460 1308 A42 42 0 0 1 418 1350 L182 1350 A42 42 0 0 1 140 1308 L140 877 A42 42 0 0 1 182 835 Z" fill="#ffffff" stroke="#8b8276" stroke-width="9" />
+      <path d="M440 0 L2000 0 L2000 1500 L760 1500 L440 1180 L440 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M529 0 L529 1220 L770 1461" fill="none" stroke="#8b8276" stroke-width="6.5" />
+      <path d="M440 1180 L760 1180 L760 1500 L440 1180 Z" fill="#ffffff" stroke="#8b8276" stroke-width="6.5" />
+    </g>
+    <g id="symbol-single-bed" transform="translate(4615 1300)" inkscape:label="Single bed">
+      <path d="M28 0 L872 0 A28 28 0 0 1 900 28 L900 1972 A28 28 0 0 1 872 2000 L28 2000 A28 28 0 0 1 0 1972 L0 28 A28 28 0 0 1 28 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M215 105 L685 105 A65 65 0 0 1 750 170 L750 380 A65 65 0 0 1 685 445 L215 445 A65 65 0 0 1 150 380 L150 170 A65 65 0 0 1 215 105 Z" fill="#ffffff" stroke="#8b8276" stroke-width="9" />
+      <path d="M23 462 L877 462 A18 18 0 0 1 895 480 L895 1944 A18 18 0 0 1 877 1962 L23 1962 A18 18 0 0 1 5 1944 L5 480 A18 18 0 0 1 23 462 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M5 535 L895 535" fill="none" stroke="#8b8276" stroke-width="9" />
+    </g>
+    <g id="symbol-bedroom-2-desk" transform="translate(2985 675)" inkscape:label="Bedroom 2 desk">
+      <path d="M14 0 L536 0 A14 14 0 0 1 550 14 L550 1186 A14 14 0 0 1 536 1200 L14 1200 A14 14 0 0 1 0 1186 L0 14 A14 14 0 0 1 14 0 Z" fill="#dec09a" stroke="#8b8276" stroke-width="9" />
+    </g>
+    <g id="symbol-bedroom-2-chair" transform="translate(3760 1260)" inkscape:label="Bedroom 2 chair">
+      <path d="M-188 -159 L-160 -187 L128 -187 A314.1883 314.1883 0 0 1 128 187 L-160 187 L-188 159 L-188 -159 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="8.5" />
+      <path d="M128 -195 A327.6295 327.6295 0 0 1 128 195 L80 187 A314.1883 314.1883 0 0 0 80 -187 L128 -195 Z" fill="#ffffff" stroke="#8b8276" stroke-width="8.5" />
+    </g>
+    <g id="symbol-study-chair" transform="translate(3100 6350)" inkscape:label="Study chair">
+      <path d="M188 159 L160 187 L-128 187 A314.1883 314.1883 0 0 1 -128 -187 L160 -187 L188 -159 L188 159 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="8.5" />
+      <path d="M-128 195 A327.6295 327.6295 0 0 1 -128 -195 L-80 -187 A314.1883 314.1883 0 0 0 -80 187 L-128 195 Z" fill="#ffffff" stroke="#8b8276" stroke-width="8.5" />
+    </g>
+    <g id="symbol-two-seat-sofa" transform="translate(7565 1585)" inkscape:label="Two-seat sofa">
+      <path d="M65 0 L785 0 A65 65 0 0 1 850 65 L850 1785 A65 65 0 0 1 785 1850 L65 1850 A65 65 0 0 1 0 1785 L0 65 A65 65 0 0 1 65 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M75 120 L585 120 A50 50 0 0 1 635 170 L635 870 A50 50 0 0 1 585 920 L75 920 A50 50 0 0 1 25 870 L25 170 A50 50 0 0 1 75 120 Z" fill="#ffffff" stroke="#8b8276" stroke-width="9" />
+      <path d="M75 925 L585 925 A50 50 0 0 1 635 975 L635 1675 A50 50 0 0 1 585 1725 L75 1725 A50 50 0 0 1 25 1675 L25 975 A50 50 0 0 1 75 925 Z" fill="#ffffff" stroke="#8b8276" stroke-width="9" />
+      <path d="M691 125 L784 125 A42 42 0 0 1 826 167 L826 1683 A42 42 0 0 1 784 1725 L691 1725 A42 42 0 0 1 649 1683 L649 167 A42 42 0 0 1 691 125 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M35 0 L805 0 A25 25 0 0 1 830 25 L830 85 A25 25 0 0 1 805 110 L35 110 A25 25 0 0 1 10 85 L10 25 A25 25 0 0 1 35 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+      <path d="M35 1740 L805 1740 A25 25 0 0 1 830 1765 L830 1825 A25 25 0 0 1 805 1850 L35 1850 A25 25 0 0 1 10 1825 L10 1765 A25 25 0 0 1 35 1740 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+    </g>
+    <g id="symbol-coffee-table" transform="translate(6790 2530)" inkscape:label="Coffee table">
+      <circle cx="0" cy="0" r="260" fill="#dec09a" stroke="#8b8276" stroke-width="9" />
+    </g>
+    <g id="symbol-dining-table" transform="translate(7335 5615)" inkscape:label="Dining table">
+      <path d="M100 0 L600 0 A100 100 0 0 1 700 100 L700 1150 A100 100 0 0 1 600 1250 L100 1250 A100 100 0 0 1 0 1150 L0 100 A100 100 0 0 1 100 0 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="9" />
+    </g>
+    <g id="symbol-dining-chair-1" transform="translate(7110 5920)" inkscape:label="Dining chair 1">
+      <path d="M188 159 L160 187 L-128 187 A314.1883 314.1883 0 0 1 -128 -187 L160 -187 L188 -159 L188 159 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="8.5" />
+      <path d="M-128 195 A327.6295 327.6295 0 0 1 -128 -195 L-80 -187 A314.1883 314.1883 0 0 0 -80 187 L-128 195 Z" fill="#ffffff" stroke="#8b8276" stroke-width="8.5" />
+    </g>
+    <g id="symbol-dining-chair-2" transform="translate(7110 6552)" inkscape:label="Dining chair 2">
+      <path d="M188 159 L160 187 L-128 187 A314.1883 314.1883 0 0 1 -128 -187 L160 -187 L188 -159 L188 159 Z" fill="#f6f2e8" stroke="#8b8276" stroke-width="8.5" />
+      <path d="M-128 195 A327.6295 327.6295 0 0 1 -128 -195 L-80 -187 A314.1883 314.1883 0 0 0 -80 187 L-128 195 Z" fill="#ffffff" stroke="#8b8276" stroke-width="8.5" />
+    </g>
+  </g>
+  <g id="rooms" inkscape:groupmode="layer" inkscape:label="Room names">
+    <text x="1440" y="1939.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">BEDROOM 1</text>
+    <text x="4200" y="724.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">BEDROOM 2</text>
+    <text x="2500" y="5699.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">STUDY</text>
+    <text x="1080" y="5584.1" font-size="126" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">BATH 1</text>
+    <text x="5150" y="5584.1" font-size="126" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">BATH 2</text>
+    <text x="6760" y="1909.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">LIVING</text>
+    <text x="6820" y="4989.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">DINING</text>
+    <text x="5220" y="8699.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">KITCHEN</text>
+    <text x="3950" y="7749.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">YARD</text>
+    <text x="7840" y="9559.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">ENTRY</text>
+    <text x="3850" y="4074.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">PASSAGE</text>
+    <text x="7050" y="499.7" font-size="142" fill="#2c3429" text-anchor="middle" font-weight="600" letter-spacing="6" font-family="Inter, Arial, sans-serif">AC AREA</text>
+  </g>
+  <g id="ref" inkscape:groupmode="layer" inkscape:label="Source dimensions">
+    <g id="measure-width" inkscape:label="Width span">
+      <path d="M0 -437L0 -1365" stroke="#526445" stroke-width="6.25" fill="none" />
+      <path d="M-42 -1238L42 -1322" stroke="#526445" stroke-width="16.5" fill="none" />
+      <path d="M8500 -137L8500 -1365" stroke="#526445" stroke-width="6.25" fill="none" />
+      <path d="M8458 -1238L8542 -1322" stroke="#526445" stroke-width="16.5" fill="none" />
+      <path d="M-50 -1280L8550 -1280" stroke="#526445" stroke-width="9" fill="none" />
+    </g>
+    <text x="4250" y="-1369.67" font-size="183" fill="#526445" text-anchor="middle" font-weight="600" letter-spacing="3" font-family="Inter, Arial, sans-serif">8500</text>
+    <g id="measure-depth" transform="matrix(0 1 1 0 0 0)" inkscape:label="Depth span">
+      <path d="M0 8637L0 9335" stroke="#526445" stroke-width="6.25" fill="none" />
+      <path d="M-42 9208L42 9292" stroke="#526445" stroke-width="16.5" fill="none" />
+      <path d="M9900 8637L9900 9335" stroke="#526445" stroke-width="6.25" fill="none" />
+      <path d="M9858 9208L9942 9292" stroke="#526445" stroke-width="16.5" fill="none" />
+      <path d="M-50 9250L9950 9250" stroke="#526445" stroke-width="9" fill="none" />
+    </g>
+    <text x="9096.28" y="5014.05" font-size="183" fill="#526445" text-anchor="middle" font-weight="600" letter-spacing="3" transform="rotate(-90 9096.28 4950.0)" font-family="Inter, Arial, sans-serif">9900</text>
+  </g>
+</svg>
