@@ -1,33 +1,27 @@
-# Oak & Linen
+# Oak & Linen · Revision C
 
-[Interactive viewer](https://superhacka.github.io/japandi-820/#viewer) · [Storage plan](https://superhacka.github.io/japandi-820/#plan) · [Drawings and models](https://superhacka.github.io/japandi-820/#files)
+[3D viewer](https://superhacka.github.io/japandi-820/#viewer) · [Floor plan](https://superhacka.github.io/japandi-820/#plan) · [Files](https://superhacka.github.io/japandi-820/#files)
 
-The proposal keeps a single straight kitchen, a lift-up dining bench and shallow entry storage to protect circulation. Bedroom 3 is set up as a study that can convert back to a bedroom. The 2,800 mm ceiling leaves 500 mm above the proposed 2,300 mm cabinets.
+The left dining bench and two end chairs leave 1,300 mm between the table and the coffee bar. The cane screen sits 500 mm past the end of the entrance wall. In the viewer choose Entrance to fold it or see the coffee station. Select Kitchen to look inside the joinery.
 
-## Interior design files
+[Design PDF](Oak-Linen-Design.pdf) · [CAD](Oak-Linen-Layout.dxf) · [Layered SVG](Oak-Linen-Plan.svg) · [Elevation](Oak-Linen-Elevation.svg)
 
-Start with [the four-page booklet](Oak-Linen-Design.pdf). The [CAD plan](Oak-Linen-Layout.dxf) uses millimetres at 1:1. The [plan](Oak-Linen-Plan.svg) and [kitchen elevation](Oak-Linen-Elevation.svg) are editable vectors. Import the [apartment](Oak-Linen-Apartment.glb), [living and dining room](Oak-Linen-Living.glb) or [kitchen](Oak-Linen-Kitchen.glb) into a 3D editor in metres.
+Use the floor plan for layout. The front elevation looks towards the kitchen from the aisle, so the window appears on the right. The 8,500 mm width and 9,900 mm depth refer to different wall lines. Confirm all dimensions, the service corner in Bath 1, wet-area tile performance and appliance clearances on site. Ceiling height is 2,800 mm. The generated concept images illustrate the proposed finishes. The model uses procedural material approximations, illustrative lighting and removable walls for visibility.
 
-The 8,500 mm span and 9,900 mm depth refer to different wall lines on the supplied plan. Room dimensions and clearances are estimates. The renders illustrate finishes. Confirm the walls, door swings, services, appliance requirements and levels on site before fabrication.
+## Use and edit
 
-## Website
+Open index.html in a modern browser. GitHub Pages serves these static files from the root of main. The seven GLBs use metres. The DXF uses millimetres. Model coordinates in the source are in millimetres with X towards the right and Z down the plan. Each room study retains the apartment origin. The complete model shows furniture in context. Close-ups omit some walls and adjacent objects.
 
-GitHub Pages serves the root of main. Open index.html locally to use the site offline. No build is needed to view the checked-in files.
+Use Node.js 22.15 or newer and run `npm ci`. Rebuild app.js with `bash compile.sh` after editing the interface, room notes, elevation or camera positions. To change geometry edit dims.json and model.mjs. Edit surfaces.mjs for textures and angles.mjs for camera settings. Update the SVG, PDF, DXF and written dimensions separately.
 
-The kitchen and living room can be viewed separately. The cutaway hides objects between the camera and the selected detail, such as the television or paper lantern. The GLBs include the furniture and procedural textures. Lighting for the web viewer is baked separately so the editable models can be relit freely. Lighting and outdoor views are illustrative.
+For geometry changes rebuild lighting, models, room thumbnails and bundle. Linux needs a C++17 compiler, Embree 4, OpenMP and ImageMagick.
 
-Use Node.js 22.15 or later. Install dependencies with npm ci. For changes to the interface or notes, run bash compile.sh. To change geometry or materials edit dims.json, model.mjs and surfaces.mjs. Run node export.mjs to rebuild the three models. Recompute the lighting after moving, adding or removing geometry.
-
-### Rebuilding the vertex lighting
-
-Use a C++17 compiler with OpenMP and Embree 4. From the root directory on Linux run
-
-```sh
+~~~sh
 g++ -O3 -std=c++17 -fopenmp daylight.cpp -lembree4 -o daylight
 node bake.mjs 192
+node export.mjs
+node stills.mjs
 bash compile.sh
-```
-
-Commit illumination.json, app.js and the GLBs alongside source edits. Check dimensions in app.mjs and index.html too. The SVG, DXF and PDF are maintained separately. Rebuild after changing the elevation SVG because the viewer bundles it in app.js.
+~~~
 
 Third-party credits are in Three-LICENSE.txt, dm-sans-license.txt and lora-license.txt.

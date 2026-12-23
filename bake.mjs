@@ -4,7 +4,7 @@ import {spawnSync} from 'node:child_process'
 import {writeFileSync} from 'node:fs'
 import {gzipSync} from 'node:zlib'
 const maps={}
-for(const key of ['kitchen','living','home']){
+for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2']){
  const {root,fronts,wallGroup}=build(key)
  root.scale.setScalar(1);root.updateMatrixWorld(true)
  const xyz=[],norm=[],tri=[],tags=[],p=new T.Vector3()
@@ -12,7 +12,7 @@ for(const key of ['kitchen','living','home']){
    if(!o.isMesh)return
    const g=o.geometry,a=g.attributes.position,n=g.attributes.normal,start=xyz.length/3,m=new T.Matrix3().getNormalMatrix(o.matrixWorld),s=o.material.name
    const inside=key==='kitchen'&&o.parent.parent?.name==='Kitchen'
-   const sky=s==='scenery'||s==='glass', light=s==='light'||s==='paper'
+   const sky=s==='scenery'||s==='glass'||s==='clear', light=s==='light'||s==='paper'
    for(let i=0;i<a.count;i++){
      p.fromBufferAttribute(a,i).applyMatrix4(o.matrixWorld);xyz.push(p.x,p.y,p.z)
      let shelf=inside&&p.z>=9234&&p.y<2300&&(p.y<861||p.y>1540||p.x>5735)

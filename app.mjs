@@ -5,41 +5,76 @@ import elevation from './Oak-Linen-Elevation.svg'
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
 const show=(s,a)=>$(s).hidden=!a
 const buttons=(query,i)=>all(query).forEach((b,n)=>b.setAttribute('aria-pressed',i===n))
-let photo=0,which='kitchen',v,cut=false,expanded=null,zone=0
+let photo=0,which='home',v,cut=false,expanded=null,zone=0
+const rooms={
+ home:['Apartment','Apartment','Start with the full layout. Raise the walls to see the 2,800 mm ceiling and the 500 mm above the tall kitchen cabinets. Use Top view to match the floor plan.','Raise walls','Lower walls','Top view'],
+ living:['Living & dining','Living','Two end chairs and a left-wall storage bench seat four. The 1,300 mm gap between the dining table and the coffee bar keeps the route to the sofa open.','Dining view','','Sofa view'],
+ kitchen:['Kitchen','Kitchen','The sink and hob have traded places. Viewed from the aisle, the hob is on the right by the window. Open the cabinetry to see the baskets, drawers, bins and extractor.','Look inside','Show fronts','Front view'],
+ entry:['Entrance','Entry','The two cane panels extend 500 mm from the right wall, 500 mm beyond the entrance return. Fold them against the wall to make space for bulky items.','Fold screen','Extend screen','Top view'],
+ bedroom:['Bedroom 1','Bedroom','The queen bed sits 225 mm from the window return. A 940 mm gap separates it from the wardrobe. Sage washi wallpaper runs behind the oak headboard.','Bed detail','','Front view'],
+ bath1:['Bath 1','Bath-1','The straight left wall meets the window wall in a U-shaped enclosure. A 705 mm fixed panel and 675 mm hinged door span the 1,380 mm shower. Verify the corner is free of services.','Hide screen','Show screen','Side view'],
+ bath2:['Bath 2','Bath-2','A fixed glass panel protects the vanity side of this 1,330 mm shower. Both bathrooms have sand porcelain walls, fine terrazzo floors and mirrored storage.','Hide screen','Show screen','Side view']
+}
+const photos=[
+ ['living','Living.png?c','The storage bench sits on the left opposite a slim oak coffee bar. A chair at each end keeps the aisle open from the entrance to the living room.','Dining nook facing a slim coffee bar, with the sofa and TV beyond.',[['Table','1,250 × 700 mm'],['Coffee bar','1,100 × 350 mm'],['Clear aisle','1,300 mm']]],
+ ['kitchen','Kitchen.png?c','One straight run keeps the kitchen open. The induction hob sits at the window end, with a clear preparation space between it and the sink.','Oak drawers, ivory cupboards and a hob by the window on the right.',[['Kitchen','3,780 × 1,580 mm'],['Prep space','750 mm'],['Counter aisle','980 mm']]],
+ ['home','home0.webp','Three bedrooms, one fitted as a study. Explore the plan from above or open each room to check storage and finishes.','Cutaway view of the complete apartment.',[['Floor area','820 sq ft'],['Ceiling','2,800 mm'],['Reference span','8,500 mm']]]
+]
+function lower(){
+ const page=location.hash.slice(1)||'interiors'
+ const name=page==='interiors'?photos[photo][0]:page==='viewer'?which:null
+ show('#joinery',name==='kitchen');show('#livingnotes',name==='living')
+ show('#finishes',page==='interiors'||page==='plan'||page==='viewer')
+ show('#rooms',page==='viewer')
+}
 function gallery(i){
  photo=i
- $('#hero').src=i?'Living.png':'Kitchen.png'
- $('#hero').classList.toggle('mirrored',!i)
- $('#hero').alt=i?'Narrow living and dining room with a lift-up bench on the right and a shallow oak console opposite the sofa.':'Oak drawers and ivory cupboards. The fridge is on the left and the sink is at the window end.'
- $('#headline').textContent=i?'Living & dining':'The kitchen'
- $('#description').textContent=i?'A padded bench seats two and hides spare linen. Keeping the table close to the wall leaves a clear route from the entry to the sofa.':'A 600 mm deep run of oak drawers and ivory cupboards keeps the aisle open. The pantry puts dry goods beside the fridge.'
- $('#spec').innerHTML=(i?[['Room width','2,730 mm'],['Lift-up bench','1,500 × 425 mm'],['Dining table','1,250 × 700 mm']]:[['Kitchen size','3,780 × 1,580 mm'],['Ceiling height','2,800 mm'],['Clear aisle','980 mm']]).map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join('')
- buttons('[data-photo]',i)
- if(!location.hash||location.hash==='#interiors'){show('#joinery',!i);show('#livingnotes',!!i)}
+ const [room,img,description,alt,stats]=photos[i]
+ $('#hero').src=img;$('#hero').alt=alt
+ $('.legend').textContent=i===2?'3D cutaway':'Concept render'
+ $('#headline').textContent=rooms[room][0]
+ $('#description').textContent=description
+ $('#spec').innerHTML=stats.map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join('')
+ buttons('[data-photo]',i);lower()
 }
 all('[data-photo]').forEach((b,i)=>b.onclick=()=>gallery(i))
-$('#explore').onclick=()=>{which=photo?'living':'kitchen';location.hash='viewer'}
+$('#explore').onclick=()=>{which=photos[photo][0];location.hash='viewer'}
 function openModel(type){
- which=type;const home=type==='home',living=type==='living'
+ which=type
  v??=viewer($('#model'))
- v.open(type)
- $('#modeltitle').textContent=home?'The apartment':living?'Living & dining':'The kitchen'
- $('#modeldesc').textContent=living?'Two chairs face the lift-up bench. The table sits along the wall to leave the route from the entry to the sofa clear. Choose a closer view below.':home?'Raise the walls to see the full 2,800 mm ceiling height. The 2,300 mm wardrobes and kitchen cabinets leave 500 mm above them.':'The 2,300 mm cabinets leave 500 mm to the 2,800 mm ceiling. Hide the fronts to see the pantry baskets, drawers, bins and extractor housing.'
- $('#ortho').textContent=home?'Top view':living?'Sofa view':'Front view'
- $('#glb').href='Oak-Linen-'+(home?'Apartment':living?'Living':'Kitchen')+'.glb'
- buttons('[data-model]',home?2:living?1:0);toggle(false)
+ v.open(type).catch(e=>{console.error(e);$('.status').textContent='Unable to load this view. Try a different room or download the model.'})
+ const [title,file,desc,,,view]=rooms[type]
+ $('#modeltitle').textContent=title
+ $('#modeldesc').textContent=desc
+ $('#ortho').textContent=view
+ $('#room').value=type
+ $('#glb').href='Oak-Linen-'+file+'.glb?c'
+ buttons('#roomlist button',Object.keys(rooms).indexOf(type))
+ show('#coffeeView',type==='entry')
+ toggle(false);lower()
 }
 function toggle(value){
- if(which==='living'){
-   $('#cut').textContent='Dining view';$('#cut').removeAttribute('aria-pressed');cut=false;return
- }
- cut=value;v.cut(cut);$('#cut').setAttribute('aria-pressed',String(cut))
- $('#cut').textContent=which==='home'?(cut?'Lower walls':'Raise walls'):(cut?'Show fronts':'Look inside')
+ let [,,,a,b]=rooms[which]
+ cut=b?value:false
+ $('#cut').textContent=cut?b:a
+ if(b)$('#cut').setAttribute('aria-pressed',String(cut))
+ else $('#cut').removeAttribute('aria-pressed')
+ if(value||b)v.cut(value)
 }
-all('[data-model]').forEach(b=>b.onclick=()=>openModel(b.dataset.model))
+for(const [mode,[title]] of Object.entries(rooms)){
+ $('#room').add(new Option(title,mode))
+ const b=document.createElement('button')
+ b.innerHTML='<img src="'+mode+'0.webp" alt="">'+title
+ b.onclick=()=>{openModel(mode);$('#viewer').scrollIntoView({block:'start'})}
+ $('#roomlist').append(b)
+}
+$('#room').onchange=e=>openModel(e.target.value)
 $('#ortho').onclick=()=>v.reset(true)
-$('#cut').onclick=()=>which==='living'?v.cut(true):toggle(!cut);$('#minusBtn').onclick=()=>v.zoom(.83)
-$('#plusBtn').onclick=()=>v.zoom(1.2);$('#resetBtn').onclick=()=>v.reset()
+$('#coffeeView').onclick=()=>v.reset(2)
+$('#cut').onclick=()=>toggle(!cut)
+$('#minusBtn').onclick=()=>v.zoom(.83)
+$('#plusBtn').onclick=()=>v.zoom(1.2)
+$('#resetBtn').onclick=()=>{toggle(false);v.reset()}
 function resizeMap(){
  const b=$('#planbox'),m=$('#map')
  if(!b.clientWidth)return
@@ -83,16 +118,15 @@ info.cabs.forEach(([name,width],i)=>{
  const el=$('#bay-'+i);el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',name+' '+width+' mm');el.onclick=()=>cabPick(i);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cabPick(i)}}
 })
 const files=[
- ['Oak-Linen-Design.pdf','Design booklet','Concept views, plan, kitchen elevation and site checks'],
- ['Oak-Linen-Layout.dxf','Editable CAD plan','Proposed layout at 1:1 in millimetres'],
- ['Oak-Linen-Plan.svg','Layered floor plan','Furniture, openings and storage locations'],
- ['Oak-Linen-Elevation.svg','Kitchen elevation','Six cabinet bays as seen from the aisle'],
- ['Oak-Linen-Kitchen.glb','Kitchen model','Cabinets, fittings, extractor and appliances'],
- ['Oak-Linen-Apartment.glb','Apartment model','Furnished 3D layout with full-height walls'],
- ['Oak-Linen-Living.glb','Living & dining model','Dining bench, table, chairs and lounge furniture'],
- ['Kitchen.png','Kitchen render','Finish reference in the original camera orientation'],
- ['Living.png','Living & dining render','Finish reference for the bench and media wall']]
-$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
+ ['Oak-Linen-Design.pdf','Revision C · Design PDF','Floor plan, finishes, bathroom layouts and elevations'],
+ ['Oak-Linen-Layout.dxf','Editable CAD plan','Millimetres at 1:1, with separate finish layers'],
+ ['Oak-Linen-Plan.svg','Layered floor plan','Furniture, finish codes and clearances'],
+ ['Oak-Linen-Elevation.svg','Kitchen elevation','All six cabinet bays viewed from the aisle'],
+ ...Object.values(rooms).map(([title,file])=>['Oak-Linen-'+file+'.glb',title+' · 3D model','Textured geometry in metres']),
+ ['Kitchen.png','Kitchen concept','Finish study from the aisle'],
+ ['Living.png','Living & dining concept','Left dining bench and coffee station'],
+ ['Finishes.png','Material palette','Linen, washi, travertine and terrazzo studies']]
+$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'?c" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
 function route(){
  if(expanded)focusBox(expanded)
  let id=location.hash.slice(1)
@@ -100,13 +134,8 @@ function route(){
  all('nav a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  all('.section').forEach(s=>s.hidden=s.id!==id)
  show('#notes',id==='plan')
- function updateLower(){
-   const isK=id==='interiors'?!photo:id==='viewer'&&which==='kitchen'
-   show('#joinery',isK);show('#livingnotes',(id==='interiors'&&photo)||(id==='viewer'&&which==='living'))
- }
  if(id==='viewer')openModel(which);else v?.pause()
- all('[data-model]').forEach(b=>b.onclick=()=>{openModel(b.dataset.model);updateLower()})
- updateLower()
+ lower()
  if(id==='plan')resizeMap()
  window.scrollTo(0,0)
 }

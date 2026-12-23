@@ -1,20 +1,86 @@
 {
- "zones":[
- ["Kitchen","3,780 × 1,580 mm","Keep the counter on one side. Nine drawers, a pull-out pantry and closed upper cabinets take everyday items off the worktop. The open yard door comes within about 270 mm of the counter, so close it before pulling out drawers."],
- ["Entry","700 × 250 mm","Fit a ventilated tilt-out shoe cabinet inside the front door, against the kitchen return. It leaves about 1,130 mm across the entry when closed. Test a pair of your largest shoes in the actual fitting before ordering."],
- ["Dining","1,500 × 425 mm","A bench with two lift-up lids takes table linen and occasional serving pieces. Use a movable 1,250 × 700 mm table so the lids can open. With both chairs tucked in, about 1,230 mm remains on the passage side."],
- ["Living","1,800 × 300 mm","Float a four-door oak console beneath the TV. Use it for shallow devices, remotes and cables. Keep a removable back and ventilation. Check cable bends before selecting equipment."],
- ["Bedroom 1","1,450 × 595 mm","Use sliding wardrobe doors on the bathroom approach. The path beside the wardrobe is about 935 mm wide. A 2,000 × 1,500 mm lift-up bed keeps bedding accessible without pulling drawers into the 730 mm foot space."],
- ["Bedroom 2","1,150 × 600 mm","Use the 1,180 mm recess for a wardrobe with 15 mm fitting space on each side. A single bed leaves about 915 mm in front of the wardrobe. Confirm the recess, curtain track and window opening first."],
- ["Study","1,200 × 400 mm","Bedroom 3 gets shallow file storage and a freestanding 1,400 × 600 mm desk beyond the door swing. Keep the desk removable so this room can return to sleeping use. Measure the window and sill before fitting the desk."],
- ["Bathrooms","600 × 130 mm each","Place a shallow mirrored cabinet above each basin. Keep plumbing and service access clear. Leave the 730 mm deep yard free of new cupboards and confirm washing machine depth, hoses and access."]
- ],
- "cabs":[
- ["Fridge bay","730","Allow a provisional 650 mm depth, leaving about 930 mm opposite. Check the exact fridge, ventilation gaps, hinge side and full door opening before fixing this bay."],
- ["Pull-out pantry","350","Six pull-out baskets keep dry goods visible from either side. Store rice and heavy containers low. Confirm basket capacity and pull-out travel with the supplier."],
- ["Landing drawers","450","Keep this stretch of counter free for setting down groceries and hot pans. Four drawers below hold utensils, wraps, spices and small tools."],
- ["Induction hob","600","Two deep drawers hold pots and lids. Allow a fixed panel above the drawers for the appliance. Reserve the overhead bay for the hood and confirm the cut-out, ventilation and power requirements."],
- ["Prep drawers","750","The longest uninterrupted prep surface sits between the sink and hob. Divide the top drawer for knives and utensils, the middle for bowls and the lower drawer for small appliances."],
- ["Sink base","800","Keep the sink at the window end near the indicated plumbing. Fit bins around the trap, use a removable drip tray and leave the shut-off valves accessible."]
- ]
+  "zones": [
+    [
+      "Kitchen",
+      "3,780 × 1,580 mm",
+      "The hob occupies the window end on the left of the plan. A 750 mm prep counter separates it from the relocated sink. Check the 165 mm side clearance, yard door, extraction and plumbing before ordering."
+    ],
+    [
+      "Entry",
+      "700 × 250 mm",
+      "Fit a ventilated tilt-out shoe cabinet inside the front door, against the kitchen return. It leaves about 1,130 mm across the entry when closed. Test a pair of your largest shoes in the actual fitting before ordering."
+    ],
+    [
+      "Dining",
+      "1,500 × 425 mm",
+      "Two lift-up bench lids on the left hold linen and serving pieces. A 1,250 × 700 mm table with a chair at each end leaves 1,300 mm to the coffee bar."
+    ],
+    [
+      "Living",
+      "1,800 × 300 mm",
+      "A floating oak console hides cables and remotes. Ivory linen wallpaper spans 2,550 mm behind the sofa and stops just before the dining area."
+    ],
+    [
+      "Bedroom 1",
+      "1,450 × 595 mm",
+      "The lift-up queen bed sits 600 mm closer to the window with 225 mm for curtains and 940 mm to the wardrobe. Soft sage washi covers the headboard wall."
+    ],
+    [
+      "Bedroom 2",
+      "1,150 × 600 mm",
+      "Use the 1,180 mm recess for a wardrobe with 15 mm fitting space on each side. A single bed leaves about 915 mm in front of the wardrobe. Confirm the recess, curtain track and window opening first."
+    ],
+    [
+      "Study",
+      "1,200 × 400 mm",
+      "Bedroom 3 gets shallow file storage and a freestanding 1,400 × 600 mm desk beyond the door swing. Keep the desk removable so this room can return to sleeping use. Measure the window and sill before fitting the desk."
+    ],
+    [
+      "Bathrooms",
+      "1,380 / 1,330 mm wide",
+      "Bath 1 has a U-shaped surround and a full-width shower with a hinged door. Bath 2 has a fixed glass panel. Both have mirrored storage, sand porcelain walls and fine terrazzo floors. Confirm the service locations on site."
+    ],
+    [
+      "Coffee bar",
+      "1,100 × 350 mm",
+      "The right wall holds ivory cupboards, an oak counter and two open shelves. Confirm machine depth, cable room and socket position."
+    ],
+    [
+      "Cane screen",
+      "500 × 1,800 mm",
+      "Two 250 mm leaves fold against the right wall. The screen sits 500 mm beyond the short entrance wall and clears the open door by about 440 mm. The diagonal gap to the shoe cabinet is about 870 mm."
+    ]
+  ],
+  "cabs": [
+    [
+      "Fridge bay",
+      "730",
+      "Allow a provisional 650 mm depth, leaving about 930 mm opposite. Check the exact fridge, ventilation gaps, hinge side and full door opening before fixing this bay."
+    ],
+    [
+      "Pull-out pantry",
+      "350",
+      "Six pull-out baskets keep dry goods visible from either side. Store rice and heavy containers low. Confirm basket capacity and pull-out travel with the supplier."
+    ],
+    [
+      "Landing drawers",
+      "350",
+      "Keep this stretch of counter free for setting down groceries and hot pans. Four drawers below hold utensils, wraps, spices and small tools."
+    ],
+    [
+      "Sink base",
+      "800",
+      "The sink sits between the prep drawers and the 350 mm landing. Fit bins around the trap and verify the new drain route, water supply and access to shut-off valves."
+    ],
+    [
+      "Prep drawers",
+      "750",
+      "The longest uninterrupted prep surface sits between the sink and hob. Divide the top drawer for knives and utensils, the middle for bowls and the lower drawer for small appliances."
+    ],
+    [
+      "Induction hob",
+      "600",
+      "The hob sits at the window end with two deep drawers below and a concealed hood above. Check side clearance, yard door swing, extraction and power."
+    ]
+  ]
 }

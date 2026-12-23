@@ -29,7 +29,7 @@ export function panel(w,h,d,r,step){
  for(let [name,v,count] of [['position',pos,3],['normal',norm,3],['uv',uv,2]])g.setAttribute(name,new T.Float32BufferAttribute(v,count))
  g.setIndex(ix);return g
 }
-export const textureOf={oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
+export const textureOf={flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
 export function uvProject(g,key){
  const tex=textureOf[key]
  if(!tex)return
@@ -46,7 +46,9 @@ export function uvProject(g,key){
    }else if(tex==='planks'){u=x/1020;v=z/2700}
    else if(tex==='steel'){u=u/1100;v=v/750}
    else if(tex==='leaves'){u=u/1720;v=.5-y/(sz.y*1.02)}
-   else {let scale=({weave:245,rug:340,plaster:560,limestone:1010})[tex];u/=scale;v/=scale}
+   else if(tex==='chips'){u=u/300+.5;v=v/300+.5}
+   else if(tex==='sand'){u=u/600+.5;v=(y+sz.y/2)/300}
+   else {let scale=({cane:94,washi:486,flax:310,weave:245,rug:340,plaster:560,limestone:1010})[tex];u/=scale;v/=scale}
    uv.setXY(i,u,v)
  }
 }
@@ -66,7 +68,21 @@ export function surfaceMap(name){
  for(let y=0;y<N;y++)for(let x=0;x<N;x++){
    const i=4*(x+y*N),a=x/N,b=y/N,f=rand()-.5
    let c=243,r=0,g=0,B=0
-   if(name==='timber'||name==='planks'){
+   if(name==='flax'){
+     c=238+23*f+16*noise(a*90,b*6,90,6)+19*noise(a*11,b*105,11,105)+9*(Math.sin(x*Math.PI/2)+Math.sin(y*Math.PI/2))
+   }else if(name==='washi'){
+     c=246+f*16+14*noise(a*8,b*8,8,8)+9*noise(a*104,b*110,104,110)+31*(Math.abs(noise((a+b)*40,b*3,40,3))>.422?1:0)
+   }else if(name==='sand'){
+     c=243+9*f+15*noise(4*a,65*b,4,65)+12*noise(a*6,b*8,6,8)-(f>.46?20:0)
+     if(x<2||y<3)c-=53
+   }else if(name==='chips'){
+     const n=noise(a*58,b*58,58,58)
+     c=231+6*f+(n>.2?24:n<-.22?-46:9*n)
+     if(x<3||y<3)c-=58
+   }else if(name==='cane'){
+     const u=x%32,v=y%32
+     c=(u<6||v<6||(x+y)%32<6||(x-y+256)%32<6?226:118)+12*f
+   }else if(name==='timber'||name==='planks'){
      const pl=name==='planks',p=pl?Math.floor(a*6):0
      let A=pl?(a*6-p)*.55+p*.117:a
      let h=A+.032*noise(7*A,4*b,7,4)+.005*Math.sin(12.566*b+6.283*A)

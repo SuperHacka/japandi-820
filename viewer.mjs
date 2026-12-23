@@ -1,3 +1,4 @@
+import {angles,screen} from './angles.mjs'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {build} from './model.mjs'
@@ -36,7 +37,7 @@ export async function finish(obj,mode){
     }
     g.setAttribute('color',new T.BufferAttribute(colors,3))
     uvProject(g,key)
-    o.material=materials[key]??=new T.MeshBasicMaterial({name:key,color:o.material.color,vertexColors:true,map:surfaceMap(textureOf[key])||null})
+    o.material=materials[key]??=new T.MeshBasicMaterial({name:key,transparent:key==='clear',opacity:key==='clear'?.16:1,depthWrite:key!=='clear',color:o.material.color,vertexColors:true,map:surfaceMap(textureOf[key])||null})
   })
   return obj
 }
@@ -58,6 +59,7 @@ export function soft(canvas){
     const cp=new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse)
     scene.traverseVisible(o=>{
       if(!o.isMesh)return
+      if(o.material.name==='clear')return
       const gm=o.geometry,a=gm.attributes.position,id=gm.index?.array,co=gm.attributes.color.array,uv=gm.attributes.uv.array
       const mat=new T.Matrix4().multiplyMatrices(cp,o.matrixWorld).elements,tex=o.material.map?.image,N=tex?.width||1,mask=N-1,buf=tex?.data
       if(xyz.length<a.count*3)xyz=new Float32Array(a.count*3)
@@ -112,12 +114,16 @@ export function viewer(canvas){
   const models={}
   let mode='kitchen',obj,active=false,scheduled=false,cutaway=false,preset=0
   function sightlines(){
+    if(!obj)return
     if(mode==='living'){
       const sofa=preset===1
       obj.wallGroup.visible=sofa&&cam.position.x>5.5
       obj.root.getObjectByName('Media screen').visible=sofa||cam.position.x>orbit.target.x
       obj.root.getObjectByName('Rice paper pendant').visible=!sofa
       obj.root.getObjectByName('Dining for four').visible=!sofa
+      obj.root.getObjectByName('Dining bench').visible=!sofa
+      obj.root.getObjectByName('Folding screen').visible=!sofa
+      obj.root.getObjectByName('Coffee bar').visible=!sofa
     }else if(mode==='home'){
       obj.root.getObjectByName('Framed prints').visible=cutaway
       obj.root.getObjectByName('Rice paper pendant').visible=cutaway
@@ -130,16 +136,13 @@ export function viewer(canvas){
     if(!W||!H)return
     if(resize){if(gl)gl.setSize(W,H,false);else cpu.resize(W,H)}
     const aspect=W/H
-    const sizes=mode==='home'?[13.95,13.5]:mode==='living'?(preset===1?[3.95,4.6]:preset===2?[3.92,4.75]:[6.38,8.4]):preset===1?[3.62,4.58]:[4.36,5.12]
+    const sizes=angles[mode][preset].slice(2)
     let hh=Math.max(sizes[0],sizes[1]/aspect)/2
     cam.top=hh;cam.bottom=-hh;cam.left=-hh*aspect;cam.right=hh*aspect;cam.updateProjectionMatrix();queue()
   }
   function reset(front=false){
-    preset=front?1:0
-    const home=mode==='home',living=mode==='living'
-    let target=home?[4.25,.78,4.8]:living?[7.05,1.21,4.10]:[4.90,1.32,9.18]
-    let offset=home?front?[0,19,.02]:[3.7,18.6,-6.4]:living?[-9,5.75,4.95]:front?[0,.05,-9]:[3.8,3.15,-9.6]
-    if(living&&front){target=[7.05,1.17,2.24];offset=[-.67,2.96,8.5]}
+    preset=front===2?2:front?1:0
+    const [target,offset]=angles[mode][preset]
     orbit.target.set(...target);cam.position.copy(orbit.target).add(new T.Vector3(...offset))
     cam.zoom=1;fit(false);orbit.update();queue()
   }
@@ -148,11 +151,12 @@ export function viewer(canvas){
     if(obj){
       if(mode==='home')obj.wallGroup.scale.y=obj.glass.scale.y=on?1:.28
       else if(mode==='kitchen')obj.fronts.visible=!on
+      else if(mode==='entry')screen(obj.root,on)
+      else if(mode.startsWith('bath'))obj.root.getObjectByName('Shower glass').visible=!on
     }
-    if(mode==='living'&&on){
-      preset=2;orbit.target.set(7.42,1.04,6.2)
-      cam.position.copy(orbit.target).add(new T.Vector3(-7,4.2,3.5))
-      cam.zoom=1;fit(false);orbit.update()
+    if(mode==='living'&&on)reset(2)
+    if(mode==='bedroom'&&on){
+      reset(true);cam.zoom=1.27;orbit.target.y-=.3;cam.position.y-=.3;cam.updateProjectionMatrix();orbit.update()
     }
     queue()
   }
