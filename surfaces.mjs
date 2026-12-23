@@ -29,7 +29,7 @@ export function panel(w,h,d,r,step){
  for(let [name,v,count] of [['position',pos,3],['normal',norm,3],['uv',uv,2]])g.setAttribute(name,new T.Float32BufferAttribute(v,count))
  g.setIndex(ix);return g
 }
-export const textureOf={runner:'rug',trim:'timber',archGrain:'timber',confetti:'confetti',flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
+export const textureOf={charcoal:'weave',teak:'timber',teakShade:'timber',runner:'rug',trim:'timber',archGrain:'timber',confetti:'confetti',flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
 export function uvProject(g,key,origin){
  const tex=textureOf[key]
  if(!tex||key==='archGrain')return

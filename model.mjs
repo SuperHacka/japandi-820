@@ -2,10 +2,10 @@ import * as T from 'three'
 import {panel} from './surfaces.mjs'
 import dims from './dims.json' with {type:'json'}
 export {dims}
-const col={confetti:0xfffefb,poppy:0xe48832,mirror:0xbbc9c4,clear:0xc5e2dd,sand:0xead5bc,chips:0xe0d3bf,flax:0xffead0,washi:0xcbd0b6,cane:0xd5a665,paper:0xffefcf,cream:0xfff1d9,oat:0xf2e4cd,olive:0x828366,fawn:0xc28a64,tea:0x835132,ink:0x282922,forest:0x46583b,leaf:0x99a566,brass:0xb39562,scenery:0xffffff,porcelain:0xfff9e9,ceramic:0xe4d9c5,art:0xfcf2da,throw:0xd5b590,rug:0xd6bfa2,white:0xf7f5ec,upper:0xfff8ea,linen:0xe4daca,oak:0xe3bc8e,oak2:0xd3a775,bark:0x94683b,walnut:0x895936,soot:0x34362e,black:0x252625,silver:0xc3bfb3,slate:0x56534d,metal:0x909795,green:0x718157,light:0xffdf9c,earth:0xc28d67,floor:0x62381b,trim:0x62381b,archGrain:0x62381b,runner:0xefe1c7,halo:0xffe0a2,stone:0xe5dbcb,wall:0xf6f1e8,top:0xf0e4d1,glass:0xabc3c1,wet:0xe6dfd2,tile:0xf1e8dd,shadow:0x5a4a3b,inside:0xb18c64}
+const col={charcoal:0x504e50,piping:0x2a272a,teak:0x876145,teakShade:0x765339,confetti:0xfffefb,poppy:0xe48832,mirror:0xbbc9c4,clear:0xc5e2dd,sand:0xead5bc,chips:0xe0d3bf,flax:0xffead0,washi:0xcbd0b6,cane:0xd5a665,paper:0xffefcf,cream:0xfff1d9,oat:0xf2e4cd,olive:0x828366,fawn:0xc28a64,tea:0x835132,ink:0x282922,forest:0x46583b,leaf:0x99a566,brass:0xb39562,scenery:0xffffff,porcelain:0xfff9e9,ceramic:0xe4d9c5,art:0xfcf2da,throw:0xd5b590,rug:0xd6bfa2,white:0xf7f5ec,upper:0xfff8ea,linen:0xe4daca,oak:0xe3bc8e,oak2:0xd3a775,bark:0x94683b,walnut:0x895936,soot:0x34362e,black:0x252625,silver:0xc3bfb3,slate:0x56534d,metal:0x909795,green:0x718157,light:0xffdf9c,earth:0xc28d67,floor:0x62381b,trim:0x62381b,archGrain:0x62381b,runner:0xefe1c7,halo:0xffe0a2,stone:0xe5dbcb,wall:0xf6f1e8,top:0xf0e4d1,glass:0xabc3c1,wet:0xe6dfd2,tile:0xf1e8dd,shadow:0x5a4a3b,inside:0xb18c64}
 export function build(model='kitchen',exportOnly=false){
  const bedMode=model==='bedroom', bathMode=model.startsWith('bath'),foyer=model==='entry',apt=model==='home', lounge=model==='living', step=exportOnly?8000:apt?83:lounge?42:foyer||bedMode||bathMode?33:24, root=new T.Group(), mats={},parts=[],cache={}
- root.name=model==='passage'?'Walnut passage':model==='guest'?'Bedroom 2':model==='garden'?'AC garden':bedMode?'Bedroom 1':bathMode?model:foyer?'Entrance':lounge?'Living and dining':apt?'Apartment cutaway':'Kitchen joinery'
+ root.name=model==='study'?'Study and daybed':model==='passage'?'Walnut passage':model==='guest'?'Bedroom 2':model==='garden'?'AC garden':bedMode?'Bedroom 1':bathMode?model:foyer?'Entrance':lounge?'Living and dining':apt?'Apartment cutaway':'Kitchen joinery'
  let owner=root,grp=(name,parent=root)=>{let g=new T.Group();g.name=name;parent.add(g);return g}
  function mat(s){
   let type=['metal','silver','slate'].includes(s)
@@ -206,8 +206,8 @@ export function build(model='kitchen',exportOnly=false){
    box(100,-215,950,310,0,2300,'oak2',3)
    for(let i=0;i<2;i++){
      const X=104+449*i,Z=95+20*i
-     box(X,Z,492,20,55,2240,'oak',3)
-     for(let j=0;j<12;j++)box(X+7+j*40,Z+20,19,3,70,2210,'oak2',1)
+     box(X,Z,492,20,358,1937,'oak',3)
+     for(let j=0;j<12;j++)box(X+7+j*40,Z+20,19,3,370,1910,'oak2',1)
      box(X+(i?438:36),Z+21,13,5,896,343,'walnut',2)
    }
    owner=grp('Wardrobe and dressing table')
@@ -332,7 +332,7 @@ export function build(model='kitchen',exportOnly=false){
     for(let h of [850,2183])box(1235,290,1580,48,h,37,'slate')
     for(let i=0;i<13;i++)cyl(i<6?1140+i*43:2500+(i-6)*42,440+19*Math.cos(i*3.14),38,10,2550,'oat',32)
     rod([1090,2564,416],[2790,2564,416],16,'brass')
-    box(440,410,1955,1930,2,15,'rug',6)
+    box(440,548,1955,1792,2,15,'rug',6)
    }
    owner=apt?wallGroup:grp('Washi')
    box(85,-215,4,3215,0,2800,'washi')
@@ -510,7 +510,7 @@ export function build(model='kitchen',exportOnly=false){
    }
 
    for(let x of [4865,4950])box(x,375,14,22,838,617,'ink',4)
-   box(3520,5815,188,169,740,22,'olive',6);cup(3580,6780,740)
+
 
    for(let i=0;i<6;i++)box(7278,8215+i*98,14,68,172,797,'oak',3)
  }
@@ -659,14 +659,6 @@ export function build(model='kitchen',exportOnly=false){
   for(let [name,x,z,w,d,h,side,n] of dims.blocks){
     if(lounge&&!['Dining bench','Media console'].includes(name))continue
     owner=grp(name)
-    if(name==='Desk'){
-      box(x,z,w,d,715,25,'oak',5)
-      for(let D of [z+33,z+d-58])box(x+15,D,w-30,25,0,715,'oak')
-      box(x+376,z+408,120,576,738,25,'slate')
-      box(x+423,z+672,42,56,760,150,'metal')
-      box(x+420,z+385,32,630,875,370,'soot',10)
-      box(x+139,z+465,142,469,745,12,'white',3);continue
-    }
     let b=name==='Media console'?190:60
     if(name==='Dining bench') h=412;
     if(b<100)box(x+35,z+40,w-70,d-80,0,b,'bark')
@@ -695,7 +687,24 @@ export function build(model='kitchen',exportOnly=false){
  if(apt||bedMode){
   owner=grp('Bedrooms')
   function bed(x,z,w,d,main){
-    box(x,z,w,d,33,295,'oak',12);for(let j of [0,1])box(x+20+j*(w/2),z+d,w/2-40,7,85,190,'oak2',5)
+    owner=grp('P1 oak platform and nook bridge')
+    box(116,166,1938,1864,0,56,'walnut',6)
+    box(100,135,950,425,48,251,'oak2',4)
+    box(100,135,950,425,299,29,'oak',4)
+    box(113,146,922,400,328,3,'bark',2)
+    box(118,151,912,390,330,4,'oak',2)
+    box(487,513,163,12,334,2,'walnut',1)
+    box(101,117,948,18,0,349,'upper',2)
+    box(x,z,w,d,52,247,'oak2',3)
+    box(x,z,w,d,299,29,'oak',5)
+    for(const [a,b] of [[85,606],[691,686],[1377,708]]){
+      box(a+3,2060,b-6,15,56,226,'upper',3)
+      if(a>85)box(a+205,2074,220,3,266,10,'walnut',1)
+    }
+    box(2069,563,16,1492,57,233,'upper',3)
+    box(90,140,35,420,333,644,'oak2',4)
+    box(92,144,19,1902,1005,12,'light',2)
+    owner=grp('Bedroom 1 bedding')
     box(x,z,w,d,328,158,'white',70)
     if(main){
       box(x,z,75,d,0,860,'oak2',12)
@@ -709,7 +718,7 @@ export function build(model='kitchen',exportOnly=false){
   }
   bed(85,560,2000,1500,true)
   if(apt){
-  seat(3100,6350,-1)
+
   homeExtras()
   }
   if(apt){box(4845,7385,610,610,0,867,'white',21);box(4880,7420,540,540,866,22,'slate')}
@@ -808,6 +817,95 @@ export function build(model='kitchen',exportOnly=false){
    }
  }
  if(apt||lounge||model==='passage')passage()
+
+ function daybed(){
+   const [X,Z,W,D,H]=dims.daybed.frame
+   if(!apt){
+     owner=grp('Study shell')
+     box(1635,4685,2380,2480,-80,80,'floor')
+     box(1635,7165,2380,72,-80,930,'wall')
+     box(2815,7165,1200,72,850,1950,'wall')
+     box(1635,7165,1180,72,2220,580,'wall')
+     box(1635,7200,1180,10,850,1370,'scenery')
+     for(let x of [1635,2210,2777])box(x,7163,38,52,850,1370,'slate',2)
+     for(let y of [850,2180])box(1635,7163,1180,52,y,40,'slate')
+     box(1635,7130,1180,97,834,20,'oak',3)
+     for(let i=0;i<11;i++)box(1635,7156,1180,19,1700+i*45,38,'oat',3)
+     for(let x of [1790,2650])box(x,7148,12,10,1700,525,'oak2',1)
+     box(1635,4605,1465,80,0,2800,'wall',0,'Study return')
+     box(1555,4605,80,2560,-80,2880,'wall')
+     box(3090,7146,610,19,1195,800,'trim')
+     box(3110,7140,570,7,1215,760,'art')
+     orb(3365,7135,1690,275,4,275,'earth')
+     orb(3410,7132,1420,418,4,255,'olive')
+     box(3180,7128,430,6,1265,128,'throw')
+   }
+   owner=grp('Study storage')
+   box(1660,4685,1200,375,55,2245,'oak2',4)
+   box(1680,4690,1160,339,0,58,'trim')
+   box(1663,5060,394,25,60,2236,'oak',3)
+   box(2020,5085,10,10,860,415,'brass')
+   for(let j=0;j<2;j++)box(2063+400*j,5060,394,25,1230,1065,'oak',3)
+   for(let j=0;j<3;j++)box(2064,5060,790,25,60+j*222,216,'oak',4)
+   const desk=owner=grp('Fold-down desk')
+   desk.position.set(2060,740,5072)
+   box(3,0,794,13,0,480,'oak',4)
+   box(315,13,170,7,436,9,'brass',2)
+   owner=grp('Charcoal daybed')
+   // Envelope includes the padded back, returns and front pocket.
+   box(X+22,Z+32,W-44,D-60,0,56,'shadow',5)
+   box(X+58,Z+42,W-116,D-59,200,215,'charcoal',14)
+   box(X+58,Z+510,W-116,D-527,53,150,'charcoal',10)
+   box(X+40,Z+D-90,W-80,90,100,H-100,'charcoal',41)
+   box(X+83,Z+80,1900,900,420,198,'cream',56)
+   for(let i=0;i<2;i++){
+     let x=X+i*(W-85)
+     box(x,Z,85,D,0,H,'charcoal',40)
+     const sx=x+42
+     curve([[sx,4,Z+3],[sx,775,Z+3],[sx,837,Z+20],[sx,858,Z+85],[sx,858,Z+D-50]],2,'piping',32)
+   }
+   // Quilted end panel and stitched front pocket.
+   box(X+W-625,Z,548,85,0,854,'charcoal',37)
+   box(X+W-612,Z+30,519,15,822,18,'piping',7)
+   box(X+72,Z+235,27,420,613,140,'soot',10)
+   for(let j=0;j<2;j++){
+      box(X+86,Z+262+j*193,9,143,688,106-j*27,j?'earth':'oat',3)
+      box(X+97,Z+249+j*194,9,176,616,115,'charcoal',3)
+   }
+   for(let j=0;j<3;j++){
+     const b=box(X+200+j*421,Z+675,498,198,605,240,j===1?'throw':'upper',76)
+     b.rotation.set(.25,.10-j*.18,(j-1)*.1)
+   }
+   box(X+468,Z+543,550,146,610,133,'oat',58).rotation.y=.04
+   box(X+1375,Z+126,423,854,614,32,'throw',14)
+   box(X+1375,Z+86,423,45,468,165,'throw',19)
+   for(let i=0;i<24;i++){
+     const u=X+1386+i*17
+     rod([u,480,Z+95],[u+5,420+(i%3)*7,Z+91],3.4,'oat')
+   }
+   box(X+85,Z,1360,22,222,197,'oak',6)
+   box(X+85,Z+2,1360,19,204,18,'shadow')
+   owner=grp('Daybed drawer')
+   box(X+85,Z,1360,18,19,187,'oak',5)
+   box(X+90,Z+18,1350,470,37,14,'oak2')
+   for(let x of [X+78,X+1440])box(x,Z+18,12,482,37,134,'oak2')
+   box(X+90,Z+488,1350,12,37,134,'oak2')
+   for(let j=0;j<3;j++)box(X+155+j*410,Z+60,369,335,51,88,j===1?'olive':'linen',24)
+ }
+ function decking(){
+   owner=grp('Removable timber deck')
+   const [X,Z,cols,rows,pitch]=dims.deck
+   for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){
+     const x=X+pitch*i,z=Z+pitch*j
+     box(x+1,z+1,298,298,4,9,'soot',1)
+     for(let k=0;k<4;k++){
+       let flip=(i+j)%2,off=2+74.5*k
+       box(x+(flip?off:2),z+(flip?2:off),flip?72:296,flip?296:72,13,14,(i+j+k)%3===0?'teakShade':'teak',1)
+     }
+   }
+ }
+ if(apt||model==='study')daybed()
+ if(apt||model==='garden')decking()
 
  root.userData.ceilingHeightMM=dims.ceiling;root.userData.cabinetTopMM=2300
  root.scale.setScalar(.001)

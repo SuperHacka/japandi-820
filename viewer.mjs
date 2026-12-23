@@ -1,3 +1,6 @@
+import {eyePose,eyeLens,fullHeight} from './eyes.mjs'
+import {drawReview} from './review.mjs'
+import {drawMeasures} from './measure.mjs'
 import {angles,screen} from './angles.mjs'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
@@ -204,6 +207,9 @@ export function hallCuts(obj,index){
 }
 
 export function viewer(canvas){
+  let eye='',request=0
+  let measuring=false
+  const overlay=document.querySelector('#dim3d')
   const gc=canvas.getContext('webgl2',{antialias:true,alpha:true})
   const gl=gc?new T.WebGLRenderer({canvas,context:gc,antialias:true,alpha:true}):null
   const cpu=gl?null:soft(canvas)
@@ -216,6 +222,12 @@ export function viewer(canvas){
   let mode='kitchen',obj,active=false,scheduled=false,cutaway=false,preset=0
   function sightlines(){
     if(!obj)return
+    if(eye){fullHeight(obj);return}
+    if(mode==='study'){
+      for(const n of ['Study storage','Fold-down desk','Study return'])obj.root.getObjectByName(n).visible=preset!==2
+      obj.root.getObjectByName('Fold-down desk').rotation.x=preset===3?Math.PI/2:0
+      obj.root.getObjectByName('Daybed drawer').position.z=preset===2?-470:0
+    }
     if(mode==='passage')hallCuts(obj,preset)
     if(mode==='bedroom')obj.root.getObjectByName('Wardrobe and dressing table').visible=preset!==1
     if(mode==='guest'){
@@ -236,7 +248,10 @@ export function viewer(canvas){
       obj.root.getObjectByName('Rice paper pendant').visible=cutaway
     }
   }
-  function paint(){scheduled=false;if(!active||!canvas.clientWidth||!obj)return;relight(obj,evening,power,accent);sightlines();const lens=passageLens(cam,mode,preset);if(gl)gl.render(scene,lens);else cpu.render(scene,lens)}
+  function paint(){scheduled=false;if(!active||!canvas.clientWidth||!obj)return;relight(obj,evening,power,accent);sightlines();const lens=eye?eyeLens(cam,eye):passageLens(cam,mode,preset);if(gl)gl.render(scene,lens);else cpu.render(scene,lens)
+    drawReview(document.querySelector('#layer3'),lens,canvas.clientWidth,canvas.clientHeight)
+    if(measuring)drawMeasures(overlay,lens,canvas.clientWidth,canvas.clientHeight,mode,preset,cutaway)
+  }
   function queue(){if(!scheduled){scheduled=true;requestAnimationFrame(paint)}}
   function fit(resize=true){
     const W=canvas.clientWidth,H=canvas.clientHeight
@@ -248,10 +263,18 @@ export function viewer(canvas){
     cam.top=hh;cam.bottom=-hh;cam.left=-hh*aspect;cam.right=hh*aspect;cam.updateProjectionMatrix();queue()
   }
   function reset(front=false){
-    preset=front===2?2:front?1:0
-    const focus=mode==='passage'&&preset!==1
+    preset=front===3?3:front===2?2:front?1:0
+    const focus=!eye&&mode==='passage'&&preset!==1
     orbit.minAzimuthAngle=focus?1.18:-Infinity;orbit.maxAzimuthAngle=focus?1.95:Infinity
     orbit.minPolarAngle=focus?.82:.001
+    orbit.enablePan=!eye
+    orbit.rotateSpeed=eye?-.38:1
+    if(eye){
+      const pose=eyePose(eye)
+      orbit.target.copy(pose.eye).lerp(pose.target,.001)
+      cam.position.copy(pose.eye);cam.zoom=1;fit(false);orbit.update();queue()
+      return
+    }
     const [target,offset]=angles[mode][preset]
     orbit.target.set(...target);cam.position.copy(orbit.target).add(new T.Vector3(...offset))
     cam.zoom=1;fit(false);orbit.update();queue()
@@ -259,22 +282,26 @@ export function viewer(canvas){
   function cut(on){
     cutaway=on
     if(obj){
-      if(mode==='home')obj.wallGroup.scale.y=obj.glass.scale.y=on?1:.28
+      if(eye)fullHeight(obj)
+      else if(mode==='home')obj.wallGroup.scale.y=obj.glass.scale.y=on?1:.28
       else if(mode==='kitchen')obj.fronts.visible=!on
       else if(mode==='entry')screen(obj.root,on)
       else if(mode.startsWith('bath'))obj.root.getObjectByName('Shower glass').visible=!on
     }
     if(mode==='living'&&on)reset(2)
-    if(['bedroom','guest','garden','passage'].includes(mode)&&on)reset(2)
+    if(['bedroom','guest','garden','passage','study'].includes(mode)&&on)reset(2)
     queue()
   }
-  async function open(which){
+  async function open(which,stand=''){
+    const serial=++request
+    eye=stand
+    const key=eye?'home':which
     active=true;mode=which;cutaway=false
     if(obj)scene.remove(obj.root)
     obj=null;canvas.parentElement.classList.add('loading')
     reset();fit()
-    const next=await (models[mode]??=finish(build(mode),mode))
-    if(mode!==which)return
+    const next=await (models[key]??=finish(build(key),key))
+    if(serial!==request)return
     obj=next;scene.add(obj.root);cut(cutaway)
     canvas.parentElement.classList.remove('loading');queue()
   }
@@ -285,5 +312,5 @@ export function viewer(canvas){
     if(e.key==='ArrowRight')s.theta-=.16;else if(e.key==='ArrowLeft')s.theta+=.16;else if(e.key==='ArrowUp')s.phi-=.11;else if(e.key==='ArrowDown')s.phi+=.11;else return
     e.preventDefault();cam.position.copy(orbit.target).add(c.setFromSpherical(s));orbit.update()
   })
-  return {open,reset,accents(on){accent=on;queue()},light(t,w){evening=t;power=w;queue()},zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,6);cam.updateProjectionMatrix();queue()},cut,pause(){active=false}}
+  return {open,reset,refresh:queue,measures(on){measuring=on;if(!on)overlay.innerHTML="";queue()},accents(on){accent=on;queue()},light(t,w){evening=t;power=w;queue()},zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,6);cam.updateProjectionMatrix();queue()},cut,pause(){active=false}}
 }

@@ -176,3 +176,53 @@ body.taken{overflow:hidden}
 #accent[aria-pressed=true]:before{background:#c67619;box-shadow:0 0 6px #f2b74d}
 @media(max-width:760px){#roomlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#modelbox.enlarged:has(#accent:not([hidden])) .tools{bottom:219px}#modelbox.enlarged:has(#accent:not([hidden])) #model{height:calc(100% - 205px)}}
+
+#dim3d{position:absolute;inset:0;pointer-events:none;stroke:none;overflow:hidden}
+.measure{position:absolute;z-index:3;bottom:18px;left:16px;border:1px solid #5e594421;color:#485448;background:#faf9f4e8;display:flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border-radius:24px;box-shadow:0 2px 8px #3628140c;font-size:.83rem}
+.measure svg{width:19px;height:19px}
+.measure:hover{background:white}
+.measure[aria-pressed=true]{background:var(--green);color:white}
+#planbox:has(#measure2[aria-pressed=true]) :is(.pin,#maplabel){display:none}
+#modelbox.enlarged .measure{bottom:auto;left:auto;right:72px;top:19px}
+@media(max-width:760px){.measure{bottom:10px;left:10px;padding:0 10px;font-size:.78rem;gap:4px}
+#modelbox.enlarged .measure{right:57px;top:11px;padding:0 9px}
+#modelbox.enlarged .measure span{display:none}
+#planbox.enlarged #maplabel{bottom:57px}}
+@media(max-width:420px){#measure2{bottom:4px;left:4px;min-height:32px}}
+#planLayer,#layer3{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:none;overflow:hidden}
+#map.overlayOn .pin,#planbox:has(.overlayOn) #maplabel{display:none}
+#layerbuttons{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+#layerbuttons button{font-size:.82rem;color:#574c3d;background:#eee9df;padding:8px 12px;border-radius:22px}
+#layerbuttons button[aria-pressed=true]{background:var(--green);color:white}
+#reviewNotes{background:#f2eee5;padding:15px;border-radius:11px;margin:12px 0}
+#reviewNotes h3{font:1.2rem Lora,serif;margin:0 0 6px}
+#reviewNotes p,.copy #reviewNotes p{font-size:.83rem;line-height:1.47;color:#564f43;margin:7px 0}
+.register{max-height:235px;overflow:auto;overscroll-behavior:contain;padding-right:5px}
+.register button{display:grid;width:100%;grid-template-columns:1fr auto;gap:3px 9px;padding:10px;text-align:left;font-size:.8rem;background:#fffdf7;border-radius:7px;margin:4px 0}
+.register button span{grid-column:1/-1}
+.register button strong{color:#385544}
+.register .tight strong,.register .tight b{color:#9e412a}
+.register button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #a26738}
+#viewer:has(#reviewNotes:not([hidden])),#plan:has(#reviewNotes:not([hidden])){align-items:start}
+@media(min-width:1001px){.split:has(#reviewNotes:not([hidden])) .frame:not(.enlarged){position:sticky;top:18px}}
+#sources{font-size:.82rem;padding:11px 13px;background:#f4f0e8;line-height:1.65;border-radius:8px}
+#sources b{color:#285442}#sources strong{color:#904221}#sources span{color:#315780}summary{cursor:pointer}
+.keys{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.keys button,.keys span{font-size:.8rem;background:white;border-radius:15px;display:inline-flex;align-items:center;gap:5px;padding:4px 9px 4px 4px}
+.keys b{color:white;border-radius:50%;display:inline-grid;place-items:center;width:21px;height:21px}
+.keys button[aria-pressed=true]{outline:2px solid #7b5635}
+#reviewNotes a{text-decoration:underline}
+.register>div{padding:5px 0;font-size:.8rem;border-bottom:1px solid #d4cebf}
+#skyTime,#bearing{padding:10px 13px;font-size:.85rem;border-radius:9px;background:#f4e5cc;margin:7px 0}
+#bearing{background:#e1eee6;color:#12584a}
+#skyTime select{padding:5px;color:inherit;font:inherit;background:#fffaf1;border:1px solid #d4b990;border-radius:7px}
+#clock{float:right;padding-top:5px;font-weight:bold}
+#localTime{width:100%;accent-color:#a05828;display:block;margin:12px 0 4px}
+.money{padding:9px 0;font-size:.86rem}.money b{font-size:1rem;color:#305135}
+.register.cost{max-height:315px}.cost summary{padding:8px 12px;background:white;border-radius:7px;margin:5px 0;font-size:.84rem}
+.cost table{width:100%;font-size:.8rem;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.cost td,.cost th{padding:7px 3px;vertical-align:top;border-bottom:1px solid #dacfbe;text-align:right}
+.cost :is(td,th):first-child{text-align:left}.cost small{display:block;color:#725135;font-size:.76rem}
+.eyeBar{display:flex;gap:8px;flex-wrap:wrap}
+.eyeBar button{font-size:.87rem;padding:7px 13px;border:1px solid #b7bbab;border-radius:8px}
+.eyeBar button[aria-pressed=true]{background:#485843;color:white}

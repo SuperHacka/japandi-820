@@ -23,7 +23,7 @@ globalThis.OffscreenCanvas=class {
   getContext(){return {putImageData:image=>{this.image=image}}}
   toBlob(callback){callback(new Blob([png(this.image)],{type:'image/png'}))}
 }
-for(let kind of ['home','kitchen','living','bedroom','entry','bath1','bath2','guest','garden','passage']){
+for(let kind of ['home','kitchen','living','bedroom','entry','bath1','bath2','guest','garden','passage','study']){
  const {root}=build(kind,true)
  root.traverse(o=>{
     if(!o.isMesh)return
@@ -35,6 +35,6 @@ for(let kind of ['home','kitchen','living','bedroom','entry','bath1','bath2','gu
     }
  })
  const b=await new GLTFExporter().parseAsync(root,{binary:true})
- fs.writeFileSync('Oak-Linen-'+({home:'Apartment',kitchen:'Kitchen',living:'Living',bedroom:'Bedroom',entry:'Entry',bath1:'Bath-1',bath2:'Bath-2',guest:'Bedroom-2',garden:'Garden',passage:'Passage'})[kind]+'.glb',Buffer.from(b))
+ fs.writeFileSync('Oak-Linen-'+({home:'Apartment',kitchen:'Kitchen',living:'Living',bedroom:'Bedroom',entry:'Entry',bath1:'Bath-1',bath2:'Bath-2',guest:'Bedroom-2',garden:'Garden',passage:'Passage',study:'Study'})[kind]+'.glb',Buffer.from(b))
  console.log(kind,b.byteLength)
 }

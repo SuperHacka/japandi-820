@@ -4,7 +4,7 @@ import {spawnSync} from 'node:child_process'
 import {writeFileSync} from 'node:fs'
 import {gzipSync} from 'node:zlib'
 const maps={}
-for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2','guest','garden','passage']){
+for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2','guest','garden','passage','study']){
  const {root,fronts,wallGroup}=build(key)
  root.scale.setScalar(1);root.updateMatrixWorld(true)
  const xyz=[],norm=[],tri=[],tags=[],p=new T.Vector3()

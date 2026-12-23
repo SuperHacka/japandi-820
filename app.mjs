@@ -1,3 +1,4 @@
+import {setupReview,context} from './review.mjs'
 import {viewer} from './viewer.mjs'
 import {dims} from './model.mjs'
 import info from './content.json' with {type:'json'}
@@ -12,19 +13,30 @@ const rooms={
  passage:['Passage','Passage','A walnut arch frames the 980 mm opening. Three low wall lights pick out the oat runner. Compare the accent lights at dusk, or choose Cutaway to see the door positions.','Runner view','','Cutaway'],
  kitchen:['Kitchen','Kitchen','Warm ivory terrazzo connects the floor, backsplash and yard. Viewed from the aisle, the hob is on the right by the window. Open the cabinetry to see the baskets, drawers, bins and extractor.','Look inside','Show fronts','Front view'],
  entry:['Entrance','Entry','The two cane panels extend 500 mm from the right wall, 500 mm beyond the entrance return. Fold them against the wall to make space for bulky items.','Fold screen','Extend screen','Top view'],
- bedroom:['Bedroom 1','Bedroom','A 700 mm dressing table with a lit mirror sits beside 750 mm of hanging storage. The window nook has shallow sliding doors for folded clothes. Check the 425 mm gap beside the bed.','Dressing table','','Nook view'],
- guest:['Bedroom 2','Bedroom-2','The queen faces the window. The 1,520 × 2,000 mm platform leaves 1,010 mm along one side and 980 mm to the wardrobe. Check the 95 mm beside the door trim. The desk stays in the study.','Bed detail','','Top view'],
- garden:['AC garden','Garden','Four removable pots hang on a 600 mm faux timber panel at the short end. The floor stays clear. Confirm the condenser position, airflow, drainage, secure fixings and building permission before fitting.','Top view','','Plant detail'],
+ bedroom:['Bedroom 1','Bedroom','An oak platform bridges the 425 mm to the nook. Sliding doors start above it. Two ivory drawers face the dressing table. The panel beside the lamp stays fixed.','Dressing table','','Nook view'],
+ guest:['Bedroom 2','Bedroom-2','The queen faces the window. The 1,520 × 2,000 mm platform leaves 1,010 mm along one side and 980 mm to the wardrobe. Check the 95 mm beside the door trim.','Bed detail','','Top view'],
+ study:['Study','Study','The charcoal single daybed faces the wardrobe. Its 2,070 × 1,070 mm frame leaves about 960 mm in front when closed. Try the oak drawer or the fold-down desk separately. Reset the camera to close both.','Open drawer','','Top view'],
+ garden:['AC garden','Garden','Eighteen removable timber tiles alternate direction beneath the hanging garden. Choose Top view to see the 300 mm grid. Confirm building permission, drainage, threshold height and AC service clearance before fitting.','Top view','','Plant detail'],
  bath1:['Bath 1','Bath-1','The straight left wall meets the window wall in a U-shaped enclosure. A 705 mm fixed panel and 675 mm hinged door span the 1,380 mm shower. Verify the corner is free of services.','Hide screen','Show screen','Side view'],
  bath2:['Bath 2','Bath-2','A fixed glass panel protects the vanity side of this 1,330 mm shower. Both bathrooms have sand porcelain walls, fine terrazzo floors and mirrored storage.','Hide screen','Show screen','Side view']
 }
+setupReview(rooms,()=>v?.refresh(),t=>{sky.value=Math.round(t*100);lightChange()})
 const photos=[
- ['living','Living.png?revE4','Dark walnut planks lead past the dining bench and coffee bar. A matching arch marks the passage to the bedrooms.','Dining bench and coffee bar with a walnut arch by the TV.',[['Table','1,250 × 700 mm'],['Coffee bar','1,100 × 350 mm'],['Clear aisle','1,300 mm']]],
- ['kitchen','Kitchen.png?revE4','Ivory terrazzo with ochre, clay and blue chips runs from the kitchen floor into the yard and repeats above the counter. The induction hob sits at the window end, with a clear preparation space between it and the sink.','Oak drawers, ivory cupboards and a hob by the window on the right.',[['Kitchen','3,780 × 1,580 mm'],['Prep space','750 mm'],['Counter aisle','980 mm']]],
- ['home','home0.webp?revE4','Three bedrooms, one fitted as a study. Explore the plan from above or open each room to check storage and finishes.','Cutaway view of the complete apartment.',[['Floor area','820 sq ft'],['Ceiling','2,800 mm'],['Reference span','8,500 mm']]]
+ ['living','Living.png?revG1','Dark walnut planks lead past the dining bench and coffee bar. A matching arch marks the passage to the bedrooms.','Dining bench and coffee bar with a walnut arch by the TV.',[['Table','1,250 × 700 mm'],['Coffee bar','1,100 × 350 mm'],['Clear aisle','1,300 mm']]],
+ ['kitchen','Kitchen.png?revG1','Ivory terrazzo with ochre, clay and blue chips runs from the kitchen floor into the yard and repeats above the counter. The induction hob sits at the window end, with a clear preparation space between it and the sink.','Oak drawers, ivory cupboards and a hob by the window on the right.',[['Kitchen','3,780 × 1,580 mm'],['Prep space','750 mm'],['Counter aisle','980 mm']]],
+ ['home','home0.webp?revG1','Three bedrooms, one fitted as a study. Explore the plan from above or open each room to check storage and finishes.','Cutaway view of the complete apartment.',[['Floor area','820 sq ft'],['Ceiling','2,800 mm'],['Reference span','8,500 mm']]]
 ]
 const start=new URLSearchParams(location.search)
 if(Object.hasOwn(rooms,start.get('room')))which=start.get('room')
+let measuring=start.get('dims')==='1'
+function dimensions(on){
+ measuring=on;show("#sources",on)
+ for(const id of ['#measure2','#measure3'])$(id).setAttribute('aria-pressed',String(on))
+ $('#planImage').src=(on?'Plan-measured':'Plan-clean')+'.svg?revG1'
+ v?.measures(on)
+}
+$('#measure2').onclick=$('#measure3').onclick=()=>dimensions(!measuring)
+dimensions(measuring)
 function lower(){
  const page=location.hash.slice(1)||'interiors'
  const name=page==='interiors'?photos[photo][0]:page==='viewer'?which:null
@@ -58,9 +70,26 @@ function lightChange(){
 }
 sky.oninput=dimmer.oninput=lightChange
 for(const [n,id] of [[0,'day'],[55,'dusk'],[100,'evening']])$('#'+id).onclick=()=>{sky.value=n;lightChange()}
+let standing=''
+function stand(key){
+ standing=standing===key?'':key
+ const on=!!standing
+ $('#walk').setAttribute('aria-pressed',String(standing===which))
+ $('#walk').textContent=standing===which?'Exit eye level':'Eye level · 1.6 m'
+ $('#walkExtra').setAttribute('aria-pressed',String(on&&standing!==which))
+ $('#walkExtra').textContent=on&&standing!==which?'Exit eye level':which==='kitchen'?'Yard · 1.6 m':'Dining · 1.6 m'
+ $('#gesture').textContent=on?'Drag to look around from a fixed spot. Use Reset camera to face forward. Open the floor plan for a complete overlay.':'Drag to orbit. Scroll or pinch to zoom. Use two fingers or right-drag to pan.'
+}
+$('#walk').onclick=()=>{stand(which);toggle(false);v.open(which,standing)}
+$('#walkExtra').onclick=()=>{stand(which==='living'?'dining':'yard');toggle(false);v.open(which,standing)}
+function leave(){if(standing){stand('');v.open(which)}}
 function openModel(type){
  which=type
+ standing='';stand('')
+ show('#walkExtra',type==='kitchen'||type==='living')
  v??=viewer($('#model'))
+ context(type)
+ v.measures(measuring)
  lightChange()
  v.open(type).catch(e=>{console.error(e);$('.status').textContent='Unable to load this view. Try a different room or download the model.'})
  const [title,file,desc,,,view]=rooms[type]
@@ -68,9 +97,10 @@ function openModel(type){
  $('#modeldesc').textContent=desc
  $('#ortho').textContent=view
  $('#room').value=type
- $('#glb').href='Oak-Linen-'+file+'.glb?revE4'
+ $('#glb').href='Oak-Linen-'+file+'.glb?revG1'
  buttons('#roomlist button',Object.keys(rooms).indexOf(type))
  show('#coffeeView',type==='entry')
+ show('#deskView',type==='study')
  show('#archView',type==='passage')
  show('#accent',type==='passage'||type==='home')
  show('#toHall',type==='home'||type==='living')
@@ -87,14 +117,15 @@ function toggle(value){
 for(const [mode,[title]] of Object.entries(rooms)){
  $('#room').add(new Option(title,mode))
  const b=document.createElement('button')
- b.innerHTML='<img src="'+mode+'0.webp?revE4" alt="">'+title
+ b.innerHTML='<img src="'+mode+'0.webp?revG1" alt="">'+title
  b.onclick=()=>{openModel(mode);$('#viewer').scrollIntoView({block:'start'})}
  $('#roomlist').append(b)
 }
 $('#room').onchange=e=>openModel(e.target.value)
-$('#ortho').onclick=()=>v.reset(true)
-$('#coffeeView').onclick=()=>v.reset(2)
-$('#archView').onclick=()=>v.reset()
+$('#ortho').onclick=()=>{leave();v.reset(true)}
+$('#coffeeView').onclick=()=>{leave();v.reset(2)}
+$('#deskView').onclick=()=>{leave();v.reset(3)}
+$('#archView').onclick=()=>{leave();v.reset()}
 $('#toHall').onclick=()=>openModel('passage')
 let accents=true
 $('#accent').onclick=()=>{
@@ -102,10 +133,10 @@ $('#accent').onclick=()=>{
  $('#accent').setAttribute('aria-pressed',String(accents))
  $('#accent').textContent=accents?'Passage accents on':'Passage accents off'
 }
-$('#cut').onclick=()=>toggle(!cut)
+$('#cut').onclick=()=>{leave();toggle(!cut)}
 $('#minusBtn').onclick=()=>v.zoom(.83)
 $('#plusBtn').onclick=()=>v.zoom(1.2)
-$('#resetBtn').onclick=()=>{toggle(false);v.reset()}
+$('#resetBtn').onclick=()=>{if(!standing)toggle(false);v.reset()}
 function resizeMap(){
  const b=$('#planbox'),m=$('#map')
  if(!b.clientWidth)return
@@ -150,7 +181,9 @@ info.cabs.forEach(([name,width],i)=>{
  const el=$('#bay-'+i);el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',name+' '+width+' mm');el.onclick=()=>cabPick(i);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cabPick(i)}}
 })
 const files=[
- ['Oak-Linen-Design.pdf','Revision E · Design PDF','Floor plan, finishes, bathroom layouts and elevations'],
+ ['Oak-Linen-Design.pdf','Revision G · Design PDF','Floor plan, finishes, bathroom layouts and elevations'],
+ ['Budget.csv','Budget allowances','Estimated RM with lower-cost alternatives'],
+ ['Clearances.csv','Clearance review','Door swings, access and proposed fixes'],
  ['Oak-Linen-Layout.dxf','Editable CAD plan','Millimetres at 1:1, with separate finish layers'],
  ['Oak-Linen-Plan.svg','Layered floor plan','Furniture, finish codes and clearances'],
  ['Oak-Linen-Elevation.svg','Kitchen elevation','All six cabinet bays viewed from the aisle'],
@@ -160,7 +193,7 @@ const files=[
  ['Walnut.png','Dark walnut · F1','Passage arch and dry-area flooring'],
  ['Living.png','Living & dining concept','Left dining bench and coffee station'],
  ['Finishes.png','Material palette','Linen, washi, travertine and terrazzo studies']]
-$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'?revE4" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
+$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'?revG1" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
 function route(){
  if(expanded)focusBox(expanded)
  let id=location.hash.slice(1)
@@ -168,9 +201,9 @@ function route(){
  all('nav a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  all('.section').forEach(s=>s.hidden=s.id!==id)
  show('#notes',id==='plan')
- if(id==='viewer')openModel(which);else v?.pause()
+ if(id==='viewer'){openModel(which);if(start.get('eye')==='1')$('#walk').onclick()}else v?.pause()
  lower()
- if(id==='plan')resizeMap()
+ if(id==='plan'){context(which,true);resizeMap()}
  window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',route)
