@@ -18,24 +18,27 @@ function gallery(i){
  if(!location.hash||location.hash==='#interiors'){show('#joinery',!i);show('#livingnotes',!!i)}
 }
 all('[data-photo]').forEach((b,i)=>b.onclick=()=>gallery(i))
-$('#explore').onclick=()=>{which=photo?'home':'kitchen';location.hash='viewer'}
+$('#explore').onclick=()=>{which=photo?'living':'kitchen';location.hash='viewer'}
 function openModel(type){
- which=type;const home=type==='home'
+ which=type;const home=type==='home',living=type==='living'
  v??=viewer($('#model'))
  v.open(type)
- $('#modeltitle').textContent=home?'The apartment':'The kitchen'
- $('#modeldesc').textContent=home?'Raise the walls to see the full 2,800 mm ceiling height. The 2,300 mm wardrobes and kitchen cabinets leave 500 mm above them.':'The 2,300 mm cabinets leave 500 mm to the 2,800 mm ceiling. Hide the fronts to see the pantry baskets, drawers, bins and extractor housing.'
- $('#ortho').textContent=home?'Top view':'Front view'
- $('#glb').href='Oak-Linen-'+(home?'Apartment':'Kitchen')+'.glb'
- buttons('[data-model]',home?1:0);toggle(false)
+ $('#modeltitle').textContent=home?'The apartment':living?'Living & dining':'The kitchen'
+ $('#modeldesc').textContent=living?'Two chairs face the lift-up bench. The table sits along the wall to leave the route from the entry to the sofa clear. Choose a closer view below.':home?'Raise the walls to see the full 2,800 mm ceiling height. The 2,300 mm wardrobes and kitchen cabinets leave 500 mm above them.':'The 2,300 mm cabinets leave 500 mm to the 2,800 mm ceiling. Hide the fronts to see the pantry baskets, drawers, bins and extractor housing.'
+ $('#ortho').textContent=home?'Top view':living?'Sofa view':'Front view'
+ $('#glb').href='Oak-Linen-'+(home?'Apartment':living?'Living':'Kitchen')+'.glb'
+ buttons('[data-model]',home?2:living?1:0);toggle(false)
 }
 function toggle(value){
+ if(which==='living'){
+   $('#cut').textContent='Dining view';$('#cut').removeAttribute('aria-pressed');cut=false;return
+ }
  cut=value;v.cut(cut);$('#cut').setAttribute('aria-pressed',String(cut))
  $('#cut').textContent=which==='home'?(cut?'Lower walls':'Raise walls'):(cut?'Show fronts':'Look inside')
 }
 all('[data-model]').forEach(b=>b.onclick=()=>openModel(b.dataset.model))
 $('#ortho').onclick=()=>v.reset(true)
-$('#cut').onclick=()=>toggle(!cut);$('#minusBtn').onclick=()=>v.zoom(.83)
+$('#cut').onclick=()=>which==='living'?v.cut(true):toggle(!cut);$('#minusBtn').onclick=()=>v.zoom(.83)
 $('#plusBtn').onclick=()=>v.zoom(1.2);$('#resetBtn').onclick=()=>v.reset()
 function resizeMap(){
  const b=$('#planbox'),m=$('#map')
@@ -86,6 +89,7 @@ const files=[
  ['Oak-Linen-Elevation.svg','Kitchen elevation','Six cabinet bays as seen from the aisle'],
  ['Oak-Linen-Kitchen.glb','Kitchen model','Cabinets, fittings, extractor and appliances'],
  ['Oak-Linen-Apartment.glb','Apartment model','Furnished 3D layout with full-height walls'],
+ ['Oak-Linen-Living.glb','Living & dining model','Dining bench, table, chairs and lounge furniture'],
  ['Kitchen.png','Kitchen render','Finish reference in the original camera orientation'],
  ['Living.png','Living & dining render','Finish reference for the bench and media wall']]
 $('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
@@ -98,7 +102,7 @@ function route(){
  show('#notes',id==='plan')
  function updateLower(){
    const isK=id==='interiors'?!photo:id==='viewer'&&which==='kitchen'
-   show('#joinery',isK);show('#livingnotes',id==='interiors'&&photo)
+   show('#joinery',isK);show('#livingnotes',(id==='interiors'&&photo)||(id==='viewer'&&which==='living'))
  }
  if(id==='viewer')openModel(which);else v?.pause()
  all('[data-model]').forEach(b=>b.onclick=()=>{openModel(b.dataset.model);updateLower()})

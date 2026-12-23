@@ -1,45 +1,99 @@
-import * as T from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import {build} from './model.mjs';
-// Offline depth-buffer renderer for machines with WebGL disabled.
-function soft(canvas){
-  const ctx=canvas.getContext('2d',{alpha:false})
-  let w,h,img,depth
+import * as T from 'three'
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
+import {build} from './model.mjs'
+import {surfaceMap,textureOf,uvProject} from './surfaces.mjs'
+import baked from './illumination.json' with {type:'json'}
+
+// The soft shadows are specific to the vertices of each room. An edited mesh
+// with a different vertex count can still be previewed before a fresh bake.
+async function daylight(mode){
+  if(!globalThis.DecompressionStream)return null
+  try{
+    const bytes=Uint8Array.from(atob(baked[mode]),c=>c.charCodeAt(0))
+    return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
+  }catch{return null}
+}
+export async function finish(obj,mode){
+  let light=await daylight(mode),count=0
+  obj.root.traverse(o=>{if(o.isMesh)count+=o.geometry.attributes.position.count})
+  if(light?.length!==count*3)light=null
+  let materials={},index=0
+  const n=new T.Vector3()
+  obj.root.traverse(o=>{
+    if(!o.isMesh)return
+    const key=o.material.name,g=o.geometry=o.geometry.clone(),a=g.attributes.position
+    const norm=g.attributes.normal,colors=new Float32Array(3*a.count)
+    const mat=new T.Matrix3().getNormalMatrix(o.matrixWorld)
+    for(let i=0;i<a.count;i++){
+      let v=.84
+      if(!light){n.fromBufferAttribute(norm,i).applyMatrix3(mat).normalize();v=.79+.24*n.y-.2*n.z+.12*n.x}
+      let factor=key==='wall'||key==='top'?1.09:1.04
+      if(mode==='home'&&key==='floor')factor=1.12
+      for(let q=0;q<3;q++){
+        let c=light?(light[index++]/154)**2:v
+        colors[3*i+q]=Math.max(.06,c*factor)
+      }
+    }
+    g.setAttribute('color',new T.BufferAttribute(colors,3))
+    uvProject(g,key)
+    o.material=materials[key]??=new T.MeshBasicMaterial({name:key,color:o.material.color,vertexColors:true,map:surfaceMap(textureOf[key])||null})
+  })
+  return obj
+}
+
+// Rasterise the same lit, textured scene if WebGL is unavailable.
+export function soft(canvas){
+  const ctx=canvas.getContext('2d',{alpha:true})
+  let w,h,img,depth,xyz=new Float32Array(0)
   function resize(W,H){
-    let ratio=Math.min(1.65,1250/W,1160/H)
+    let ratio=Math.min(1.7,1680/W,1440/H)
     w=canvas.width=Math.round(W*ratio);h=canvas.height=Math.round(H*ratio)
     img=ctx.createImageData(w,h);depth=new Float32Array(w*h)
   }
+  const srgb=Float32Array.from({length:2049},(_,i)=>Math.max(0,1.055*(i/1024)**(1/2.4)-.055))
   function render(scene,cam){
     const out=new Uint32Array(img.data.buffer)
-    out.fill(0xffe7eeF1);depth.fill(500)
+    out.fill(0);depth.fill(500)
     scene.updateMatrixWorld();cam.updateMatrixWorld()
     const cp=new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse)
-    let v=new T.Vector3(),nor=new T.Vector3(),sun=new T.Vector3(.4,.83,-.51).normalize()
     scene.traverseVisible(o=>{
       if(!o.isMesh)return
-      const gm=o.geometry,a=gm.attributes.position,id=gm.index?.array,nn=gm.attributes.normal
-      const matrix=new T.Matrix4().multiplyMatrices(cp,o.matrixWorld),nm=new T.Matrix3().getNormalMatrix(o.matrixWorld)
-      let xyz=new Float32Array(a.count*3)
-      for(let j=0;j<a.count;j++){
-        v.fromBufferAttribute(a,j).applyMatrix4(matrix)
-        xyz[j*3]=(v.x+1)*w/2;xyz[j*3+1]=(1-v.y)*h/2;xyz[j*3+2]=v.z
+      const gm=o.geometry,a=gm.attributes.position,id=gm.index?.array,co=gm.attributes.color.array,uv=gm.attributes.uv.array
+      const mat=new T.Matrix4().multiplyMatrices(cp,o.matrixWorld).elements,tex=o.material.map?.image,N=tex?.width||1,mask=N-1,buf=tex?.data
+      if(xyz.length<a.count*3)xyz=new Float32Array(a.count*3)
+      const pos=a.array,clr=o.material.color
+      for(let j=0;j<pos.length;j+=3){
+        const x=pos[j],y=pos[j+1],z=pos[j+2]
+        xyz[j]=(mat[0]*x+mat[4]*y+mat[8]*z+mat[12]+1)*w*.5
+        xyz[j+1]=(1-mat[1]*x-mat[5]*y-mat[9]*z-mat[13])*h*.5
+        xyz[j+2]=mat[2]*x+mat[6]*y+mat[10]*z+mat[14]
       }
-      const clr=o.material.color.clone().convertLinearToSRGB()
       for(let j=0;j<(id?id.length:a.count);j+=3){
         const m=3*(id?id[j]:j),n=3*(id?id[j+1]:j+1),p=3*(id?id[j+2]:j+2)
         const A=xyz[m],B=xyz[m+1],C=xyz[n],D=xyz[n+1],E=xyz[p],F=xyz[p+1]
         let det=(D-F)*(A-E)+(E-C)*(B-F)
-        if(det>=-.001) continue
-        nor.fromBufferAttribute(nn,m/3).applyNormalMatrix(nm)
-        let light=.735+.27*Math.max(0,nor.dot(sun))+.055*nor.y
-        const c=0xff000000|(Math.min(255,clr.b*light*255)<<16)|(Math.min(255,clr.g*light*255)<<8)|Math.min(255,clr.r*light*255)
-        let x0=Math.max(0,Math.floor(Math.min(A,C,E))),x1=Math.min(w-1,Math.ceil(Math.max(A,C,E))),y0=Math.max(0,Math.floor(Math.min(B,D,F))),y1=Math.min(h-1,Math.ceil(Math.max(B,D,F)))
-        for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
-          let u=((D-F)*(x-E)+(E-C)*(y-F))/det,v=((F-B)*(x-E)+(A-E)*(y-F))/det
-          if(u<-.00001||v<-.00001||u+v>1.00001)continue
-          const z=xyz[m+2]*u+xyz[n+2]*v+xyz[p+2]*(1-u-v),k=y*w+x
-          if(z<depth[k]){depth[k]=z;out[k]=c}
+        if(det>=-.0001)continue
+        let x0=Math.max(0,Math.ceil(Math.min(A,C,E))),x1=Math.min(w-1,Math.floor(Math.max(A,C,E))),y0=Math.max(0,Math.ceil(Math.min(B,D,F))),y1=Math.min(h-1,Math.floor(Math.max(B,D,F)))
+        if(x1<x0||y1<y0)continue
+        const l=m/3*2,r=n/3*2,t=p/3*2,du=(D-F)/det,dv=(F-B)/det
+        for(let y=y0;y<=y1;y++){
+          let u=((D-F)*(x0-E)+(E-C)*(y-F))/det,v=((F-B)*(x0-E)+(A-E)*(y-F))/det
+          for(let x=x0;x<=x1;x++,u+=du,v+=dv){
+            const q=1-u-v
+            if(u<-.00001||v<-.00001||q<-.00001)continue
+            const z=xyz[m+2]*u+xyz[n+2]*v+xyz[p+2]*q,k=y*w+x
+            if(z>=depth[k])continue
+            depth[k]=z
+            let ti=0
+            if(buf){
+              let tx=Math.floor((u*uv[l]+v*uv[r]+q*uv[t])*N)&mask,ty=Math.floor((u*uv[l+1]+v*uv[r+1]+q*uv[t+1])*N)&mask
+              ti=(ty*N+tx)*4
+            }
+            const R=srgb[Math.min(2048,Math.round((co[m]*u+co[n]*v+co[p]*q)*clr.r*1024))]*(buf?buf[ti]:255)
+            const G=srgb[Math.min(2048,Math.round((co[m+1]*u+co[n+1]*v+co[p+1]*q)*clr.g*1024))]*(buf?buf[ti+1]:255)
+            const L=srgb[Math.min(2048,Math.round((co[m+2]*u+co[n+2]*v+co[p+2]*q)*clr.b*1024))]*(buf?buf[ti+2]:255)
+            out[k]=0xff000000|(Math.min(255,L)<<16)|(Math.min(255,G)<<8)|Math.min(255,R)
+          }
         }
       }
     })
@@ -47,56 +101,77 @@ function soft(canvas){
   }
   return {render,resize}
 }
-export function viewer(canvas) {
-  const gc=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true})
-  const gl=gc?new T.WebGLRenderer({canvas,context:gc,antialias:true,alpha:true,preserveDrawingBuffer:true}):null
+export function viewer(canvas){
+  const gc=canvas.getContext('webgl2',{antialias:true,alpha:true})
+  const gl=gc?new T.WebGLRenderer({canvas,context:gc,antialias:true,alpha:true}):null
   const cpu=gl?null:soft(canvas)
   const scene=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,.01,100)
   const orbit=new OrbitControls(cam,canvas)
-  orbit.minZoom=.55;orbit.maxZoom=5;orbit.zoomSpeed=.77;orbit.minPolarAngle=.001;orbit.maxPolarAngle=Math.PI*.49
-  const sun=new T.DirectionalLight(0xfff2dc,1.78)
-  sun.shadow.mapSize.set(1024,1024);sun.shadow.normalBias=.007;sun.shadow.bias=-.00012;sun.castShadow=true
-  scene.add(new T.HemisphereLight(0xfff9ef,0xe1cfb5,1.63),sun,sun.target)
-  const rim=new T.DirectionalLight(0xfffaf2,.62);rim.position.set(-3,6,4);scene.add(rim)
-  if(gl){
-    gl.shadowMap.enabled=true;gl.shadowMap.type=T.PCFSoftShadowMap
-    gl.setPixelRatio(Math.min(devicePixelRatio||1,2));gl.setClearColor(0xeeeae2,0)
-  }
+  orbit.minZoom=.55;orbit.maxZoom=6;orbit.zoomSpeed=.77;orbit.minPolarAngle=.001;orbit.maxPolarAngle=Math.PI*.49
+  if(gl){gl.setPixelRatio(Math.min(2,Math.max(1.5,devicePixelRatio||1)));gl.setClearColor(0xeeeae2,0)}
   const models={}
-  let mode='kitchen',obj,active=false,scheduled=false
-  function paint(){scheduled=false;if(!active||!canvas.clientWidth)return; if(gl)gl.render(scene,cam);else cpu.render(scene,cam)}
+  let mode='kitchen',obj,active=false,scheduled=false,cutaway=false,preset=0
+  function sightlines(){
+    if(mode==='living'){
+      const sofa=preset===1
+      obj.wallGroup.visible=sofa&&cam.position.x>5.5
+      obj.root.getObjectByName('Media screen').visible=sofa||cam.position.x>orbit.target.x
+      obj.root.getObjectByName('Rice paper pendant').visible=!sofa
+      obj.root.getObjectByName('Dining for four').visible=!sofa
+    }else if(mode==='home'){
+      obj.root.getObjectByName('Framed prints').visible=cutaway
+      obj.root.getObjectByName('Rice paper pendant').visible=cutaway
+    }
+  }
+  function paint(){scheduled=false;if(!active||!canvas.clientWidth||!obj)return;sightlines();if(gl)gl.render(scene,cam);else cpu.render(scene,cam)}
   function queue(){if(!scheduled){scheduled=true;requestAnimationFrame(paint)}}
-  function fit(){
+  function fit(resize=true){
     const W=canvas.clientWidth,H=canvas.clientHeight
     if(!W||!H)return
-    if(gl)gl.setSize(W,H,false);else cpu.resize(W,H)
-    let aspect=W/H,hh=mode==='home'?Math.max(13.8,13.6/aspect)/2:Math.max(4.13,5.1/aspect)/2
+    if(resize){if(gl)gl.setSize(W,H,false);else cpu.resize(W,H)}
+    const aspect=W/H
+    const sizes=mode==='home'?[13.95,13.5]:mode==='living'?(preset===1?[3.95,4.6]:preset===2?[3.92,4.75]:[6.38,8.4]):preset===1?[3.62,4.58]:[4.36,5.12]
+    let hh=Math.max(sizes[0],sizes[1]/aspect)/2
     cam.top=hh;cam.bottom=-hh;cam.left=-hh*aspect;cam.right=hh*aspect;cam.updateProjectionMatrix();queue()
   }
   function reset(front=false){
-    const home=mode==='home'
-    orbit.target.set(...(home?[4.25,.78,4.8]:[4.975,1.315,9.30]))
-    cam.position.copy(orbit.target).add(new T.Vector3(...(home?front?[0,19,.02]:[4.0,16.8,7.5]:front?[0,.09,-9]:[3.4,3.0,-9.3])))
-    cam.zoom=1;cam.updateProjectionMatrix();orbit.update();queue()
+    preset=front?1:0
+    const home=mode==='home',living=mode==='living'
+    let target=home?[4.25,.78,4.8]:living?[7.05,1.21,4.10]:[4.90,1.32,9.18]
+    let offset=home?front?[0,19,.02]:[3.7,18.6,-6.4]:living?[-9,5.75,4.95]:front?[0,.05,-9]:[3.8,3.15,-9.6]
+    if(living&&front){target=[7.05,1.17,2.24];offset=[-.67,2.96,8.5]}
+    orbit.target.set(...target);cam.position.copy(orbit.target).add(new T.Vector3(...offset))
+    cam.zoom=1;fit(false);orbit.update();queue()
   }
-  function open(which){
-    active=true;mode=which
+  function cut(on){
+    cutaway=on
+    if(obj){
+      if(mode==='home')obj.wallGroup.scale.y=obj.glass.scale.y=on?1:.28
+      else if(mode==='kitchen')obj.fronts.visible=!on
+    }
+    if(mode==='living'&&on){
+      preset=2;orbit.target.set(7.42,1.04,6.2)
+      cam.position.copy(orbit.target).add(new T.Vector3(-7,4.2,3.5))
+      cam.zoom=1;fit(false);orbit.update()
+    }
+    queue()
+  }
+  async function open(which){
+    active=true;mode=which;cutaway=false
     if(obj)scene.remove(obj.root)
-    obj=models[mode]??=build(mode,!gl)
-    scene.add(obj.root);const home=mode==='home'
-    obj.wallGroup.scale.y=obj.glass.scale.y=home?.28:1;obj.fronts.visible=true
-    sun.target.position.set(...(home?[4,0,4.5]:[5,1,9.4]))
-    sun.position.copy(sun.target.position).add(new T.Vector3(5,9,-6))
-    let r=home?8:3.15
-    Object.assign(sun.shadow.camera,{left:-r,right:r,top:r,bottom:-r,near:.1,far:30});sun.shadow.camera.updateProjectionMatrix()
+    obj=null;canvas.parentElement.classList.add('loading')
     reset();fit()
+    const next=await (models[mode]??=finish(build(mode),mode))
+    if(mode!==which)return
+    obj=next;scene.add(obj.root);cut(cutaway)
+    canvas.parentElement.classList.remove('loading');queue()
   }
-  new ResizeObserver(fit).observe(canvas)
+  new ResizeObserver(()=>fit()).observe(canvas)
   orbit.addEventListener('change',queue)
   canvas.addEventListener('keydown',e=>{
     const c=cam.position.clone().sub(orbit.target),s=new T.Spherical().setFromVector3(c)
     if(e.key==='ArrowRight')s.theta-=.16;else if(e.key==='ArrowLeft')s.theta+=.16;else if(e.key==='ArrowUp')s.phi-=.11;else if(e.key==='ArrowDown')s.phi+=.11;else return
     e.preventDefault();cam.position.copy(orbit.target).add(c.setFromSpherical(s));orbit.update()
   })
-  return {open,reset,zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,5);cam.updateProjectionMatrix();queue()},cut(on){if(mode==='home')obj.wallGroup.scale.y=obj.glass.scale.y=on?1:.28;else obj.fronts.visible=!on;queue()},pause(){active=false}}
+  return {open,reset,zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,6);cam.updateProjectionMatrix();queue()},cut,pause(){active=false}}
 }

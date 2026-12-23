@@ -118,3 +118,10 @@ body.taken{overflow:hidden}
 .section{margin-top:20px}.split,.drawing,#plan{grid-template-columns:1fr;gap:26px}.hero{aspect-ratio:1.32}.viewport{aspect-ratio:1.03}.frame{border-radius:9px}.icon{width:36px;height:36px}.expand{right:12px;top:12px}.legend{font-size:.78rem;left:14px;bottom:12px}.copy{display:flex;flex-direction:column;align-items:stretch}.copy>p{max-width:none}.kicker{font-size:.75rem}.views{order:-1;margin:0 0 28px;gap:26px}.views img{width:46px;height:34px}.views button{gap:10px;font-size:.91rem}h1{margin:10px 0 12px;font-size:clamp(2.18rem,9vw,3rem)}.spec div{padding:10px 0}.spec{margin:16px 0 19px}.section-heading{align-items:start;flex-direction:column;gap:8px;margin-bottom:20px}
 .lower{margin-top:34px;padding-top:26px}article{padding-top:0}#elevation{padding:12px 6px 0}.caption{font-size:.85rem}.livingrow,#filelist{grid-template-columns:1fr;gap:15px}#filelist{gap:0}.file{gap:14px}.plan{height:108vw;max-height:660px;min-height:0;padding:10px}.pin{min-width:25px;font-size:.78rem}.switch{top:11px;left:11px}.switch button{font-size:.83rem;padding:7px 10px}.tools{right:12px;bottom:12px}.zones{margin:15px 0}.zones button{flex:1 1 41%;justify-content:start;font-size:.92rem}#zonedetail{min-height:0}.lineLink{margin-top:16px}.options{gap:8px}.solid,.subtle{padding-inline:15px}.subtle{min-height:49px}footer{flex-direction:column;align-items:start;gap:5px;margin-top:38px}}
 @media(max-width:375px){.brand{font-size:1.21rem}.brand img{width:27px}.bar .pdf{font-size:.8rem}nav a{font-size:.83rem}.kicker{letter-spacing:1px}.views{gap:15px}}
+
+.viewport{background:radial-gradient(ellipse at 48% 37%,#f9f5ed,#e8e1d6)}
+#model{filter:drop-shadow(0 11px 10px #51341526)}
+.status{display:none;pointer-events:none}
+.loading .status{display:block;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fffcf5eb;padding:8px 16px;border-radius:7px;font-size:.9rem}
+@media(max-width:440px){.switch button{padding:7px 8px;font-size:.79rem}.switch{top:9px;left:9px}.tools{bottom:9px;right:9px}}
+@media(max-width:354px){.switch button{padding:6px 4px;font-size:.72rem}.switch{gap:0}.viewport .expand{right:7px;top:8px}}
