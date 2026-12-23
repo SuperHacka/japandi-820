@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204.0mm" height="260.0mm" viewBox="-600 -1750 10200 13000" stroke-linejoin="round" stroke-linecap="round">
-  <title>Oak &amp; Linen | Floor plan G | 820 sq ft</title>
+  <title>Oak &amp; Linen | Floor plan H | 820 sq ft</title>
   <desc>Furniture layout study. Model coordinates in mm. Walls traced from the supplied image. Confirm site dimensions and services before fabrication.</desc>
   <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Dark walnut" fill="#e0c2a6">
     <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z" />
@@ -763,30 +763,33 @@
       <path d="M2000 151 L2000 101" fill="none" stroke="#888d7f" stroke-width="7" />
       <path d="M2000 69 L2000 19" fill="none" stroke="#888d7f" stroke-width="7" />
     </g>
-    <g id="symbol-fold-down-laptop-desk" transform="translate(2060 5085)" inkscape:label="Fold down laptop desk">
-      <path d="M2 -16 L798 -16 A2 2 0 0 1 800 -14 L800 -2 A2 2 0 0 1 798 0 L2 0 A2 2 0 0 1 0 -2 L0 -14 A2 2 0 0 1 2 -16 Z" fill="#62472e" stroke="#805c3e" stroke-width="8.5" />
-      <path d="M0 0 L0 50" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 82 L0 132" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 164 L0 214" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 246 L0 296" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 328 L0 378" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 410 L0 460" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M0 480 L50 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M82 480 L132 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M164 480 L214 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M246 480 L296 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M328 480 L378 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M410 480 L460 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M492 480 L542 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M574 480 L624 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M656 480 L706 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M738 480 L788 480" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 480 L800 430" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 398 L800 348" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 316 L800 266" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 234 L800 184" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 152 L800 102" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M800 70 L800 20" fill="none" stroke="#888d7f" stroke-width="7" />
+    <g id="symbol-fold-down-ironing-board" transform="translate(2640 5060)" inkscape:label="Fold-down ironing board">
+      <path d="M-211 -52 L211 -52 A4 4 0 0 1 215 -48 L215 12 A4 4 0 0 1 211 16 L-211 16 A4 4 0 0 1 -215 12 L-215 -48 A4 4 0 0 1 -211 -52 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M-185 0 L-185 50" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 82 L-185 132" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 164 L-185 214" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 246 L-185 296" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 328 L-185 378" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 410 L-185 460" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 492 L-185 542" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 574 L-185 624" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 656 L-185 706" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-185 738 L-185 788" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 0 L185 50" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 82 L185 132" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 164 L185 214" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 246 L185 296" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 328 L185 378" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 410 L185 460" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 492 L185 542" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 574 L185 624" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 656 L185 706" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 738 L185 788" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M185 815 A185 185 0 0 1 -185 815" fill="none" stroke="#888d7f" stroke-width="7.5" />
+    </g>
+    <g id="symbol-tv-and-console" transform="translate(2850 6840)" inkscape:label="TV and console">
+      <path d="M10 0 L1090 0 A10 10 0 0 1 1100 10 L1100 270 A10 10 0 0 1 1090 280 L10 280 A10 10 0 0 1 0 270 L0 10 A10 10 0 0 1 10 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M66 172 L1054 172 A6 6 0 0 1 1060 178 L1060 218 A6 6 0 0 1 1054 224 L66 224 A6 6 0 0 1 60 218 L60 178 A6 6 0 0 1 66 172 Z" fill="#343d36" stroke="#805c3e" stroke-width="8.5" />
     </g>
   </g>
   <g id="appl" inkscape:groupmode="layer" inkscape:label="Equipment">
@@ -928,49 +931,17 @@
       <path d="M0 1220 L1520 1220" fill="none" stroke="#8a8072" stroke-width="9" />
       <path d="M6 1920 L1514 1920 A6 6 0 0 1 1520 1926 L1520 1994 A6 6 0 0 1 1514 2000 L6 2000 A6 6 0 0 1 0 1994 L0 1926 A6 6 0 0 1 6 1920 Z" fill="#e0c09a" stroke="#8a8072" stroke-width="9" />
     </g>
-    <g id="symbol-charcoal-single-daybed" transform="translate(1790 6045)" inkscape:label="Charcoal single daybed">
-      <path d="M44 0 L2026 0 A44 44 0 0 1 2070 44 L2070 1026 A44 44 0 0 1 2026 1070 L44 1070 A44 44 0 0 1 0 1026 L0 44 A44 44 0 0 1 44 0 Z" fill="#535155" stroke="#343d36" stroke-width="10" />
-      <path d="M89 5 L1441 5 A4 4 0 0 1 1445 9 L1445 23 A4 4 0 0 1 1441 27 L89 27 A4 4 0 0 1 85 23 L85 9 A4 4 0 0 1 89 5 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="7" />
-      <path d="M132 44 L1938 44 A47 47 0 0 1 1985 91 L1985 933 A47 47 0 0 1 1938 980 L132 980 A47 47 0 0 1 85 933 L85 91 A47 47 0 0 1 132 44 Z" fill="#f7f3e9" stroke="#62472e" stroke-width="6.5" />
-      <path d="M1383 44 L1790 44 A8 8 0 0 1 1798 52 L1798 966 A8 8 0 0 1 1790 974 L1383 974 A8 8 0 0 1 1375 966 L1375 52 A8 8 0 0 1 1383 44 Z" fill="#efdbbc" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M1390 44 L1390 971" fill="none" stroke="#b49b7d" stroke-width="6" />
-      <path d="M1410 44 L1410 971" fill="none" stroke="#b49b7d" stroke-width="6" />
-      <path d="M1760 44 L1760 971" fill="none" stroke="#b49b7d" stroke-width="6" />
-      <path d="M1780 44 L1780 971" fill="none" stroke="#b49b7d" stroke-width="6" />
-      <path d="M1474 0 L1978 0 A29 29 0 0 1 2007 29 L2007 56 A29 29 0 0 1 1978 85 L1474 85 A29 29 0 0 1 1445 56 L1445 29 A29 29 0 0 1 1474 0 Z" fill="#535155" stroke="#343d36" stroke-width="7" />
-      <path d="M271 688 L545 688 A69 69 0 0 1 614 757 L614 849 A69 69 0 0 1 545 918 L271 918 A69 69 0 0 1 202 849 L202 757 A69 69 0 0 1 271 688 Z" fill="#ffffff" stroke="#b49b7d" stroke-width="7.5" />
-      <path d="M694 688 L968 688 A69 69 0 0 1 1037 757 L1037 849 A69 69 0 0 1 968 918 L694 918 A69 69 0 0 1 625 849 L625 757 A69 69 0 0 1 694 688 Z" fill="#efdbbc" stroke="#b49b7d" stroke-width="7.5" />
-      <path d="M1117 688 L1391 688 A69 69 0 0 1 1460 757 L1460 849 A69 69 0 0 1 1391 918 L1117 918 A69 69 0 0 1 1048 849 L1048 757 A69 69 0 0 1 1117 688 Z" fill="#ffffff" stroke="#b49b7d" stroke-width="7.5" />
-      <path d="M522 565 L940 565 A66 66 0 0 1 1006 631 L1006 644 A66 66 0 0 1 940 710 L522 710 A66 66 0 0 1 456 644 L456 631 A66 66 0 0 1 522 565 Z" fill="#f7f3e9" stroke="#62472e" stroke-width="7" />
-      <path d="M85 0 L85 -50" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -82 L85 -132" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -164 L85 -214" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -246 L85 -296" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -328 L85 -378" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -410 L85 -460" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M85 -470 L135 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M167 -470 L217 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M249 -470 L299 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M331 -470 L381 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M413 -470 L463 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M495 -470 L545 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M577 -470 L627 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M659 -470 L709 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M741 -470 L791 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M823 -470 L873 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M905 -470 L955 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M987 -470 L1037 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1069 -470 L1119 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1151 -470 L1201 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1233 -470 L1283 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1315 -470 L1365 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1397 -470 L1445 -470" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -470 L1445 -420" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -388 L1445 -338" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -306 L1445 -256" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -224 L1445 -174" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -142 L1445 -92" fill="none" stroke="#888d7f" stroke-width="7" />
-      <path d="M1445 -60 L1445 -10" fill="none" stroke="#888d7f" stroke-width="7" />
+    <g id="symbol-oak-desk-and-pc" transform="translate(1635 5370)" inkscape:label="Oak desk and PC">
+      <path d="M14 0 L636 0 A14 14 0 0 1 650 14 L650 1386 A14 14 0 0 1 636 1400 L14 1400 A14 14 0 0 1 0 1386 L0 14 A14 14 0 0 1 14 0 Z" fill="#efdbbc" stroke="#8a8072" stroke-width="9" />
+      <path d="M167 250 L263 250 A7 7 0 0 1 270 257 L270 1023 A7 7 0 0 1 263 1030 L167 1030 A7 7 0 0 1 160 1023 L160 257 A7 7 0 0 1 167 250 Z" fill="#343d36" stroke="#8a8072" stroke-width="9" />
+      <path d="M370 380 L509 380 A5 5 0 0 1 514 385 L514 785 A5 5 0 0 1 509 790 L370 790 A5 5 0 0 1 365 785 L365 385 A5 5 0 0 1 370 380 Z" fill="#535155" stroke="#8a8072" stroke-width="9" />
+      <path d="M65 1100 L515 1100 A5 5 0 0 1 520 1105 L520 1315 A5 5 0 0 1 515 1320 L65 1320 A5 5 0 0 1 60 1315 L60 1105 A5 5 0 0 1 65 1100 Z" fill="#535155" stroke="#8a8072" stroke-width="9" />
+      <circle cx="865" cy="680" r="254" fill="#ffffff" stroke="#343d36" stroke-width="10" />
+      <path d="M1069 462 L1108 462 A14 14 0 0 1 1122 476 L1122 884 A14 14 0 0 1 1108 898 L1069 898 A14 14 0 0 1 1055 884 L1055 476 A14 14 0 0 1 1069 462 Z" fill="#535155" stroke="#8a8072" stroke-width="9" />
+    </g>
+    <g id="symbol-movable-pouf" transform="translate(3480 6220)" inkscape:label="Movable pouf">
+      <circle cx="0" cy="0" r="290" fill="#ccd6bd" stroke="#8a8072" stroke-width="9" />
+      <circle cx="0" cy="0" r="252" fill="#f7f3e9" stroke="#8a8072" stroke-width="9" />
     </g>
   </g>
   <g id="bar" inkscape:groupmode="layer" inkscape:label="Coffee station">
@@ -1149,7 +1120,7 @@
   <g id="rooms" inkscape:groupmode="layer" inkscape:label="Room names">
     <text x="1056" y="1328.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BEDROOM 1</text>
     <text x="4200" y="723.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BEDROOM 2</text>
-    <text x="3500" y="5868.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">STUDY</text>
+    <text x="3400" y="5748.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">STUDY</text>
     <text x="1061" y="5561.65" font-size="119" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BATH 1</text>
     <text x="5118" y="5581.65" font-size="119" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BATH 2</text>
     <text x="6760" y="1908.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">LIVING</text>
@@ -1210,14 +1181,8 @@
     <text x="3490" y="2033.05" font-size="123" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">1,010</text>
     <path d="M5200 385L5200 1365" stroke="#3e614f" stroke-width="8" fill="none" />
     <text x="4980" y="965.25" font-size="115" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">980</text>
-    <path d="M1790 6380L3860 6380" stroke="#3e614f" stroke-width="8.5" fill="none" />
-    <path d="M1790 6325L1790 6435" stroke="#3e614f" stroke-width="10" fill="none" />
-    <path d="M3860 6325L3860 6435" stroke="#3e614f" stroke-width="10" fill="none" />
-    <text x="2660" y="6300.25" font-size="115" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">2,070 × 1,070</text>
-    <path d="M1945 5085L1945 6045" stroke="#3e614f" stroke-width="9" fill="none" />
-    <path d="M1890 5085L2000 5085" stroke="#3e614f" stroke-width="10" fill="none" />
-    <path d="M1890 6045L2000 6045" stroke="#3e614f" stroke-width="10" fill="none" />
-    <text x="1840" y="5590.95" font-size="117" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" transform="rotate(-90 1840 5550)" font-family="Inter, Arial, sans-serif">960</text>
+    <text x="1880" y="6105.35" font-size="101" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="5" transform="rotate(-90 1880 6070)" font-family="Inter, Arial, sans-serif">1,400 × 650</text>
+    <text x="2680" y="5527.8" font-size="108" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" transform="rotate(-90 2680 5490)" font-family="Inter, Arial, sans-serif">1,000</text>
     <path d="M5700 -180L8400 -180" stroke="#3e614f" stroke-width="9" fill="none" />
     <path d="M5700 -245L5700 -115" stroke="#3e614f" stroke-width="10" fill="none" />
     <path d="M8400 -245L8400 -115" stroke="#3e614f" stroke-width="10" fill="none" />
@@ -1252,7 +1217,7 @@
   </g>
   <g id="meta" inkscape:groupmode="layer" inkscape:label="Drawing notes">
     <path d="M-85 10425L8585 10425" stroke="#acbab9" stroke-width="9" fill="none" />
-    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT G</text>
+    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT H</text>
     <text x="8585" y="10711.2" font-size="132" fill="#3e614f" text-anchor="end" font-weight="600" letter-spacing="4" font-family="Inter, Arial, sans-serif">1:50   /   mm   /   CEILING  2,800</text>
     <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen     /     W2   Sage washi     /     T1   Sand wall tile     /     T2   Bath floor     /     T3   Terrazzo     /     F1   Dark walnut</text>
     <text x="-85" y="11179.2" font-size="112" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">A1   Walnut arch   /   980 opening   /   2,540 crown       R1   Runner   /   600 × 3,000       L1   Warm low lights       D1   Timber deck</text>

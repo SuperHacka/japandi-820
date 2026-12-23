@@ -8,12 +8,12 @@ export const items=[
  [0,'Bedroom 1 platform and nook link',4500,2900,'One drawer and fixed infill'],
  [0,'Bedroom 1 nook, wardrobe and vanity',6900,4300,'Flat fronts and stock mirror'],
  [0,'Bedroom 2 wardrobe · 1.15 m',3350,2100,'Basic sliding doors'],
- [0,'Study wardrobe and desk · 1.2 m',3550,2200,'Plain shelf desk and simple doors'],
+ [0,'Study storage, ironing board, desk and media wall',5200,3200,'Stock desk, basic board and plain TV shelf'],
  [0,'Bathroom cabinets · two sets',3400,1850,'Stock mirrored units'],
  [0,'Walnut arch trim',1650,950,'Wood-look laminate'],
  [1,'Bedroom 2 queen storage base',2100,1050,'Simple frame'],
  [1,'Queen mattresses · pair',3200,1900,'Standard foam'],
- [1,'Single daybed with mattress',2400,1500,'Basic daybed and foam mattress'],
+ [1,'Task chair and pouf',1100,550,'Basic seating'],
  [1,'Two-seat sofa',2600,1450,'Stock upholstery'],
  [1,'Low table',480,230,'Nesting stools'],
  [1,'Dining table and two chairs',1650,950,'Rubberwood set'],
@@ -38,5 +38,5 @@ export function costs(){
  return '<h3>Estimated budget</h3><p>Guesswork for scope comparison in RM. The lower column changes the specification. No supplier has priced this unit.</p><div class="money"><b>'+money(sum(items,2))+'</b> proposed<br><b>'+money(sum(items,3))+'</b> lower-cost option</div><div class="register cost">'+groups.map((name,i)=>{
   const rows=items.filter(q=>q[0]===i)
   return '<details '+(i===0?'open':'')+'><summary><b>'+name+'</b><br>'+money(sum(rows,2))+' / '+money(sum(rows,3))+'</summary><table><thead><tr><th>Item / alternative</th><th>Plan</th><th>Lower</th></tr></thead><tbody>'+rows.map(([,n,x,y,f])=>'<tr><td>'+n+'<small>'+f+'</small></td><td>'+x.toLocaleString('en-MY')+'</td><td>'+y.toLocaleString('en-MY')+'</td></tr>').join('')+'</tbody></table></details>'
- }).join('')+'</div><p><a href="Budget.csv" download>Itemised CSV</a> · Reference checks for <a href="https://kaiu.my/custom-built-in-carpentry-kl/" target="_blank" rel="noopener">KL joinery</a> and <a href="https://www.ikea.com/my/en/p/runnen-floor-decking-outdoor-acacia-40518487/" target="_blank" rel="noopener">deck tiles</a>. All other amounts are provisional allowances. Excludes professional fees, approvals, appliances, sanitaryware, structural work, major plumbing changes, tax and contingency.</p>'
+ }).join('')+'</div><p><a href="Budget.csv" download>Itemised CSV</a> · Reference checks for <a href="https://kaiu.my/custom-built-in-carpentry-kl/" target="_blank" rel="noopener">KL joinery</a> and <a href="https://www.ikea.com/my/en/p/runnen-floor-decking-outdoor-acacia-40518487/" target="_blank" rel="noopener">deck tiles</a>. All other amounts are provisional allowances. Excludes PC, displays, iron, professional fees, approvals, appliances, sanitaryware, structural work, major plumbing changes, tax and contingency.</p>'
 }

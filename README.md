@@ -1,6 +1,6 @@
 # Oak & Linen · Japandi 820
 
-Interactive renovation study for an 820 sq ft, three-bedroom apartment in Kuala Lumpur. Revision G includes an editable floor plan, 11 procedural 3D views and 13 fixed eye-level viewpoints.
+Interactive renovation study for an 820 sq ft, three-bedroom apartment in Kuala Lumpur. Revision H includes an editable floor plan, 11 procedural 3D views and 13 fixed eye-level viewpoints.
 
 [Open the viewer](https://superhacka.github.io/japandi-820/#viewer) · [Measured plan](https://superhacka.github.io/japandi-820/?dims=1#plan) · [Project files](https://superhacka.github.io/japandi-820/#files) · [Design notes](DESIGN.md)
 
@@ -77,7 +77,7 @@ Place query parameters before the section hash. For example, `?room=bedroom&eye=
 Before publishing, check desktop and narrow layouts.
 
 1. Open [Bedroom 1](https://superhacka.github.io/japandi-820/?room=bedroom&eye=1#viewer). Exit eye level, orbit, zoom and reset. Check the platform against the nook.
-2. Open the study drawer and folding desk separately. Toggle dimensions and confirm the labels track the camera.
+2. Open the study ironing board and inspect the desk detail. Toggle dimensions and confirm the labels track the camera.
 3. On the [clearance plan](https://superhacka.github.io/japandi-820/?layer=clear#plan), select and deselect a warning. Check electrical filters and the AC routes.
 4. Move the [sun slider](https://superhacka.github.io/japandi-820/?layer=sun&kiblat=1#plan). Check that the sun moves while the kiblat bearing stays fixed relative to the plan.
 5. Compare cost subtotals with the CSV and open the PDF, DXF and GLB downloads.
@@ -88,7 +88,7 @@ Before publishing, check desktop and narrow layouts.
 
 ## Assumptions and limits
 
-- **Dimensions** — P identifies the printed 8,500 mm and 9,900 mm reference spans. H identifies the supplied 2,800 mm ceiling. D identifies daybed specifications. Dashed ≈ values are traced or proposed.
+- **Dimensions** — P identifies the printed 8,500 mm and 9,900 mm reference spans. H identifies the supplied 2,800 mm ceiling. Dashed ≈ values are traced or proposed.
 - **Clearances** — The 600 mm threshold is a design preference. The seven door checks use idealised 90° sweeps and fixed furniture envelopes. Check hardware, simultaneous openings and site tolerances separately.
 - **Services** — Electrical and cooling overlays are provisional. Confirm loads, wet zones, drainage, pipe routes, actual air throw and condenser access with qualified installers.
 - **Orientation** — The assumed front faces 315° true and kiblat is 292.5° true. The [NOAA solar equations](https://gml.noaa.gov/grad/solcalc/solareqns.PDF) estimate sun direction for Segambut. The viewer does not model surrounding buildings or time-dependent cast shadows.

@@ -224,9 +224,17 @@ export function viewer(canvas){
     if(!obj)return
     if(eye){fullHeight(obj);return}
     if(mode==='study'){
-      for(const n of ['Study storage','Fold-down desk','Study return'])obj.root.getObjectByName(n).visible=preset!==2
-      obj.root.getObjectByName('Fold-down desk').rotation.x=preset===3?Math.PI/2:0
-      obj.root.getObjectByName('Daybed drawer').position.z=preset===2?-470:0
+      const get=n=>obj.root.getObjectByName(n),opened=preset===2
+      get('Study return').visible=preset===1||opened
+      get('Study storage').visible=preset===1||opened
+      get('Ironing board').visible=preset===1||opened
+      get('Ironing board').rotation.x=opened?Math.PI/2:0
+      get('Locking stays').visible=opened
+      get('Study window').visible=!opened;get('Study media').visible=!opened;get('Locking stays').rotation.x=0
+      get('Locking stays').scale.set(1,1,1)
+      get('Locking stays').position.set(0,0,0)
+      get('Desk chair').position.z=opened?520:0
+      get('Movable pouf').position.z=opened?290:0
     }
     if(mode==='passage')hallCuts(obj,preset)
     if(mode==='bedroom')obj.root.getObjectByName('Wardrobe and dressing table').visible=preset!==1

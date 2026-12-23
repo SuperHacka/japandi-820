@@ -5,7 +5,7 @@ import d from './dims.json' with {type:'json'}
 const fixed={
  bedroom:[[85,560,2085,2075],[85,3000,715,3700],[85,3700,680,4450],[150,2170,528,2550]],
  guest:[[3995,1365,5515,3365],[4350,-215,5500,385]],
- study:[[1790,6045,3860,7115],[1660,4685,2860,5085]],
+ study:[[1635,5370,2285,6770],[2850,6835,3950,7120],[1660,4685,2860,5085]],
  bath1:[[93,4750,579,5450],[93,5600,725,6000]],
  bath2:[[4193,4750,4679,5450],[4193,5600,4825,6000]],
  kitchen:[[3085,9215,6085,9815],[6085,9165,6815,9815]],
@@ -22,7 +22,7 @@ export const doors=d.doors.map(([name,a,b,z,hinge,dir],i)=>{
     return Math.max(0,Math.hypot(Math.max(left,0),Math.max(top,0))-r)
  }
  const mm=Math.floor(Math.min(...fixed[room].map(gap)))
- const fix=['Keep the foot end clear.','Use flush trim and check the bed corner before ordering.','Keep the worktop inside the cabinet width.','Keep the vanity shallow. Test the lever against the counter.','Confirm the basin edge and use a short lever or an approved sliding door.','Close the yard door before using drawers. Consider a sliding leaf.','Stow the screen and keep shoe storage shut when entering.'][i]
+ const fix=['Keep the foot end clear.','Use flush trim and check the bed corner before ordering.','Keep the board and movable seating outside the door swing.','Keep the vanity shallow. Test the lever against the counter.','Confirm the basin edge and use a short lever or an approved sliding door.','Close the yard door before using drawers. Consider a sliding leaf.','Stow the screen and keep shoe storage shut when entering.'][i]
  list.push([room,x+sx*r*.42,y+sz*r*.42,mm,name+' · sweep to furniture',fix])
  return {room,x,y,sx,sz,r,mm}
 })
@@ -38,11 +38,11 @@ list.push(
  ['guest',4880,927,1365-385-568,'Wardrobe leaf open','Use bypass sliding fronts to retain about 980 mm.'],
  ['guest',4390,1170,1365-385-450,'Bed drawer open','Use lift-up storage or runners with 380 mm travel. Close wardrobe first.'],
  ['guest',5460,2220,0,'Wall side of queen','Single-sided access only. Use a narrower bed for access on both sides.'],
- ['study',3010,5790,6045-5085-470,'Drawer extended','Use a shorter pull of 360 mm or close after loading. Keep desk up.'],
- ['study',2440,5240,6045-5085-480,'Desk down · nominal','Choose a 360 mm writing shelf for a wider aisle. Fold away before opening the drawer.'],
- ['study',1820,5340,6045-5085-394,'Wardrobe open','Choose a sliding panel or split the 394 mm leaf.'],
- ['study',2770,4950,6045-5085-350,'Cabinet drawer','Use a 350 mm runner and close the desk.'],
- ['study',3830,6740,4015-3860,'Both bed ends','Use the long open side. Keep 50 mm behind for the sill and check the blind.'],
+ ['study',2930,6070,3190-2795,'Chair to pouf','Move the pouf to the console before rolling the chair out.'],
+ ['study',3640,5700,4015-2825,'Board to wall','Keep the right side clear for standing. Check the door and lead.'],
+ ['study',2510,6210,6570-295-6060,'Parked chair to board tip','Keep the chair toward the window. Use the long side of the board.'],
+ ['study',1940,5230,5370-5085,'Desk to storage return','Use sliding fronts and access storage from the side.'],
+ ['study',2990,5330,3120-2825,'Board to door sweep boundary','A side margin only. Keep the entry clear.'],
  ['living',7270,2540,7565-7050,'Sofa to low table','Use a movable nesting table. Move it aside when passing.'],
  ['living',6220,2470,6530-5985,'Console to low table','Use a centred table up to 380 mm across for 600 mm on each side.'],
  ['living',6270,2990,6530-5985-250,'Media drawer extended','Move the table away or fit sliding fronts.'],

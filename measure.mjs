@@ -6,18 +6,13 @@ function anchors(mode,p,cut){
  const across=(a,b,z,y=30)=>[[a,y,z],[b,y,z]]
  const along=(x,a,b,y=30)=>[[x,y,a],[x,y,b]]
  const rise=(x,z,b,a=0)=>[[x,a,z],[x,b,z]]
- const {frame:[x,z,w,d,h],drawer:[dw,dd]}=dims.daybed
+ 
  const [dx,dz,cols,rows,t]=dims.deck
  const table=[across(6765,8065,6275,760),along(6415,5615,6865,780),along(8180,5690,6790,915)]
  const bath=mode==='bath1'?85:4185,end=mode==='bath1'?1465:5515
  switch(mode){
- case 'home':return [across(0,8500,-640),along(8860,0,9900),across(5685,8415,4620),along(4150,3535,4515),across(x,x+w,z,580),across(3085,6865,9170,880)]
- case 'study':{
-   const frame=[across(x,x+w,z-64,315),along(x+w+55,z,z+d,865),rise(x+w,z,h)]
-   if(p===2)return [across(x+90,x+90+dw,z-dd+18,208),along(x+85,z-dd+18,z+18,180),rise(x+w,z,h)]
-   if(p===3)return [across(2060,2860,5552,740),along(2860,5072,5552,740),rise(2060,5552,740),along(2540,5552,z)]
-   return [...frame,along(2420,5085,z),across(1660,2860,4710,2310)]
- }
+ case 'home':return [across(0,8500,-640),along(8860,0,9900),across(5685,8415,4620),along(4150,3535,4515),along(2285,5370,6770,740),across(3085,6865,9170,880)]
+ case 'study':return p===2?[along(2825,5060,6060,920),across(2455,2825,5450,920),rise(2640,6060,920)]:[along(2285,5370,6770,740),across(1635,2285,5370,740),rise(2285,6770,740),across(2850,3950,6840,490)]
  case 'garden':return [across(dx,dx+cols*t,dz+rows*t+45),along(dx-45,dz,dz+rows*t),rise(8370,745,2155,455),along(8370,145,745,2155),across(dx+t,dx+2*t,dz,30)]
  case 'passage':return [...(p===2?[]:[along(5720,3535,4515,95),rise(5720,4025,2540)]),across(2210,5210,4325),along(4800,3725,4325)]
  case 'living':return [...(p===1?[]:table),across(5685,8415,2010,860),along(5695,1650,3450,400)]
@@ -43,8 +38,7 @@ export function drawMeasures(el,cam,W,H,mode,p,cut){
     const tx=-dy*4/len,ty=dx*4/len
     const mm=Math.round(Math.hypot(...a.map((c,i)=>b[i]-c)))
     const plan=mode==='home'&&(mm===8500||mm===9900)
-    const product=(mode==='study'||mode==='home')&&[2070,1070,860,1350,470].includes(mm)
-    const code=plan?'P':product?'D':mm===2800?'H':'≈'
+    const code=plan?'P':mm===2800?'H':'≈'
     const color=plan?'#285442':code==='≈'?'#904221':'#315780'
     const value=code+' '+mm.toLocaleString('en-US')
     const width=29+6.5*value.length
