@@ -148,3 +148,7 @@ body.taken{overflow:hidden}
 @media(max-width:1000px){#roomlist{grid-template-columns:repeat(4,1fr)}.samples{grid-template-columns:repeat(2,1fr)}.views button{flex-direction:column}.views img{width:65px;height:41px}}
 @media(max-width:760px){.views{justify-content:space-between;margin:0 0 18px;gap:9px}.views button{flex-direction:row;font-size:.84rem}.views img{width:37px;height:30px}#roomlist{grid-template-columns:repeat(3,1fr)}.samples h3{font-size:1.1rem}.samples p{font-size:.84rem}.samples article div{aspect-ratio:1.45}.samples{gap:20px 14px}#room{font-size:.86rem}.switch label{font-size:.69rem}.hero>img{object-fit:cover}.pin{min-width:21px}.samples article{min-width:0}}
 @media(max-width:360px){.views button{flex-direction:column}.views img{width:62px;height:40px}}
+
+.samples article:nth-child(5) div{background:url(Amber.png) center/cover}
+@media(min-width:1001px){.samples{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:1000px){.samples{grid-template-columns:repeat(2,minmax(0,1fr))}.samples article:nth-child(5){grid-column:1/-1}.samples article:nth-child(5) div{aspect-ratio:4}}

@@ -7,7 +7,7 @@ const show=(s,a)=>$(s).hidden=!a
 const buttons=(query,i)=>all(query).forEach((b,n)=>b.setAttribute('aria-pressed',i===n))
 let photo=0,which='home',v,cut=false,expanded=null,zone=0
 const rooms={
- home:['Apartment','Apartment','Start with the full layout. Raise the walls to see the 2,800 mm ceiling and the 500 mm above the tall kitchen cabinets. Use Top view to match the floor plan.','Raise walls','Lower walls','Top view'],
+ home:['Apartment','Apartment','Amber wood runs from the entry through the dining area, living room and passage into the bedrooms and study. Raise the walls to see the 2,800 mm ceiling and the 500 mm above the tall kitchen cabinets. Use Top view to match the floor plan.','Raise walls','Lower walls','Top view'],
  living:['Living & dining','Living','Two end chairs and a left-wall storage bench seat four. The 1,300 mm gap between the dining table and the coffee bar keeps the route to the sofa open.','Dining view','','Sofa view'],
  kitchen:['Kitchen','Kitchen','The sink and hob have traded places. Viewed from the aisle, the hob is on the right by the window. Open the cabinetry to see the baskets, drawers, bins and extractor.','Look inside','Show fronts','Front view'],
  entry:['Entrance','Entry','The two cane panels extend 500 mm from the right wall, 500 mm beyond the entrance return. Fold them against the wall to make space for bulky items.','Fold screen','Extend screen','Top view'],
@@ -16,9 +16,9 @@ const rooms={
  bath2:['Bath 2','Bath-2','A fixed glass panel protects the vanity side of this 1,330 mm shower. Both bathrooms have sand porcelain walls, fine terrazzo floors and mirrored storage.','Hide screen','Show screen','Side view']
 }
 const photos=[
- ['living','Living.png?c','The storage bench sits on the left opposite a slim oak coffee bar. A chair at each end keeps the aisle open from the entrance to the living room.','Dining nook facing a slim coffee bar, with the sofa and TV beyond.',[['Table','1,250 × 700 mm'],['Coffee bar','1,100 × 350 mm'],['Clear aisle','1,300 mm']]],
- ['kitchen','Kitchen.png?c','One straight run keeps the kitchen open. The induction hob sits at the window end, with a clear preparation space between it and the sink.','Oak drawers, ivory cupboards and a hob by the window on the right.',[['Kitchen','3,780 × 1,580 mm'],['Prep space','750 mm'],['Counter aisle','980 mm']]],
- ['home','home0.webp','Three bedrooms, one fitted as a study. Explore the plan from above or open each room to check storage and finishes.','Cutaway view of the complete apartment.',[['Floor area','820 sq ft'],['Ceiling','2,800 mm'],['Reference span','8,500 mm']]]
+ ['living','Living.png?amber1','Warm amber planks run between the storage bench on the left and a slim oak coffee bar on the right. A chair at each end keeps the aisle open from the entrance to the living room.','Dining nook facing a slim coffee bar, with the sofa and TV beyond.',[['Table','1,250 × 700 mm'],['Coffee bar','1,100 × 350 mm'],['Clear aisle','1,300 mm']]],
+ ['kitchen','Kitchen.png?amber1','One straight run keeps the kitchen open. The induction hob sits at the window end, with a clear preparation space between it and the sink.','Oak drawers, ivory cupboards and a hob by the window on the right.',[['Kitchen','3,780 × 1,580 mm'],['Prep space','750 mm'],['Counter aisle','980 mm']]],
+ ['home','home0.webp?amber1','Three bedrooms, one fitted as a study. Explore the plan from above or open each room to check storage and finishes.','Cutaway view of the complete apartment.',[['Floor area','820 sq ft'],['Ceiling','2,800 mm'],['Reference span','8,500 mm']]]
 ]
 function lower(){
  const page=location.hash.slice(1)||'interiors'
@@ -48,7 +48,7 @@ function openModel(type){
  $('#modeldesc').textContent=desc
  $('#ortho').textContent=view
  $('#room').value=type
- $('#glb').href='Oak-Linen-'+file+'.glb?c'
+ $('#glb').href='Oak-Linen-'+file+'.glb?amber1'
  buttons('#roomlist button',Object.keys(rooms).indexOf(type))
  show('#coffeeView',type==='entry')
  toggle(false);lower()
@@ -64,7 +64,7 @@ function toggle(value){
 for(const [mode,[title]] of Object.entries(rooms)){
  $('#room').add(new Option(title,mode))
  const b=document.createElement('button')
- b.innerHTML='<img src="'+mode+'0.webp" alt="">'+title
+ b.innerHTML='<img src="'+mode+'0.webp?amber1" alt="">'+title
  b.onclick=()=>{openModel(mode);$('#viewer').scrollIntoView({block:'start'})}
  $('#roomlist').append(b)
 }
@@ -124,9 +124,10 @@ const files=[
  ['Oak-Linen-Elevation.svg','Kitchen elevation','All six cabinet bays viewed from the aisle'],
  ...Object.values(rooms).map(([title,file])=>['Oak-Linen-'+file+'.glb',title+' · 3D model','Textured geometry in metres']),
  ['Kitchen.png','Kitchen concept','Finish study from the aisle'],
+ ['Amber.png','Amber wood · F1','Floor finish sample from the 3D model'],
  ['Living.png','Living & dining concept','Left dining bench and coffee station'],
  ['Finishes.png','Material palette','Linen, washi, travertine and terrazzo studies']]
-$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'?c" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
+$('#filelist').innerHTML=files.map(([f,n,d])=>'<a class="file" href="'+f+'?amber1" download><span>'+f.split('.').at(-1).toUpperCase()+'</span><span><strong>'+n+'</strong><small>'+d+'</small></span><svg><use href="#download"/></svg></a>').join('')
 function route(){
  if(expanded)focusBox(expanded)
  let id=location.hash.slice(1)

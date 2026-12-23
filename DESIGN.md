@@ -2,6 +2,8 @@
 
 [3D viewer](https://superhacka.github.io/japandi-820/#viewer) · [Floor plan](https://superhacka.github.io/japandi-820/#plan) · [Files](https://superhacka.github.io/japandi-820/#files)
 
+[F1 · Matt amber wood](Amber.png) runs through the entrance, dining and living rooms, passage, bedrooms and study. The cabinetry stays pale oak. The kitchen, balcony, yard and both bathrooms retain their tile finishes. Check the colour against a physical sample under daylight and evening lighting.
+
 The left dining bench and two end chairs leave 1,300 mm between the table and the coffee bar. The cane screen sits 500 mm past the end of the entrance wall. In the viewer choose Entrance to fold it or see the coffee station. Select Kitchen to look inside the joinery.
 
 [Design PDF](Oak-Linen-Design.pdf) · [CAD](Oak-Linen-Layout.dxf) · [Layered SVG](Oak-Linen-Plan.svg) · [Elevation](Oak-Linen-Elevation.svg)
@@ -19,6 +21,7 @@ For geometry changes rebuild lighting, models, room thumbnails and bundle. Linux
 ~~~sh
 g++ -O3 -std=c++17 -fopenmp daylight.cpp -lembree4 -o daylight
 node bake.mjs 192
+node swatch.mjs
 node export.mjs
 node stills.mjs
 bash compile.sh

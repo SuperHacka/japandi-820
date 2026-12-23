@@ -2,6 +2,12 @@
 <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204.0mm" height="260.0mm" viewBox="-600 -1750 10200 13000" stroke-linejoin="round" stroke-linecap="round">
   <title>Oak &amp; Linen | Floor plan C | 820 sq ft</title>
   <desc>Furniture layout study. Model coordinates in mm. Walls traced from the supplied image. Confirm site dimensions and services before fabrication.</desc>
+  <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Matt amber wood" fill="#f4e2cc">
+    <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z"/>
+    <path d="M2985 335H4335V-215H5515V3365H3900V3535H3050V3365H2985Z"/>
+    <path d="M1635 4685H3100V4515H3950V4685H4015V7165H1635Z"/>
+    <path d="M1785 3535H5685V985H8415V8915H7035V8065H6865V8150H5685V4515H1785Z"/>
+  </g>
   <g id="tone" inkscape:groupmode="layer" inkscape:label="Floor tints">
     <g id="symbol-bath-1-floor" transform="translate(0 0)" inkscape:label="Bath 1 floor">
       <path d="M85 4685 L1465 4685 L1465 7165 L85 7165 L85 4685 Z" fill="#ede5d8" stroke="none" stroke-width="0" />
@@ -666,7 +672,7 @@
     <path d="M-85 10425L8585 10425" stroke="#acbab9" stroke-width="9" fill="none" />
     <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT C</text>
     <text x="8585" y="10711.2" font-size="132" fill="#3e614f" text-anchor="end" font-weight="600" letter-spacing="4" font-family="Inter, Arial, sans-serif">1:50   /   mm   /   CEILING  2,800</text>
-    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen behind sofa     /     W2   Sage washi behind headboard     /     T1   Sand wall tile     /     T2   Terrazzo floor</text>
+    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen behind sofa     /     W2   Sage washi behind headboard     /     T1   Sand wall tile     /     T2   Terrazzo floor     /     F1   Amber wood</text>
     <text x="-85" y="11179.2" font-size="112" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">Both baths    /    T1   600 × 300     /     T2   300 × 300     /     Verify the Bath 1 shower width and services on site.</text>
   </g>
 </svg>

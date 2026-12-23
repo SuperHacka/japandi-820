@@ -30,7 +30,7 @@ export function panel(w,h,d,r,step){
  g.setIndex(ix);return g
 }
 export const textureOf={flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
-export function uvProject(g,key){
+export function uvProject(g,key,origin){
  const tex=textureOf[key]
  if(!tex)return
  const a=g.attributes.position,n=g.attributes.normal,uv=g.attributes.uv
@@ -43,7 +43,7 @@ export function uvProject(g,key){
    if(tex==='timber'){
      if((t&&sz.x>sz.z)||(!t&&!vert))[u,v]=[v,u]
      u=(u+seed*120)/390;v=v/1610
-   }else if(tex==='planks'){u=x/1020;v=z/2700}
+   }else if(tex==='planks'){u=(x+(origin?.x||0))/1020;v=(z+(origin?.z||0))/2700}
    else if(tex==='steel'){u=u/1100;v=v/750}
    else if(tex==='leaves'){u=u/1720;v=.5-y/(sz.y*1.02)}
    else if(tex==='chips'){u=u/300+.5;v=v/300+.5}
@@ -87,8 +87,8 @@ export function surfaceMap(name){
      let A=pl?(a*6-p)*.55+p*.117:a
      let h=A+.032*noise(7*A,4*b,7,4)+.005*Math.sin(12.566*b+6.283*A)
      c=236+22*noise(h*11,2*b,11,2)+20*noise(h*62,b*3,62,3)+23*noise(h*205,7*b,205,7)+f*7-19*Math.pow(Math.abs(Math.sin(h*125.664+noise(h*8,2*b,8,2)*8)),12)
-     if(pl){c=242+(c-230)*.55-6*Math.cos(p*3)
-       if(x%(N/6)<.99||(y+p*83)%N===0)c-=29}
+     if(pl){c=238+(c-230)*.86-8*Math.cos(p*2.4)
+       if(x%(N/6)<.99||(y+[41,305,143,468,220,366][p])%N===0)c-=29}
      r=(240-c)*.15;B=(c-240)*.22
    }else if(name==='leaves'){
      const n=noise(6*a,6*b,6,6)*.62+noise(14*a,12*b,14,12)*.26+noise(39*a,53*b,39,53)*.13+noise(85*a,120*b,85,120)*.08

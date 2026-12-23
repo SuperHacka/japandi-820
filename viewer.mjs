@@ -36,7 +36,7 @@ export async function finish(obj,mode){
       }
     }
     g.setAttribute('color',new T.BufferAttribute(colors,3))
-    uvProject(g,key)
+    uvProject(g,key,o.position)
     o.material=materials[key]??=new T.MeshBasicMaterial({name:key,transparent:key==='clear',opacity:key==='clear'?.16:1,depthWrite:key!=='clear',color:o.material.color,vertexColors:true,map:surfaceMap(textureOf[key])||null})
   })
   return obj

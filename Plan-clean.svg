@@ -2,6 +2,12 @@
 <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204.0mm" height="246.0mm" viewBox="-600 -1750 10200 12300" stroke-linejoin="round" stroke-linecap="round">
   <title>Oak &amp; Linen | Floor plan C | 820 sq ft</title>
   <desc>Furniture layout study. Model coordinates in mm. Walls traced from the supplied image. Confirm site dimensions and services before fabrication.</desc>
+  <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Matt amber wood" fill="#f4e2cc">
+    <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z"/>
+    <path d="M2985 335H4335V-215H5515V3365H3900V3535H3050V3365H2985Z"/>
+    <path d="M1635 4685H3100V4515H3950V4685H4015V7165H1635Z"/>
+    <path d="M1785 3535H5685V985H8415V8915H7035V8065H6865V8150H5685V4515H1785Z"/>
+  </g>
   <g id="tone" inkscape:groupmode="layer" inkscape:label="Floor tints">
     <g id="symbol-bath-1-floor" transform="translate(0 0)" inkscape:label="Bath 1 floor">
       <path d="M85 4685 L1465 4685 L1465 7165 L85 7165 L85 4685 Z" fill="#ede5d8" stroke="none" stroke-width="0" />

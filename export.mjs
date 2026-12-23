@@ -30,7 +30,7 @@ for(let kind of ['home','kitchen','living','bedroom','entry','bath1','bath2']){
     const k=o.material.name
     if(textureOf[k]){
       o.geometry=o.geometry.clone()
-      uvProject(o.geometry,k)
+      uvProject(o.geometry,k,o.position)
       o.material.map=surfaceMap(textureOf[k])
     }
  })
