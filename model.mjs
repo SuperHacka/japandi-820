@@ -2,14 +2,14 @@ import * as T from 'three'
 import {panel} from './surfaces.mjs'
 import dims from './dims.json' with {type:'json'}
 export {dims}
-const col={confetti:0xfffefb,poppy:0xe48832,mirror:0xbbc9c4,clear:0xc5e2dd,sand:0xead5bc,chips:0xe0d3bf,flax:0xffead0,washi:0xcbd0b6,cane:0xd5a665,paper:0xffefcf,cream:0xfff1d9,oat:0xf2e4cd,olive:0x828366,fawn:0xc28a64,tea:0x835132,ink:0x282922,forest:0x46583b,leaf:0x99a566,brass:0xb39562,scenery:0xffffff,porcelain:0xfff9e9,ceramic:0xe4d9c5,art:0xfcf2da,throw:0xd5b590,rug:0xd6bfa2,white:0xf7f5ec,upper:0xfff8ea,linen:0xe4daca,oak:0xe3bc8e,oak2:0xd3a775,bark:0x94683b,walnut:0x895936,soot:0x34362e,black:0x252625,silver:0xc3bfb3,slate:0x56534d,metal:0x909795,green:0x718157,light:0xffdf9c,earth:0xc28d67,floor:0xd18d4e,stone:0xe5dbcb,wall:0xf6f1e8,top:0xf0e4d1,glass:0xabc3c1,wet:0xe6dfd2,tile:0xf1e8dd,shadow:0x5a4a3b,inside:0xb18c64}
+const col={confetti:0xfffefb,poppy:0xe48832,mirror:0xbbc9c4,clear:0xc5e2dd,sand:0xead5bc,chips:0xe0d3bf,flax:0xffead0,washi:0xcbd0b6,cane:0xd5a665,paper:0xffefcf,cream:0xfff1d9,oat:0xf2e4cd,olive:0x828366,fawn:0xc28a64,tea:0x835132,ink:0x282922,forest:0x46583b,leaf:0x99a566,brass:0xb39562,scenery:0xffffff,porcelain:0xfff9e9,ceramic:0xe4d9c5,art:0xfcf2da,throw:0xd5b590,rug:0xd6bfa2,white:0xf7f5ec,upper:0xfff8ea,linen:0xe4daca,oak:0xe3bc8e,oak2:0xd3a775,bark:0x94683b,walnut:0x895936,soot:0x34362e,black:0x252625,silver:0xc3bfb3,slate:0x56534d,metal:0x909795,green:0x718157,light:0xffdf9c,earth:0xc28d67,floor:0x62381b,trim:0x62381b,archGrain:0x62381b,runner:0xefe1c7,halo:0xffe0a2,stone:0xe5dbcb,wall:0xf6f1e8,top:0xf0e4d1,glass:0xabc3c1,wet:0xe6dfd2,tile:0xf1e8dd,shadow:0x5a4a3b,inside:0xb18c64}
 export function build(model='kitchen',exportOnly=false){
  const bedMode=model==='bedroom', bathMode=model.startsWith('bath'),foyer=model==='entry',apt=model==='home', lounge=model==='living', step=exportOnly?8000:apt?83:lounge?42:foyer||bedMode||bathMode?33:24, root=new T.Group(), mats={},parts=[],cache={}
- root.name=model==='guest'?'Bedroom 2':model==='garden'?'AC garden':bedMode?'Bedroom 1':bathMode?model:foyer?'Entrance':lounge?'Living and dining':apt?'Apartment cutaway':'Kitchen joinery'
+ root.name=model==='passage'?'Walnut passage':model==='guest'?'Bedroom 2':model==='garden'?'AC garden':bedMode?'Bedroom 1':bathMode?model:foyer?'Entrance':lounge?'Living and dining':apt?'Apartment cutaway':'Kitchen joinery'
  let owner=root,grp=(name,parent=root)=>{let g=new T.Group();g.name=name;parent.add(g);return g}
  function mat(s){
   let type=['metal','silver','slate'].includes(s)
-  return mats[s]??=new T.MeshStandardMaterial({name:s,color:col[s],roughness:type?.44:.81,metalness:type?.32:0,emissive:s==='light'?0xffd495:0,emissiveIntensity:.65})
+  return mats[s]??=new T.MeshStandardMaterial({name:s,color:col[s],roughness:type?.44:.81,metalness:type?.32:0,emissive:(s==='light'||s==='halo')?0xffd495:0,emissiveIntensity:.65})
  }
  function put(name,g,s,x,h,z,container=owner){
    let m=new T.Mesh(g,mat(s));m.name=name;m.position.set(x,h,z);m.receiveShadow=true;m.castShadow=true;container.add(m);return m
@@ -714,6 +714,101 @@ export function build(model='kitchen',exportOnly=false){
   }
   if(apt){box(4845,7385,610,610,0,867,'white',21);box(4880,7420,540,540,866,22,'slate')}
  }
+ // Clear span measured between the two existing wall faces. All timber
+ // jambs sit on the living-room side of the wall, outside the passage.
+ function passage(){
+   const hall=model==='passage',cfg=dims.passage
+   const {axis,spring,radius,trim}=cfg
+   const arch=grp('Walnut portal',apt||lounge?wallGroup:root)
+   owner=arch
+   // Bend a subdivided rectangular extrusion along an exact semicircle.
+   function band(x,width,inner,outer,s,flat=false){
+     const g=panel(width,outer-inner,Math.PI*inner,0,exportOnly?24:Math.min(step,28))
+     const a=g.attributes.position,uv=g.attributes.uv
+     for(let i=0;i<a.count;i++){
+       const X=a.getX(i),r=a.getY(i)+(inner+outer)/2,angle=a.getZ(i)/inner
+       let z=axis+r*Math.sin(angle),y=spring+r*Math.cos(angle)
+       if(flat){z=axis+inner*Math.sin(angle);y+=(2800-spring-inner*Math.cos(angle))*(r-inner)/(outer-inner)-(r-inner)*Math.cos(angle)}
+       uv.setXY(i,(X+r)/340,angle*inner/1510)
+       a.setXYZ(i,X,y,z)
+     }
+     g.computeVertexNormals()
+     put('Arch '+s,g,s,x+width/2,0,0)
+   }
+   band(5515,170,radius+16,radius+750,'wall',true)
+   band(5515,170,radius,radius+16,'archGrain')
+   band(5685,20,radius,radius+trim,'archGrain')
+   band(5705,1,radius+11,radius+17,'halo')
+   for(let z of [axis-radius-trim,axis+radius]){
+     box(5685,z,20,trim,0,spring,'trim',1)
+     box(5705,z<axis?axis-radius-17:axis+radius+11,1,6,0,spring,'halo')
+   }
+   if(lounge){
+     box(5515,4515,170,700,0,2800,'wall')
+     return
+   }
+   if(hall){
+     owner=grp('Hall floor')
+     box(1785,3535,3900,980,-75,75,'floor')
+     box(5685,2610,1610,2830,-75,75,'floor')
+     owner=grp('Far return')
+     box(1700,3535,85,980,0,2800,'wall')
+     box(1785,3535,14,980,0,75,'trim')
+     // A framed abstract landscape to end the view down the runner.
+     box(1786,3755,25,540,1120,780,'trim',2)
+     box(1811,3770,5,510,1135,750,'art')
+     orb(1816,3950,1630,3,174,174,'earth')
+     orb(1817,4100,1365,4,310,205,'green')
+     box(1817,3810,4,425,1215,110,'fawn',1)
+     owner=grp('Hall ceiling')
+     box(1785,3535,3730,980,2775,25,'wall')
+     for(const x of [2470,3930,5190]){
+       cyl(x,4025,49,2765,10,'brass')
+       cyl(x,4025,42,2763,4,'light')
+     }
+     for(let k=0;k<2;k++){
+       owner=grp(k?'South wall':'North wall')
+       let z=k?4515:3365
+       box(5515,k?4685:2610,170,755,0,2800,'wall')
+       const gaps=k?[[3100,3950],[4750,5450]]:[[1900,2750],[3050,3900]]
+       let last=1785
+       for(const [a,b] of [...gaps,[5685,5685]]){
+         box(last,z,a-last,170,0,2800,'wall')
+         box(last,k?4503:3535,a-last,12,0,75,'trim')
+         last=b
+         if(a===b)continue
+         box(a,z,b-a,170,2140,660,'wall')
+         box(a,z,b-a,170,-18,18,'floor')
+         box(a,z+60,b-a,45,0,2140,'oak',2)
+         for(let X of [a,b-37])box(X,z,37,170,0,2140,'oak2')
+         box(a,z,b-a,170,2100,40,'oak2')
+         box(a+80,z+(k?12:105),126,51,980,20,'brass',4)
+       }
+     }
+   }
+   owner=grp('Oat flatweave runner')
+   const [x,z,w,d]=cfg.runner
+   box(x,z,w,d,1,6,'runner',2)
+   for(const side of [0,1]){
+     const v=side?z+d:z,sign=side?-1:1
+     for(const [offset,size,key] of [[13,6,'olive'],[26,3,'walnut'],[41,2,'olive']])
+       box(x+8,v+sign*offset-size/2,w-16,size,7,.7,key)
+     for(const [u,thick,key] of [[23,7,'olive'],[45,3,'walnut'],[61,12,'olive'],[91,4,'olive']])
+       box((side?x+w:x)+sign*u-thick/2,z+12,thick,d-24,7,.9,key)
+   }
+   for(let i=0;i<9;i++){
+     let X=x+300+300*i
+     for(let s of [-1,1])for(let t of [-1,1])edge(X,z+300+s*51,X+t*87,z+300,7.1,4,.9,'throw')
+   }
+   for(const X of cfg.guides){
+     owner=grp('Recessed floor wash '+X)
+     box(X-87,3535,174,4,141,52,'brass',1)
+     box(X-81,3539,162,2,146,42,'shadow')
+     box(X-77,3541,154,1,154,12,'halo')
+   }
+ }
+ if(apt||lounge||model==='passage')passage()
+
  root.userData.ceilingHeightMM=dims.ceiling;root.userData.cabinetTopMM=2300
  root.scale.setScalar(.001)
  root.updateMatrixWorld(true)

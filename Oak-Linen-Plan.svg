@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204.0mm" height="260.0mm" viewBox="-600 -1750 10200 13000" stroke-linejoin="round" stroke-linecap="round">
-  <title>Oak &amp; Linen | Floor plan D | 820 sq ft</title>
+  <title>Oak &amp; Linen | Floor plan E | 820 sq ft</title>
   <desc>Furniture layout study. Model coordinates in mm. Walls traced from the supplied image. Confirm site dimensions and services before fabrication.</desc>
-  <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Matt amber wood" fill="#f4e2cc">
+  <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Dark walnut" fill="#e0c2a6">
     <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z" />
     <path d="M2985 335H4335V-215H5515V3365H3900V3535H3050V3365H2985Z" />
     <path d="M1635 4685H3100V4515H3950V4685H4015V7165H1635Z" />
@@ -899,6 +899,73 @@
       <path d="M675 2480 L1330 2480" fill="none" stroke="#c29872" stroke-width="26" />
     </g>
   </g>
+  <g id="arch" inkscape:groupmode="layer" inkscape:label="A1 • Walnut arch overhead">
+    <g id="symbol-a1-walnut-arch-980-clear" transform="translate(5685 4025)" inkscape:label="A1 Walnut arch 980 clear">
+      <path d="M1 -560 L19 -560 A1 1 0 0 1 20 -559 L20 -491 A1 1 0 0 1 19 -490 L1 -490 A1 1 0 0 1 0 -491 L0 -559 A1 1 0 0 1 1 -560 Z" fill="#5d351a" stroke="#62472e" stroke-width="6.5" />
+      <path d="M1 490 L19 490 A1 1 0 0 1 20 491 L20 559 A1 1 0 0 1 19 560 L1 560 A1 1 0 0 1 0 559 L0 491 A1 1 0 0 1 1 490 Z" fill="#5d351a" stroke="#62472e" stroke-width="6.5" />
+      <path d="M-170 -490 L-170 -440" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 -408 L-170 -358" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 -326 L-170 -276" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 -244 L-170 -194" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 -162 L-170 -112" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 -80 L-170 -30" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 2 L-170 52" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 84 L-170 134" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 166 L-170 216" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 248 L-170 298" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 330 L-170 380" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M-170 412 L-170 462" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -490 L0 -440" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -408 L0 -358" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -326 L0 -276" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -244 L0 -194" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -162 L0 -112" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 -80 L0 -30" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 2 L0 52" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 84 L0 134" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 166 L0 216" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 248 L0 298" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 330 L0 380" fill="none" stroke="#888d7f" stroke-width="7" />
+      <path d="M0 412 L0 462" fill="none" stroke="#888d7f" stroke-width="7" />
+    </g>
+  </g>
+  <g id="runner" inkscape:groupmode="layer" inkscape:label="R1 • Woven runner">
+    <g id="symbol-r1-flatweave-600-x-3000" transform="translate(2210 3725)" inkscape:label="R1 Flatweave 600 x 3000">
+      <path d="M12 0 L2988 0 A12 12 0 0 1 3000 12 L3000 588 A12 12 0 0 1 2988 600 L12 600 A12 12 0 0 1 0 588 L0 12 A12 12 0 0 1 12 0 Z" fill="#fcf5e5" stroke="#62472e" stroke-width="11" />
+      <path d="M13 23 L2987 23" fill="none" stroke="#b49b7d" stroke-width="8.5" />
+      <path d="M13 577 L2987 577" fill="none" stroke="#b49b7d" stroke-width="8.5" />
+      <path d="M40 26 L40 574" fill="none" stroke="#728568" stroke-width="11" />
+      <path d="M84 26 L84 574" fill="none" stroke="#728568" stroke-width="11" />
+      <path d="M2916 26 L2916 574" fill="none" stroke="#728568" stroke-width="11" />
+      <path d="M2960 26 L2960 574" fill="none" stroke="#728568" stroke-width="11" />
+      <path d="M217 300 L300 245 L383 300 L300 355 L217 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M517 300 L600 245 L683 300 L600 355 L517 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M817 300 L900 245 L983 300 L900 355 L817 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M2017 300 L2100 245 L2183 300 L2100 355 L2017 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M2317 300 L2400 245 L2483 300 L2400 355 L2317 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M2617 300 L2700 245 L2783 300 L2700 355 L2617 300 Z" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+    </g>
+  </g>
+  <g id="lamps" inkscape:groupmode="layer" inkscape:label="L1 • Warm floor lights">
+    <g id="symbol-floor-light-1" transform="translate(2900 3535)" inkscape:label="Floor light 1">
+      <path d="M-81 0 L81 0 A3 3 0 0 1 84 3 L84 24 A3 3 0 0 1 81 27 L-81 27 A3 3 0 0 1 -84 24 L-84 3 A3 3 0 0 1 -81 0 Z" fill="#bc8040" stroke="#62472e" stroke-width="6.5" />
+      <path d="M-33.75 48 L-75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M0 48 L0 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M33.75 48 L75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+    </g>
+    <g id="symbol-floor-light-2" transform="translate(4260 3535)" inkscape:label="Floor light 2">
+      <path d="M-81 0 L81 0 A3 3 0 0 1 84 3 L84 24 A3 3 0 0 1 81 27 L-81 27 A3 3 0 0 1 -84 24 L-84 3 A3 3 0 0 1 -81 0 Z" fill="#bc8040" stroke="#62472e" stroke-width="6.5" />
+      <path d="M-33.75 48 L-75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M0 48 L0 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M33.75 48 L75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+    </g>
+    <g id="symbol-floor-light-3" transform="translate(5230 3535)" inkscape:label="Floor light 3">
+      <path d="M-81 0 L81 0 A3 3 0 0 1 84 3 L84 24 A3 3 0 0 1 81 27 L-81 27 A3 3 0 0 1 -84 24 L-84 3 A3 3 0 0 1 -81 0 Z" fill="#bc8040" stroke="#62472e" stroke-width="6.5" />
+      <path d="M-33.75 48 L-75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M0 48 L0 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+      <path d="M33.75 48 L75 124" fill="none" stroke="#bc8040" stroke-width="7.5" />
+    </g>
+  </g>
   <g id="rooms" inkscape:groupmode="layer" inkscape:label="Room names">
     <text x="1056" y="1328.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BEDROOM 1</text>
     <text x="4200" y="723.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">BEDROOM 2</text>
@@ -910,7 +977,7 @@
     <text x="5190" y="8668.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">KITCHEN</text>
     <text x="3985" y="7748.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">YARD</text>
     <text x="7840" y="9558.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">ENTRY</text>
-    <text x="3850" y="3978.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">PASSAGE</text>
+    <text x="3710" y="4073.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">PASSAGE</text>
     <text x="7050" y="498.65" font-size="139" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">AC AREA</text>
   </g>
   <g id="ref" inkscape:groupmode="layer" inkscape:label="Source dimensions">
@@ -985,12 +1052,15 @@
     <path d="M3365 8715L3365 8715" stroke="#3e614f" stroke-width="10.5" fill="none" />
     <circle cx="3365" cy="8715" r="162" fill="#835b3c" stroke="white" stroke-width="15" />
     <text x="3365" y="8759.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">T3</text>
+    <path d="M6000 4025L5685 4025" stroke="#3e614f" stroke-width="10.5" fill="none" />
+    <circle cx="6000" cy="4025" r="162" fill="#835b3c" stroke="white" stroke-width="15" />
+    <text x="6000" y="4069.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">A1</text>
   </g>
   <g id="meta" inkscape:groupmode="layer" inkscape:label="Drawing notes">
     <path d="M-85 10425L8585 10425" stroke="#acbab9" stroke-width="9" fill="none" />
-    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT D</text>
+    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT E</text>
     <text x="8585" y="10711.2" font-size="132" fill="#3e614f" text-anchor="end" font-weight="600" letter-spacing="4" font-family="Inter, Arial, sans-serif">1:50   /   mm   /   CEILING  2,800</text>
-    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen     /     W2   Sage washi     /     T1   Sand wall tile     /     T2   Bath terrazzo     /     T3   Kitchen &amp; yard     /     F1   Amber wood</text>
-    <text x="-85" y="11179.2" font-size="112" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">Both baths    /    T1   600 × 300     /     T2   300 × 300     /     Verify the Bath 1 shower width and services on site.</text>
+    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen     /     W2   Sage washi     /     T1   Sand wall tile     /     T2   Bath floor     /     T3   Terrazzo     /     F1   Dark walnut</text>
+    <text x="-85" y="11179.2" font-size="112" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">A1   Walnut arch   /   980 opening   /   2,540 crown       R1   Runner   /   600 × 3,000       L1   Warm low lights</text>
   </g>
 </svg>
