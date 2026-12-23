@@ -14,6 +14,62 @@ async function daylight(mode){
     return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
   }catch{return null}
 }
+// Distances are metres. Each emitter has a position, falloff radius and strength.
+// Bound lamps to room footprints so the worktop cannot light the study through a wall.
+const fixtures=[
+ [0,2.9,-1,4.6, [[.34,.65,2.36,.78,1.85],[.39,1.78,3.34,.93,2.3],[1.45,2.5,1.4,2.15,.71]]],
+ [2.9,5.6,-1,3.45,[[4.75,1.27,3.04,1.14,2.35],[4.15,2.45,1.16,2,.78]]],
+ [5.6,8.6,-1,.91,[[8.01,2.18,.47,1.32,1.76]]],
+ [5.6,8.6,.91,5,[[8.01,2.33,2.65,1.62,1.39],[5.97,.25,2.52,.9,1.37],[6.57,2.34,3.35,2,.42]]],
+ [5.6,8.6,5,8.15,[[6.415,1.47,6.24,1.45,2.22],[8.045,1.47,6.29,.84,2.1],[7.54,2.4,7.57,1.3,.65]]],
+ [6.95,8.6,8.15,10,[[7.52,2.15,8.55,1.75,1.06]]],
+ [2.9,6.95,7.25,10,[[3.42,1.48,9.51,.8,1.18],[4.32,1.48,9.51,.87,1.52],[5.22,1.48,9.51,.85,1.39],[4.94,2.48,8.36,2.13,.93],[4.1,2.44,7.64,1.39,.75]]],
+ [0,1.55,4.6,7.25,[[.53,1.72,5.12,1.19,1.59],[.75,2.28,6.67,1.63,1.13]]],
+ [4.1,5.6,4.6,7.25,[[4.64,1.72,5.12,1.19,1.59],[4.85,2.28,6.67,1.63,1.13]]],
+ [1.55,4.1,4.6,7.25,[[3.53,1.48,6.17,1.25,1.47],[2.41,2.43,5.78,2,.81]]],
+ [1.7,5.6,3.45,4.6,[[3.3,2.2,4.13,2.55,1.1]]]
+]
+export function relight(obj,evening=0,power=1){
+  if(obj.evening===evening&&obj.power===power)return
+  obj.evening=evening;obj.power=power
+  const sky=1-.86*evening,bulb=power*(.12+.88*evening)
+  obj.root.traverse(o=>{
+    if(!o.isMesh)return
+    const g=o.geometry,a=g.attributes.color,base=g.userData.sun,pool=g.userData.pool
+    if(!base)return
+    const c=a.array
+    for(let j=0,i=0;j<c.length;j+=3,i++){
+      const glow=pool[i]*bulb
+      c[j]=base[j]*sky+glow
+      c[j+1]=base[j+1]*sky+glow*(.707-.16*evening)
+      c[j+2]=base[j+2]*sky*(1+.24*evening)+glow*(.427-.2*evening)
+    }
+    a.needsUpdate=true
+  })
+}
+function lighting(o,g,key,colors){
+  const p=new T.Vector3(),n=new T.Vector3(),normal=new T.Matrix3().getNormalMatrix(o.matrixWorld)
+  const pool=new Float32Array(colors.length/3)
+  for(let i=0;i<pool.length;i++){
+    const {x,y,z}=p.fromBufferAttribute(g.attributes.position,i).applyMatrix4(o.matrixWorld)
+    n.fromBufferAttribute(g.attributes.normal,i).applyMatrix3(normal).normalize()
+    for(const [x0,x1,z0,z1,lamps] of fixtures){
+      if(x<x0||x>=x1||z<z0||z>=z1)continue
+      for(const [lx,ly,lz,r,w] of lamps){
+        const a=lx-x,b=ly-y,c=lz-z,d=a*a+b*b+c*c
+        const facing=Math.max(0,(n.x*a+n.y*b+n.z*c)/Math.sqrt(d+.0001))
+        pool[i]+=w*(.17+.83*facing)/(1+d/(r*r)*2.5)
+      }
+      break
+    }
+    pool[i]*=Math.min(1,colors[3*i]*1.17+.17)
+    if(key==='paper'||key==='light')pool[i]=2.32
+    if(key==='scenery')pool[i]=.015
+  }
+  g.userData.sun=colors.slice()
+  g.userData.pool=pool
+}
+
 export async function finish(obj,mode){
   let light=await daylight(mode),count=0
   obj.root.traverse(o=>{if(o.isMesh)count+=o.geometry.attributes.position.count})
@@ -36,6 +92,7 @@ export async function finish(obj,mode){
       }
     }
     g.setAttribute('color',new T.BufferAttribute(colors,3))
+    lighting(o,g,key,colors)
     uvProject(g,key,o.position)
     o.material=materials[key]??=new T.MeshBasicMaterial({name:key,transparent:key==='clear',opacity:key==='clear'?.16:1,depthWrite:key!=='clear',color:o.material.color,vertexColors:true,map:surfaceMap(textureOf[key])||null})
   })
@@ -112,9 +169,14 @@ export function viewer(canvas){
   orbit.minZoom=.55;orbit.maxZoom=6;orbit.zoomSpeed=.77;orbit.minPolarAngle=.001;orbit.maxPolarAngle=Math.PI*.49
   if(gl){gl.setPixelRatio(Math.min(2,Math.max(1.5,devicePixelRatio||1)));gl.setClearColor(0xeeeae2,0)}
   const models={}
+  let evening=0,power=1
   let mode='kitchen',obj,active=false,scheduled=false,cutaway=false,preset=0
   function sightlines(){
     if(!obj)return
+    if(mode==='bedroom')obj.root.getObjectByName('Wardrobe and dressing table').visible=preset!==1
+    if(mode==='guest'){
+      for(const label of ['Guest window return','Wardrobe 2'])obj.root.getObjectByName(label).visible=preset!==2
+    }
     if(mode==='living'){
       const sofa=preset===1
       obj.wallGroup.visible=sofa&&cam.position.x>5.5
@@ -129,7 +191,7 @@ export function viewer(canvas){
       obj.root.getObjectByName('Rice paper pendant').visible=cutaway
     }
   }
-  function paint(){scheduled=false;if(!active||!canvas.clientWidth||!obj)return;sightlines();if(gl)gl.render(scene,cam);else cpu.render(scene,cam)}
+  function paint(){scheduled=false;if(!active||!canvas.clientWidth||!obj)return;relight(obj,evening,power);sightlines();if(gl)gl.render(scene,cam);else cpu.render(scene,cam)}
   function queue(){if(!scheduled){scheduled=true;requestAnimationFrame(paint)}}
   function fit(resize=true){
     const W=canvas.clientWidth,H=canvas.clientHeight
@@ -155,9 +217,7 @@ export function viewer(canvas){
       else if(mode.startsWith('bath'))obj.root.getObjectByName('Shower glass').visible=!on
     }
     if(mode==='living'&&on)reset(2)
-    if(mode==='bedroom'&&on){
-      reset(true);cam.zoom=1.27;orbit.target.y-=.3;cam.position.y-=.3;cam.updateProjectionMatrix();orbit.update()
-    }
+    if(['bedroom','guest','garden'].includes(mode)&&on)reset(2)
     queue()
   }
   async function open(which){
@@ -177,5 +237,5 @@ export function viewer(canvas){
     if(e.key==='ArrowRight')s.theta-=.16;else if(e.key==='ArrowLeft')s.theta+=.16;else if(e.key==='ArrowUp')s.phi-=.11;else if(e.key==='ArrowDown')s.phi+=.11;else return
     e.preventDefault();cam.position.copy(orbit.target).add(c.setFromSpherical(s));orbit.update()
   })
-  return {open,reset,zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,6);cam.updateProjectionMatrix();queue()},cut,pause(){active=false}}
+  return {open,reset,light(t,w){evening=t;power=w;queue()},zoom(n){cam.zoom=T.MathUtils.clamp(cam.zoom*n,.55,6);cam.updateProjectionMatrix();queue()},cut,pause(){active=false}}
 }

@@ -150,5 +150,20 @@ body.taken{overflow:hidden}
 @media(max-width:360px){.views button{flex-direction:column}.views img{width:62px;height:40px}}
 
 .samples article:nth-child(5) div{background:url(Amber.png) center/cover}
-@media(min-width:1001px){.samples{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media(max-width:1000px){.samples{grid-template-columns:repeat(2,minmax(0,1fr))}.samples article:nth-child(5){grid-column:1/-1}.samples article:nth-child(5) div{aspect-ratio:4}}
+
+.samples article:nth-child(6) div{background:url(Terrazzo.png) center/cover}
+@media(min-width:1001px){.samples{grid-template-columns:repeat(3,minmax(0,1fr))}#roomlist{grid-template-columns:repeat(9,minmax(0,1fr));gap:1.05vw}#roomlist button{font-size:clamp(.78rem,1.05vw,.99rem)}}
+@media(min-width:761px) and (max-width:1000px){#roomlist{grid-template-columns:repeat(3,1fr)}#roomlist img{aspect-ratio:1.56}}
+#lighting{border:1px solid #dfdacf;border-radius:12px;padding:12px 15px 14px;background:#f6f3eb;margin:15px 0;font-size:.87rem;color:#594733}
+.moods{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.moods button{padding:7px 3px;border-radius:6px;color:#584533;font-weight:bold;font-size:.88rem}
+.moods button:hover{background:#eee6da}
+.moods button[aria-pressed=true]{background:#745336;color:white}
+#lighting label{display:flex;align-items:center;gap:10px}
+#lighting input{min-width:0;flex:1;cursor:pointer;accent-color:#93633b;margin:0}
+#lighting #sky{width:100%;display:block;appearance:none;height:6px;border-radius:8px;background:linear-gradient(90deg,#e0ceb0,#de9244,#4c3934);margin:17px 0 19px}
+#sky::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border:2px solid white;background:#84502d;box-shadow:0 0 3px #40312499;border-radius:50%}
+#percent{width:3.3em;text-align:right;font-variant-numeric:tabular-nums}
+#viewer .options{margin:16px 0}
+#modelbox.enlarged #lighting{position:absolute;bottom:14px;left:16px;width:min(340px,calc(100% - 32px));margin:0;box-shadow:0 4px 15px #24170519}
+@media(max-width:560px){#modelbox.enlarged .tools{bottom:174px}#modelbox.enlarged #model{height:calc(100% - 155px)}}

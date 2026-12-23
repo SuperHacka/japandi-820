@@ -15,6 +15,8 @@ for(const [name,views] of Object.entries(angles)){
  }
  if(name==='living'){obj.wallGroup.visible=false;obj.root.getObjectByName('Media screen').visible=false}
  for(const i of name==='entry'||name==='living'?[0,2]:[0]){
+  if(name==='bedroom')obj.root.getObjectByName('Wardrobe and dressing table').visible=i!==1
+  if(name==='guest')for(const label of ['Guest window return','Wardrobe 2'])obj.root.getObjectByName(label).visible=i!==2
   const [target,offset,ht]=views[i],view=new T.Vector3(...target)
   cam.position.copy(view).add(new T.Vector3(...offset));cam.lookAt(view);cam.top=ht/2;cam.bottom=-ht/2;cam.left=-ht/2*1000/680;cam.right=-cam.left;cam.updateProjectionMatrix();cam.updateMatrixWorld()
   r.render(obj.root,cam)

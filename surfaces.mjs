@@ -29,7 +29,7 @@ export function panel(w,h,d,r,step){
  for(let [name,v,count] of [['position',pos,3],['normal',norm,3],['uv',uv,2]])g.setAttribute(name,new T.Float32BufferAttribute(v,count))
  g.setIndex(ix);return g
 }
-export const textureOf={flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
+export const textureOf={confetti:'confetti',flax:'flax',washi:'washi',sand:'sand',chips:'chips',cane:'cane',oak:'timber',oak2:'timber',bark:'timber',walnut:'timber',floor:'planks',linen:'weave',olive:'weave',green:'weave',oat:'weave',rug:'rug',throw:'rug',wall:'plaster',tile:'limestone',stone:'limestone',wet:'limestone',silver:'steel',scenery:'leaves',brass:'steel',ceramic:'plaster',art:'plaster',slate:'steel',paper:'weave',upper:'plaster',white:'plaster'}
 export function uvProject(g,key,origin){
  const tex=textureOf[key]
  if(!tex)return
@@ -44,6 +44,7 @@ export function uvProject(g,key,origin){
      if((t&&sz.x>sz.z)||(!t&&!vert))[u,v]=[v,u]
      u=(u+seed*120)/390;v=v/1610
    }else if(tex==='planks'){u=(x+(origin?.x||0))/1020;v=(z+(origin?.z||0))/2700}
+   else if(tex==='confetti'){u=(x+origin.x-3180)/1200;v=(t?z+origin.z-7460:y+origin.y-880)/1200}
    else if(tex==='steel'){u=u/1100;v=v/750}
    else if(tex==='leaves'){u=u/1720;v=.5-y/(sz.y*1.02)}
    else if(tex==='chips'){u=u/300+.5;v=v/300+.5}
@@ -56,7 +57,7 @@ let maps={}
 export function surfaceMap(name){
  if(!name)return
  if(maps[name])return maps[name]
- let N=['timber','leaves','planks'].includes(name)?512:256,buf=new Uint8Array(N*N*4),seed=7864
+ let N=['timber','leaves','planks','confetti'].includes(name)?512:256,buf=new Uint8Array(N*N*4),seed=7864
  const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296)
  const table=Float32Array.from({length:65536},()=>rand()-.5)
  function noise(x,y,m=256,n=256){
@@ -101,6 +102,20 @@ export function surfaceMap(name){
    for(let j=0;j<3;j++)buf[i+j]=Math.max(0,Math.min(255,c+[r,g,B][j]))
    buf[i+3]=255
  }
+ if(name==='confetti'){
+   // Four 600 mm porcelain tiles with irregular mineral fragments.
+   const colors=[[171,98,60],[176,118,67],[223,155,49],[62,74,80],[91,130,150],[127,104,78],[209,184,153],[202,134,79],[105,124,116]]
+   for(let i=0;i<N*N;i++){let c=247+6*(rand()-.5);buf.set([c,c-4,c-12],i*4)}
+   for(let j=0;j<2100;j++){
+     const X=rand()*N,Y=rand()*N,r=1+Math.pow(rand(),2)*8,c=colors[Math.floor(rand()*colors.length)],a=rand()*6.28,C=Math.cos(a),S=Math.sin(a),k=.35+rand()*.58
+     for(let x=Math.floor(X-r);x<X+r;x++)for(let y=Math.floor(Y-r);y<Y+r;y++){
+       let u=((x-X)*C-(y-Y)*S)/r,v=((x-X)*S+(y-Y)*C)/(k*r)
+       if(Math.abs(u)+.63*Math.abs(v)<1&&v<.77&&v>-.87&&u-v<1.05)buf.set(c,4*((x&511)+(y&511)*512))
+     }
+   }
+   for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(x%256===0||y%256===0)buf.set([191,180,166],4*(x+y*N))
+ }
+
  let tex=new T.DataTexture(buf,N,N,T.RGBAFormat)
  tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.magFilter=T.LinearFilter;tex.minFilter=T.LinearMipmapLinearFilter
  tex.generateMipmaps=true;tex.anisotropy=4;tex.colorSpace=T.SRGBColorSpace;tex.needsUpdate=true

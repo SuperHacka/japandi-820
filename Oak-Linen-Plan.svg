@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" version="1.1" width="204.0mm" height="260.0mm" viewBox="-600 -1750 10200 13000" stroke-linejoin="round" stroke-linecap="round">
-  <title>Oak &amp; Linen | Floor plan C | 820 sq ft</title>
+  <title>Oak &amp; Linen | Floor plan D | 820 sq ft</title>
   <desc>Furniture layout study. Model coordinates in mm. Walls traced from the supplied image. Confirm site dimensions and services before fabrication.</desc>
   <g id="f1" inkscape:groupmode="layer" inkscape:label="F1 • Matt amber wood" fill="#f4e2cc">
-    <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z"/>
-    <path d="M2985 335H4335V-215H5515V3365H3900V3535H3050V3365H2985Z"/>
-    <path d="M1635 4685H3100V4515H3950V4685H4015V7165H1635Z"/>
-    <path d="M1785 3535H5685V985H8415V8915H7035V8065H6865V8150H5685V4515H1785Z"/>
+    <path d="M85 -215H1065V335H2815V3365H2750V3535H1900V3365H1615V4515H85Z" />
+    <path d="M2985 335H4335V-215H5515V3365H3900V3535H3050V3365H2985Z" />
+    <path d="M1635 4685H3100V4515H3950V4685H4015V7165H1635Z" />
+    <path d="M1785 3535H5685V985H8415V8915H7035V8065H6865V8150H5685V4515H1785Z" />
   </g>
   <g id="tone" inkscape:groupmode="layer" inkscape:label="Floor tints">
     <g id="symbol-bath-1-floor" transform="translate(0 0)" inkscape:label="Bath 1 floor">
@@ -17,9 +17,6 @@
     </g>
     <g id="symbol-balcony-floor" transform="translate(0 0)" inkscape:label="Balcony floor">
       <path d="M5685 75 L8415 75 L8415 815 L5685 815 L5685 75 Z" fill="#eaece5" stroke="none" stroke-width="0" />
-    </g>
-    <g id="symbol-yard-floor" transform="translate(0 0)" inkscape:label="Yard floor">
-      <path d="M3075 7335 L5515 7335 L5515 8065 L3075 8065 L3075 7335 Z" fill="#eaece5" stroke="none" stroke-width="0" />
     </g>
   </g>
   <g id="t2" inkscape:groupmode="layer" inkscape:label="T2 • 300 x 300 floor porcelain">
@@ -50,6 +47,287 @@
       <path d="M0 1690 L1330 1690" fill="none" stroke="#b9aa96" stroke-width="6.1" />
       <path d="M0 1990 L1330 1990" fill="none" stroke="#b9aa96" stroke-width="6.1" />
       <path d="M0 2290 L1330 2290" fill="none" stroke="#b9aa96" stroke-width="6.1" />
+    </g>
+  </g>
+  <g id="t3" inkscape:groupmode="layer" inkscape:label="T3 • Confetti terrazzo">
+    <g id="symbol-kitchen-terrazzo" transform="translate(3085 8235)" inkscape:label="Kitchen terrazzo">
+      <path d="M0 0 L3780 0 L3780 1580 L0 1580 L0 0 Z" fill="#f5efe4" stroke="none" stroke-width="5.5" />
+      <path d="M95 0 L95 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M695 0 L695 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M1295 0 L1295 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M1895 0 L1895 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M2495 0 L2495 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M3095 0 L3095 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M3695 0 L3695 1580" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M0 425 L3780 425" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M0 1025 L3780 1025" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <circle cx="337.5251" cy="64.2662" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="302.6572" cy="97.4499" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1741.2337" cy="1263.0426" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2927.8503" cy="765.2105" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3337.0617" cy="1392.49" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2590.416" cy="1456.6999" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2947.5575" cy="322.9108" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1591.7242" cy="1052.2446" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1398.1782" cy="703.2877" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="511.773" cy="327.0404" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="104.0832" cy="1208.8352" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3399.2655" cy="412.2113" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2241.326" cy="1255.9151" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="847.8539" cy="1101.8605" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1383.3731" cy="787.313" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2209.7749" cy="293.292" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="738.9648" cy="532.5703" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1600.7287" cy="1355.3597" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2436.5996" cy="1252.3399" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3140.1042" cy="228.7452" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="291.358" cy="419.642" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2349.5217" cy="1037.4362" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2236.8173" cy="1063.2669" r="11" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="295.7199" cy="959.0106" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3708.4061" cy="289.2862" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1212.0909" cy="351.0002" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3171.8862" cy="1090.7347" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2355.8908" cy="693.5609" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2833.1998" cy="1356.6981" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1389.5861" cy="551.3513" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2558.7514" cy="96.9984" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3750.6544" cy="201.9941" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="709.673" cy="1057.0804" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="94.9171" cy="673.1786" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="83.5976" cy="456.0814" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1543.2116" cy="741.5152" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3720.1805" cy="836.0995" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2456.8489" cy="846.5662" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2909.0046" cy="51.7229" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="115.2378" cy="1125.0811" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1842.6418" cy="718.921" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2509.0302" cy="1071.3899" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1218.4738" cy="208.0003" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="81.4103" cy="918.7197" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1468.8065" cy="865.3234" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2653.5435" cy="1266.4298" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3404.5644" cy="219.8417" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="201.288" cy="479.7773" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1676.4119" cy="503.746" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="257.5467" cy="1228.5215" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2190.1762" cy="788.2682" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3376.4511" cy="972.478" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2105.0495" cy="291.5044" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1038.2674" cy="1262.8692" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2272.2168" cy="147.9591" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3058.3817" cy="572.5702" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2332.1089" cy="1122.4851" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1735.6303" cy="1060.7429" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="495.2347" cy="861.7337" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="777.829" cy="244.3098" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2333.1735" cy="882.7026" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1276.5844" cy="1166.6356" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2426.8045" cy="1378.4702" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2854.5506" cy="689.15" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1160.0521" cy="1124.6001" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3694.522" cy="380.5742" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="434.0564" cy="307.7476" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1580.8997" cy="991.7848" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="856.0086" cy="1006.7347" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1077.0787" cy="825.7079" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3264.3402" cy="423.0596" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2664.1167" cy="817.2496" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3260.7233" cy="143.3146" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="794.9383" cy="865.4359" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1765.7633" cy="700.7714" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1504.3157" cy="1106.3642" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3341.6662" cy="905.9267" r="11" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3497.1751" cy="1501.4647" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="551.3105" cy="324.4806" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3325.6804" cy="1413.8153" r="11" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1307.5322" cy="116.1646" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2548.7638" cy="1078.6101" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2192.9483" cy="1161.6797" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3233.2787" cy="560.3468" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3621.1728" cy="1496.1749" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1182.3482" cy="865.7687" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="674.0965" cy="232.6939" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1893.847" cy="952.7932" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="330.8123" cy="193.8465" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1490.2182" cy="1314.1761" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3343.2108" cy="1035.2106" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3032.1877" cy="1015.8248" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1388.7157" cy="324.5472" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="263.7955" cy="1509.704" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3320.2729" cy="1477.2224" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3435.0861" cy="741.785" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="874.6199" cy="843.0533" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1673.8518" cy="40.3963" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3178.679" cy="899.13" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="50.583" cy="1335.3118" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3720.4516" cy="94.9026" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="918.4794" cy="1257.6961" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3005.8273" cy="1407.2219" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3755.7146" cy="1070.2803" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2660.9714" cy="118.5893" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="64.5342" cy="909.8954" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="671.8918" cy="597.9877" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2800.1865" cy="190.9629" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1392.4374" cy="909.4915" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2387.94" cy="394.6533" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="886.8729" cy="1505.5345" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2554.6649" cy="663.9214" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1679.8455" cy="57.5609" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1710.4857" cy="1155.0179" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2337.3252" cy="82.0825" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1523.1885" cy="1021.7764" r="11" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1063.5639" cy="16.7848" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="271.2311" cy="968.3012" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2201.1612" cy="837.4216" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2603.7964" cy="533.217" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2035.267" cy="573.9528" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3498.0508" cy="795.3729" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3228.177" cy="524.9803" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3206.6312" cy="1423.7117" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3203.5347" cy="955.3525" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2458.2315" cy="566.0408" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2084.2025" cy="1045.6721" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1200.0748" cy="897.4506" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1786.1953" cy="1326.4961" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3682.1455" cy="360.3699" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="496.0563" cy="1212.8772" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3119.0835" cy="448.3285" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="607.8325" cy="324.1126" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3195.9732" cy="371.7333" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1514.4939" cy="930.6304" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="152.7868" cy="567.9331" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1198.5397" cy="924.663" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="899.6883" cy="1461.0266" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="229.7975" cy="318.1538" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2457.5128" cy="1064.6969" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2119.6077" cy="35.4544" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="675.2891" cy="1454.624" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3007.7118" cy="596.2705" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="500.9546" cy="289.1167" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1678.1633" cy="20.2374" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1678.934" cy="515.2762" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="25.7053" cy="139.7334" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="173.8816" cy="435.5775" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3406.0879" cy="1508.5249" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="229.7462" cy="882.7361" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="979.8109" cy="938.5776" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1983.8563" cy="450.7157" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="412.3828" cy="779.5319" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="500.5963" cy="942.0924" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3092.9257" cy="442.9061" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="598.2366" cy="378.7248" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2187.2097" cy="1016.9824" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1383.5343" cy="219.8769" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="587.6828" cy="1234.7273" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1652.0698" cy="633.5534" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2919.3736" cy="847.0139" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="784.6597" cy="333.2855" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="166.7192" cy="438.7628" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="353.7404" cy="1179.6515" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2234.154" cy="180.1819" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="523.4908" cy="993.0896" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="704.6827" cy="490.991" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1915.0537" cy="562.054" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3060.1526" cy="1256.0487" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1089.1175" cy="1073.967" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="24.4157" cy="1268.0962" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1246.7818" cy="263.0415" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1530.5864" cy="1225.5317" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="3391.786" cy="349.1575" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2259.3216" cy="687.4439" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1321.1182" cy="488.1921" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1562.7538" cy="46.9831" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2171.9444" cy="822.8389" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="48.8811" cy="623.588" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="197.7227" cy="110.2297" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="260.8415" cy="960.5933" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="3137.1174" cy="134.1675" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2400.8389" cy="43.0294" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2576.6252" cy="1051.0259" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1056.2462" cy="1533.56" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="356.1354" cy="365.3077" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3575.5867" cy="561.098" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2244.542" cy="630.8693" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1658.6484" cy="1495.3476" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1530.7769" cy="913.8537" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3637.789" cy="1557.5415" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2298.663" cy="1010.3916" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2121.8928" cy="1167.7085" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="97.2473" cy="640.6699" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1332.2338" cy="47.9025" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1859.2276" cy="96.9658" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="3735.0696" cy="141.1936" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="245.4333" cy="455.219" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2055.2591" cy="1133.4342" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+    </g>
+    <g id="symbol-yard-terrazzo" transform="translate(3075 7335)" inkscape:label="Yard terrazzo">
+      <path d="M0 0 L2440 0 L2440 730 L0 730 L0 0 Z" fill="#f5efe4" stroke="none" stroke-width="5.5" />
+      <path d="M105 0 L105 730" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M705 0 L705 730" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M1305 0 L1305 730" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M1905 0 L1905 730" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M0 125 L2440 125" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <path d="M0 725 L2440 725" fill="none" stroke="#b9aa96" stroke-width="5.5" />
+      <circle cx="914.659" cy="543.4474" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="45.8727" cy="23.8014" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2285.8897" cy="674.2929" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="837.9189" cy="21.8679" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="992.2227" cy="191.4838" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1155.2028" cy="653.4284" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1773.6224" cy="443.3381" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="203.8563" cy="374.2998" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="526.6107" cy="397.4455" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="957.1729" cy="547.3697" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1614.1605" cy="635.4898" r="11" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="91.057" cy="104.6374" r="6" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="639.3591" cy="111.8" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1005.2663" cy="68.4809" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="764.6645" cy="104.2656" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2354.9655" cy="595.2402" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="36.208" cy="405.7615" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2415.9858" cy="242.2401" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1925.532" cy="560.2773" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2200.9472" cy="238.9979" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1381.0521" cy="593.8146" r="7" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1919.721" cy="334.473" r="10" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1400.6936" cy="186.8239" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="839.6157" cy="461.8188" r="13" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1238.3404" cy="416.3577" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1528.058" cy="180.3251" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="860.1947" cy="484.919" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1703.8804" cy="26.4206" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="131.8818" cy="663.3547" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1761.3119" cy="686.1211" r="8" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1201.8306" cy="40.084" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="940.4234" cy="433.1096" r="9" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1657.5175" cy="449.9345" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="486.4932" cy="293.8873" r="7" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="209.6591" cy="411.6799" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="2183.8144" cy="412.5909" r="11" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="891.3359" cy="211.7172" r="12" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1040.0318" cy="627.2424" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="407.3934" cy="564.8858" r="10" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2401.0267" cy="268.0572" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2359.114" cy="222.1791" r="9" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="1911.8486" cy="684.9786" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="843.1738" cy="646.1402" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1367.5664" cy="153.4619" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="1283.3581" cy="588.1647" r="8" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1408.7193" cy="129.2083" r="12" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="2132.0784" cy="617.2422" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="184.1263" cy="175.3557" r="11" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="556.6406" cy="613.4419" r="7" fill="#bf8657" stroke="none" stroke-width="5.5" />
+      <circle cx="223.2543" cy="238.2373" r="9" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="281.2051" cy="242.4074" r="8" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="853.0865" cy="228.77" r="6" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="55.5288" cy="251.1526" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="889.333" cy="290.7425" r="12" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="277.189" cy="564.1034" r="13" fill="#b49b7d" stroke="none" stroke-width="5.5" />
+      <circle cx="2066.3628" cy="666.4707" r="6" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="274.7492" cy="328.3085" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="628.725" cy="523.1106" r="13" fill="#788899" stroke="none" stroke-width="5.5" />
+      <circle cx="1726.8721" cy="340.483" r="10" fill="#788899" stroke="none" stroke-width="5.5" />
     </g>
   </g>
   <g id="wall" inkscape:groupmode="layer" inkscape:label="Wall outlines">
@@ -293,22 +571,6 @@
       <path d="M0 900 L300 900" fill="none" stroke="#805c3e" stroke-width="8.5" />
       <path d="M0 1350 L300 1350" fill="none" stroke="#805c3e" stroke-width="8.5" />
     </g>
-    <g id="symbol-wardrobe-1" transform="translate(85 3000)" inkscape:label="Wardrobe 1">
-      <path d="M8 0 L587 0 A8 8 0 0 1 595 8 L595 1442 A8 8 0 0 1 587 1450 L8 1450 A8 8 0 0 1 0 1442 L0 8 A8 8 0 0 1 8 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="11.5" />
-      <path d="M556 0 L556 1450" fill="none" stroke="#805c3e" stroke-width="8.5" />
-      <path d="M0 725 L595 725" fill="none" stroke="#805c3e" stroke-width="8.5" />
-      <path d="M150 120 L445 141" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 241 L445 262" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 362 L445 383" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 483 L445 504" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 604 L445 625" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 725 L445 746" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 846 L445 867" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 967 L445 988" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 1088 L445 1109" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 1209 L445 1230" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-      <path d="M150 1330 L445 1351" fill="none" stroke="#b49b7d" stroke-width="6.5" />
-    </g>
     <g id="symbol-wardrobe-2" transform="translate(4350 -215)" inkscape:label="Wardrobe 2">
       <path d="M8 0 L1142 0 A8 8 0 0 1 1150 8 L1150 592 A8 8 0 0 1 1142 600 L8 600 A8 8 0 0 1 0 592 L0 8 A8 8 0 0 1 8 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="11.5" />
       <path d="M0 561 L1150 561" fill="none" stroke="#805c3e" stroke-width="8.5" />
@@ -335,6 +597,56 @@
       <path d="M8 0 L592 0 A8 8 0 0 1 600 8 L600 1392 A8 8 0 0 1 592 1400 L8 1400 A8 8 0 0 1 0 1392 L0 8 A8 8 0 0 1 8 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="11.5" />
       <path d="M412 385 L442 385 A7 7 0 0 1 449 392 L449 1008 A7 7 0 0 1 442 1015 L412 1015 A7 7 0 0 1 405 1008 L405 392 A7 7 0 0 1 412 385 Z" fill="#f7f3e9" stroke="#805c3e" stroke-width="8.5" />
       <path d="M167 465 L287 465 A12 12 0 0 1 299 477 L299 923 A12 12 0 0 1 287 935 L167 935 A12 12 0 0 1 155 923 L155 477 A12 12 0 0 1 167 465 Z" fill="#ffffff" stroke="#805c3e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-sliding-nook-wardrobe" transform="translate(100 -215)" inkscape:label="Sliding nook wardrobe">
+      <path d="M6 0 L944 0 A6 6 0 0 1 950 6 L950 344 A6 6 0 0 1 944 350 L6 350 A6 6 0 0 1 0 344 L0 6 A6 6 0 0 1 6 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M8 295 L494 295 A3 3 0 0 1 497 298 L497 314 A3 3 0 0 1 494 317 L8 317 A3 3 0 0 1 5 314 L5 298 A3 3 0 0 1 8 295 Z" fill="#efdbbc" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M457 321 L943 321 A3 3 0 0 1 946 324 L946 340 A3 3 0 0 1 943 343 L457 343 A3 3 0 0 1 454 340 L454 324 A3 3 0 0 1 457 321 Z" fill="#efdbbc" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M71 64 L79 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M147 64 L155 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M223 64 L231 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M299 64 L307 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M375 64 L383 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M531 64 L539 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M607 64 L615 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M683 64 L691 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M759 64 L767 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M835 64 L843 250" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+    </g>
+    <g id="symbol-wardrobe-and-dressing-table" transform="translate(85 3000)" inkscape:label="Wardrobe and dressing table">
+      <path d="M5 700 L590 700 A5 5 0 0 1 595 705 L595 1445 A5 5 0 0 1 590 1450 L5 1450 A5 5 0 0 1 0 1445 L0 705 A5 5 0 0 1 5 700 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M97 800 L441 825" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 890 L441 915" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 980 L441 1005" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 1070 L441 1095" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 1160 L441 1185" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 1250 L441 1275" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M97 1340 L441 1365" fill="none" stroke="#b49b7d" stroke-width="6.5" />
+      <path d="M560 700 L560 1450" fill="none" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M560 1075 L595 1075" fill="none" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M6 0 L449 0 A6 6 0 0 1 455 6 L455 694 A6 6 0 0 1 449 700 L6 700 A6 6 0 0 1 0 694 L0 6 A6 6 0 0 1 6 0 Z" fill="#efdbbc" stroke="#805c3e" stroke-width="8.5" />
+      <path d="M30 45 L50 45 A5 5 0 0 1 55 50 L55 650 A5 5 0 0 1 50 655 L30 655 A5 5 0 0 1 25 650 L25 50 A5 5 0 0 1 30 45 Z" fill="#ccccc1" stroke="#805c3e" stroke-width="8.5" />
+      <circle cx="454" cy="350" r="175" fill="#f7f3e9" stroke="#62472e" stroke-width="9" />
+      <circle cx="161" cy="120" r="40" fill="#ffffff" stroke="#805c3e" stroke-width="8.5" />
+      <circle cx="161" cy="226" r="40" fill="#ffffff" stroke="#805c3e" stroke-width="8.5" />
+      <circle cx="161" cy="580" r="40" fill="#ffffff" stroke="#805c3e" stroke-width="8.5" />
+    </g>
+    <g id="symbol-ac-ledge-hanging-garden" transform="translate(8415 145)" inkscape:label="AC ledge hanging garden">
+      <path d="M-35 0 L-3 0 A3 3 0 0 1 0 3 L0 597 A3 3 0 0 1 -3 600 L-35 600 A3 3 0 0 1 -38 597 L-38 3 A3 3 0 0 1 -35 0 Z" fill="#e0c09a" stroke="#805c3e" stroke-width="8.5" />
+      <circle cx="-114" cy="125" r="86" fill="#e0c09a" stroke="#805c3e" stroke-width="7" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -8 125 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -61 216.7987 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -167 216.7987 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -220 125 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -167 33.2013 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 125 A66.25 66.25 0 0 1 -61 33.2013 A76.85 76.85 0 0 1 -114 125 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <circle cx="-114" cy="463" r="86" fill="#e0c09a" stroke="#805c3e" stroke-width="7" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -8 463 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -61 554.7987 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -167 554.7987 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -220 463 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -167 371.2013 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
+      <path d="M-114 463 A66.25 66.25 0 0 1 -61 371.2013 A76.85 76.85 0 0 1 -114 463 Z" fill="#728568" stroke="#3e614f" stroke-width="4.5" />
     </g>
   </g>
   <g id="appl" inkscape:groupmode="layer" inkscape:label="Equipment">
@@ -429,19 +741,6 @@
       <path d="M1692 14 L1692 1486" fill="none" stroke="#728568" stroke-width="6.5" />
       <path d="M1718 14 L1718 1486" fill="none" stroke="#728568" stroke-width="6.5" />
     </g>
-    <g id="symbol-single-bed" transform="translate(4615 1300)" inkscape:label="Single bed">
-      <path d="M28 0 L872 0 A28 28 0 0 1 900 28 L900 1972 A28 28 0 0 1 872 2000 L28 2000 A28 28 0 0 1 0 1972 L0 28 A28 28 0 0 1 28 0 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="9" />
-      <path d="M215 105 L685 105 A65 65 0 0 1 750 170 L750 380 A65 65 0 0 1 685 445 L215 445 A65 65 0 0 1 150 380 L150 170 A65 65 0 0 1 215 105 Z" fill="#ffffff" stroke="#8a8072" stroke-width="9" />
-      <path d="M23 462 L877 462 A18 18 0 0 1 895 480 L895 1944 A18 18 0 0 1 877 1962 L23 1962 A18 18 0 0 1 5 1944 L5 480 A18 18 0 0 1 23 462 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="9" />
-      <path d="M5 535 L895 535" fill="none" stroke="#8a8072" stroke-width="9" />
-    </g>
-    <g id="symbol-bedroom-2-desk" transform="translate(2985 675)" inkscape:label="Bedroom 2 desk">
-      <path d="M14 0 L536 0 A14 14 0 0 1 550 14 L550 1186 A14 14 0 0 1 536 1200 L14 1200 A14 14 0 0 1 0 1186 L0 14 A14 14 0 0 1 14 0 Z" fill="#e0c09a" stroke="#8a8072" stroke-width="9" />
-    </g>
-    <g id="symbol-bedroom-2-chair" transform="translate(3760 1260)" inkscape:label="Bedroom 2 chair">
-      <path d="M-188 -159 L-160 -187 L128 -187 A314.1883 314.1883 0 0 1 128 187 L-160 187 L-188 159 L-188 -159 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="8.5" />
-      <path d="M128 -195 A327.6295 327.6295 0 0 1 128 195 L80 187 A314.1883 314.1883 0 0 0 80 -187 L128 -195 Z" fill="#ffffff" stroke="#8a8072" stroke-width="8.5" />
-    </g>
     <g id="symbol-study-chair" transform="translate(3100 6350)" inkscape:label="Study chair">
       <path d="M188 159 L160 187 L-128 187 A314.1883 314.1883 0 0 1 -128 -187 L160 -187 L188 -159 L188 159 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="8.5" />
       <path d="M-128 195 A327.6295 327.6295 0 0 1 -128 -195 L-80 -187 A314.1883 314.1883 0 0 0 -80 187 L-128 195 Z" fill="#ffffff" stroke="#8a8072" stroke-width="8.5" />
@@ -482,6 +781,16 @@
     <g id="symbol-dining-chair-2" transform="translate(6415 7080)" inkscape:label="Dining chair 2">
       <path d="M159 -188 L187 -160 L187 128 A314.1883 314.1883 0 0 1 -187 128 L-187 -160 L-159 -188 L159 -188 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="8.5" />
       <path d="M195 128 A327.6295 327.6295 0 0 1 -195 128 L-187 80 A314.1883 314.1883 0 0 0 187 80 L195 128 Z" fill="#ffffff" stroke="#8a8072" stroke-width="8.5" />
+    </g>
+    <g id="symbol-reversed-queen-platform" transform="translate(3995 1365)" inkscape:label="Reversed queen platform">
+      <path d="M17 0 L1503 0 A17 17 0 0 1 1520 17 L1520 1983 A17 17 0 0 1 1503 2000 L17 2000 A17 17 0 0 1 0 1983 L0 17 A17 17 0 0 1 17 0 Z" fill="#e0c09a" stroke="#8a8072" stroke-width="9" />
+      <path d="M31 15 L1489 15 A31 31 0 0 1 1520 46 L1520 1884 A31 31 0 0 1 1489 1915 L31 1915 A31 31 0 0 1 0 1884 L0 46 A31 31 0 0 1 31 15 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="9" />
+      <path d="M134 1466 L658 1466 A70 70 0 0 1 728 1536 L728 1766 A70 70 0 0 1 658 1836 L134 1836 A70 70 0 0 1 64 1766 L64 1536 A70 70 0 0 1 134 1466 Z" fill="#ffffff" stroke="#8a8072" stroke-width="9" />
+      <path d="M861 1466 L1385 1466 A70 70 0 0 1 1455 1536 L1455 1766 A70 70 0 0 1 1385 1836 L861 1836 A70 70 0 0 1 791 1766 L791 1536 A70 70 0 0 1 861 1466 Z" fill="#ffffff" stroke="#8a8072" stroke-width="9" />
+      <path d="M20 12 L1500 12 A20 20 0 0 1 1520 32 L1520 1307 A20 20 0 0 1 1500 1327 L20 1327 A20 20 0 0 1 0 1307 L0 32 A20 20 0 0 1 20 12 Z" fill="#f7f3e9" stroke="#8a8072" stroke-width="9" />
+      <path d="M7 190 L1513 190 A7 7 0 0 1 1520 197 L1520 513 A7 7 0 0 1 1513 520 L7 520 A7 7 0 0 1 0 513 L0 197 A7 7 0 0 1 7 190 Z" fill="#ccd6bd" stroke="#8a8072" stroke-width="9" />
+      <path d="M0 1220 L1520 1220" fill="none" stroke="#8a8072" stroke-width="9" />
+      <path d="M6 1920 L1514 1920 A6 6 0 0 1 1520 1926 L1520 1994 A6 6 0 0 1 1514 2000 L6 2000 A6 6 0 0 1 0 1994 L0 1926 A6 6 0 0 1 6 1920 Z" fill="#e0c09a" stroke="#8a8072" stroke-width="9" />
     </g>
   </g>
   <g id="bar" inkscape:groupmode="layer" inkscape:label="Coffee station">
@@ -647,14 +956,20 @@
     <path d="M7915 7670L7915 7740" stroke="#3e614f" stroke-width="8" fill="none" />
     <path d="M8415 7670L8415 7740" stroke="#3e614f" stroke-width="8" fill="none" />
     <text x="8165" y="7884.8" font-size="108" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="2" font-family="Inter, Arial, sans-serif">500</text>
+    <text x="4755" y="2193.05" font-size="123" fill="#25372d" text-anchor="middle" font-weight="700" letter-spacing="4" font-family="Inter, Arial, sans-serif">QUEEN</text>
+    <text x="4755" y="2369.55" font-size="113" fill="#25372d" text-anchor="middle" font-weight="500" letter-spacing="5" font-family="Inter, Arial, sans-serif">1,520 × 2,000</text>
+    <path d="M2985 2120L3995 2120" stroke="#3e614f" stroke-width="8" fill="none" />
+    <text x="3490" y="2033.05" font-size="123" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">1,010</text>
+    <path d="M5200 385L5200 1365" stroke="#3e614f" stroke-width="8" fill="none" />
+    <text x="4980" y="965.25" font-size="115" fill="#3e614f" text-anchor="middle" font-weight="700" letter-spacing="5" font-family="Inter, Arial, sans-serif">980</text>
   </g>
   <g id="changes" inkscape:groupmode="layer" inkscape:label="Review key">
     <path d="M7750 1300L8415 1300" stroke="#3e614f" stroke-width="10.5" fill="none" />
     <circle cx="7750" cy="1300" r="162" fill="#365845" stroke="white" stroke-width="15" />
     <text x="7750" y="1344.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1</text>
-    <path d="M645 175L85 175" stroke="#3e614f" stroke-width="10.5" fill="none" />
-    <circle cx="645" cy="175" r="162" fill="#365845" stroke="white" stroke-width="15" />
-    <text x="645" y="219.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">W2</text>
+    <path d="M539 350L85 350" stroke="#3e614f" stroke-width="10.5" fill="none" />
+    <circle cx="539" cy="350" r="162" fill="#365845" stroke="white" stroke-width="15" />
+    <text x="539" y="394.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">W2</text>
     <path d="M1105 5920L1465 5920" stroke="#3e614f" stroke-width="10.5" fill="none" />
     <circle cx="1105" cy="5920" r="162" fill="#835b3c" stroke="white" stroke-width="15" />
     <text x="1105" y="5964.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">T1</text>
@@ -667,12 +982,15 @@
     <path d="M4800 6705L4800 6705" stroke="#3e614f" stroke-width="10.5" fill="none" />
     <circle cx="4800" cy="6705" r="162" fill="#835b3c" stroke="white" stroke-width="15" />
     <text x="4800" y="6749.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">T2</text>
+    <path d="M3365 8715L3365 8715" stroke="#3e614f" stroke-width="10.5" fill="none" />
+    <circle cx="3365" cy="8715" r="162" fill="#835b3c" stroke="white" stroke-width="15" />
+    <text x="3365" y="8759.45" font-size="127" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="0" font-family="Inter, Arial, sans-serif">T3</text>
   </g>
   <g id="meta" inkscape:groupmode="layer" inkscape:label="Drawing notes">
     <path d="M-85 10425L8585 10425" stroke="#acbab9" stroke-width="9" fill="none" />
-    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT C</text>
+    <text x="-85" y="10717.5" font-size="150" fill="#25372d" text-anchor="start" font-weight="700" letter-spacing="7" font-family="Inter, Arial, sans-serif">OAK &amp; LINEN    /    LAYOUT D</text>
     <text x="8585" y="10711.2" font-size="132" fill="#3e614f" text-anchor="end" font-weight="600" letter-spacing="4" font-family="Inter, Arial, sans-serif">1:50   /   mm   /   CEILING  2,800</text>
-    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen behind sofa     /     W2   Sage washi behind headboard     /     T1   Sand wall tile     /     T2   Terrazzo floor     /     F1   Amber wood</text>
+    <text x="-85" y="10960.6" font-size="116" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">W1   Ivory linen     /     W2   Sage washi     /     T1   Sand wall tile     /     T2   Bath terrazzo     /     T3   Kitchen &amp; yard     /     F1   Amber wood</text>
     <text x="-85" y="11179.2" font-size="112" fill="#50676a" text-anchor="start" font-weight="400" letter-spacing="0" font-family="Inter, Arial, sans-serif">Both baths    /    T1   600 × 300     /     T2   300 × 300     /     Verify the Bath 1 shower width and services on site.</text>
   </g>
 </svg>

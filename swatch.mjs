@@ -12,3 +12,6 @@ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
 }
 const result=spawnSync('convert',['-size',w+'x'+h,'-depth','8','rgb:-','Amber.png'],{input:pixels})
 if(result.status)throw Error(result.stderr.toString())
+const chips=surfaceMap('confetti').image
+const tile=spawnSync('convert',['-size','512x512','-depth','8','rgba:-','-alpha','off','Terrazzo.png'],{input:chips.data})
+if(tile.status)throw Error(tile.stderr.toString())

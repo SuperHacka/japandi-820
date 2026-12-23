@@ -4,7 +4,7 @@ import {spawnSync} from 'node:child_process'
 import {writeFileSync} from 'node:fs'
 import {gzipSync} from 'node:zlib'
 const maps={}
-for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2']){
+for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2','guest','garden']){
  const {root,fronts,wallGroup}=build(key)
  root.scale.setScalar(1);root.updateMatrixWorld(true)
  const xyz=[],norm=[],tri=[],tags=[],p=new T.Vector3()
@@ -26,7 +26,7 @@ for(const key of ['kitchen','living','home','bedroom','entry','bath1','bath2']){
  })
  const buf=v=>Buffer.from(v.buffer)
  const source=Buffer.concat([buf(new Uint32Array([xyz.length/3,tri.length/3])),buf(new Float32Array(xyz)),buf(new Float32Array(norm)),Buffer.from(tags),buf(new Uint32Array(tri))])
- const result=spawnSync('./daylight',[+(process.argv[2]||192)],{input:source,stdio:['pipe','pipe','inherit'],maxBuffer:8e6})
+ const result=spawnSync('./daylight',[+(process.argv[2]||192)],{input:source,stdio:['pipe','pipe','inherit'],maxBuffer:20e6})
  if(result.status!==0||result.stdout.length!==xyz.length)throw Error('Lighting failed for '+key)
  maps[key]=gzipSync(result.stdout,{level:9}).toString('base64')
  console.log(key,xyz.length/3,'vertices',tri.length/3,'faces')
