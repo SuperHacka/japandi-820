@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f5">
+<meta name="robots" content="noindex,nofollow">
+<title>Stand inside · Oak &amp; Linen</title>
+<link rel="icon" href="mark.svg">
+<style>
+@font-face{font-family:DM;src:url(DMSans_400Regular.woff);font-display:swap}
+@font-face{font-family:Lora;src:url(Lora_400Regular.woff);font-display:swap}
+:root{--ink:#27392d;--pine:#395441;--paper:#faf9f5;--edge:#d6d6c9;--lift:0 3px 15px #28180526;--pad:clamp(14px,3vw,42px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:15px DM,Arial,sans-serif;height:100vh;height:100dvh;overflow:hidden;overscroll-behavior:none}
+button,select,a{color:inherit;background:none;font:inherit;border:none;cursor:pointer;touch-action:manipulation;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button,select,a,.name,.cluster,.brand,header,footer,nav,.tool{display:flex;align-items:center;justify-content:center;gap:8px}
+button,select,a{border-radius:32px;padding:0 14px;min-height:42px}
+button:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #b27a42;outline-offset:-3px}
+button[aria-pressed=true]{color:white;background:var(--pine)}
+button:disabled{cursor:wait;opacity:.65}
+@media(hover:hover){button:hover:not([aria-pressed=true]),select:hover,a:hover{background:#ecece1}}
+header{position:relative;justify-content:space-between;gap:12px;padding:max(11px,env(safe-area-inset-top)) max(var(--pad),env(safe-area-inset-right)) 11px max(var(--pad),env(safe-area-inset-left))}
+.brand{font:22px Lora,Georgia,serif;letter-spacing:-.6px}
+.brand img{width:32px}
+.brand small{font:14px DM,Arial,sans-serif;letter-spacing:0;border-left:1px solid var(--edge);color:#675d51;padding:3px 0 3px 20px;margin-left:12px}
+select{appearance:none;min-width:166px;font-size:16px;padding:0 38px 0 17px;border:1px solid var(--edge);background-color:#fffef9}
+.name{position:absolute;left:50%;transform:translateX(-50%)}
+.name svg{position:absolute;right:12px;pointer-events:none}
+svg.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+#plan{border:1px solid var(--edge)}
+#exit{padding-right:10px}
+main{flex:1;min-height:0;position:relative;overflow:hidden;background:#50463b;isolation:isolate}
+canvas,.stage{position:absolute;inset:0;width:100%;height:100%}
+canvas{touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.stage,footer{pointer-events:none}
+aside{position:absolute;right:max(var(--pad),env(safe-area-inset-right));top:22px;width:clamp(162px,15vw,232px);max-width:35vh;background:#fffdf5ef;box-shadow:var(--lift);border:1px solid #ffffff90;border-radius:17px;padding:0 6px 12px;text-align:center;pointer-events:none}
+#map{position:relative;width:100%;aspect-ratio:102/123}
+#map>img,#map>svg{display:block;width:100%;height:100%;position:absolute;inset:0}
+aside span{font-size:12px}
+#map button{position:absolute;transform:translate(-50%,-50%);min-height:0;padding:0;height:25px;width:25px;pointer-events:auto}
+#map button:after{content:'';display:block;border-radius:100%;background:#bf7a3f;width:8px;height:8px;box-shadow:0 0 0 1.8px white,0 1px 4px #382c1680}
+#map button:hover{background:#fff7}
+#map button:hover:after{background:#143d29}
+.marker{position:absolute;transform:translate(-50%,-50%);flex-direction:column;gap:5px;pointer-events:auto;padding:0;min-height:44px;white-space:nowrap}
+.marker:hover:not([aria-pressed=true]){background:transparent}
+.marker b{display:flex;align-items:center;justify-content:center;border-radius:100%;width:41px;height:41px;background:#2a4737ea;color:white;border:2px solid #fff;box-shadow:var(--lift),0 0 0 5px #fff4;transition:transform .15s}
+.marker b svg{width:24px;height:24px}
+.marker:hover b{transform:scale(1.1);background:#152d21}
+.marker span{position:absolute;top:calc(100% + 5px);background:#fffdf4f5;box-shadow:var(--lift);color:#2e3f2a;border-radius:12px;padding:3px 10px;font-size:13px}
+footer{position:absolute;inset:auto 0 0;flex-direction:column;gap:13px;padding:60px 10px max(23px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#190e048a)}
+footer p{margin:0;color:white;text-shadow:0 1px 5px #180b02;font-size:14px;text-align:center}
+nav,.tool{background:var(--paper);padding:4px;border-radius:28px;box-shadow:var(--lift);pointer-events:auto;gap:1px}
+nav span{font-size:13px;padding:0 8px 0 13px;color:#72573c}
+#reset{width:42px;padding:0}
+#toast{position:absolute;left:50%;transform:translateX(-50%);top:18px;background:#263529f5;color:white;padding:11px 16px;border-radius:14px;max-width:85%;width:max-content;text-align:center;box-shadow:var(--lift);font-size:14px;z-index:3}
+#toast:empty{display:none}
+#retry{background:#fffdf4;color:#27392d;margin:8px auto 0}
+@media(max-width:950px){.brand small{display:none}}
+@media(max-width:700px){
+ header{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:8px;gap:6px}
+ .brand{font-size:0;gap:0}.brand img{width:26px}.name{position:relative;left:auto;transform:none;margin-right:auto}
+ select{min-width:0;width:140px;padding-left:13px;padding-right:28px}
+ header .cluster{gap:3px}#exit,#plan{padding:0 10px;font-size:14px}#exit span,#plan svg{display:none}
+ aside{right:12px;top:12px;width:117px;padding:0 2px 6px}aside span{font-size:10px}
+ #map button{width:15px;height:15px}#map button:after{width:6px;height:6px}
+ footer p{font-size:12px}footer .cluster{gap:6px}nav span{display:none}nav button,#motion{padding:0 10px;font-size:14px}
+ .marker span{font-size:12px}.marker b{width:37px;height:37px}
+ #toast{top:auto;bottom:112px}
+}
+@media(max-width:400px){#motion svg{display:none}nav button,#motion{padding:0 8px;font-size:13px}#reset{width:36px}header{padding-left:9px;padding-right:9px}}
+@media(max-height:500px){
+ header{padding-top:4px;padding-bottom:4px}
+ aside{top:8px;right:max(12px,env(safe-area-inset-right));width:110px;padding-bottom:5px}
+ #map button{width:15px;height:15px}
+ footer{padding:18px 0 max(6px,env(safe-area-inset-bottom))}footer p{display:none}
+ #toast{top:4px;bottom:auto}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><img src="mark.svg" alt="">Oak &amp; Linen<small>Stand inside</small></div>
+ <label class="name"><select id="room" aria-label="Choose a viewpoint"></select><svg class="icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></label>
+ <div class="cluster"><button id="plan" aria-pressed="true" aria-controls="mini"><svg class="icon" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM12 4v7m0 4v5M3 12h5m8 0h5"/></svg>Plan</button><a href="./#viewer" id="exit" aria-label="Return to 3D viewer"><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></svg><span>3D viewer</span></a></div>
+</header>
+<main>
+ <canvas tabindex="0" aria-label="Drag to look around or use arrow keys. Press plus and minus to zoom and Home to reset."></canvas>
+ <div class="stage" aria-label="Room links"></div>
+ <aside id="mini" aria-label="Mini floor plan">
+  <div id="map"><img src="Plan-clean.svg" alt="Apartment plan">
+   <svg viewBox="-600 -1750 10200 12300" aria-hidden="true">
+    <g id="origin"><g id="heading"><path id="cone" fill="#07563d" fill-opacity=".46" stroke="white" stroke-width="38"/><path d="M0 -350V-1750" stroke="#17432f" stroke-width="78"/></g><circle r="365" fill="#0c5238" stroke="#fff" stroke-width="115"/></g>
+   </svg>
+  </div><span id="where"></span>
+ </aside>
+ <footer>
+  <p>Drag to look around · Tap an arrow to move</p>
+  <div class="cluster">
+   <nav aria-label="Eye height"><span>Eye height</span><button data-h="15">1.5 m</button><button data-h="16" aria-pressed="true">1.6 m</button><button data-h="17">1.7 m</button></nav>
+   <div class="tool"><button id="motion" aria-pressed="false" title="Use phone orientation"><svg class="icon" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M4 7q-6 5 0 10M20 7q6 5 0 10M11 18h2"/></svg>Gyro</button><button id="reset" aria-label="Recenter view" title="Recenter view"><svg class="icon" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+  </div>
+ </footer>
+ <div id="toast" role="status"></div>
+</main>
+<script src="inside.js"></script>
+</body></html>
